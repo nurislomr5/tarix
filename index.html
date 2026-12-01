@@ -60,7 +60,10 @@
     var oldingi = yol();
     addEventListener("hashchange", function () {
       var y = yol();
-      if (y !== oldingi && window.goatcounter.count) { oldingi = y; window.goatcounter.count({ path: y }); }
+      if (y === oldingi || !window.goatcounter.count) return;
+      oldingi = y;
+      // sarlavha (document.title) yangilanishini kutamiz — panelda to'g'ri mavzu nomi chiqsin
+      setTimeout(function () { window.goatcounter.count({ path: y, title: document.title }); }, 600);
     });
   })();
 </script>

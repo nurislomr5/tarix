@@ -21,9 +21,11 @@
         <a href="#/" data-bolim="bosh">Bosh sahifa</a>
         <a href="#/katalog" data-bolim="katalog">Katalog</a>
         <a href="#/sozlama" data-bolim="sozlama">Sozlamalar</a>
+        <a href="../" data-bosh title="Barcha bo‘limlar: xarita, mavzular, testlar…">← Barcha bo‘limlar</a>
       </nav>
     </div>
   </header>
+  <script>if (!/^https?:$/.test(location.protocol)) document.querySelectorAll("[data-bosh]").forEach((a) => a.remove());</script>
   <main id="ilova" tabindex="-1"><p class="xabar">Yuklanmoqda…</p></main>
   <p id="jonli-xabar" class="yashirin" role="status"></p>
   <noscript><p class="xabar">Kartochkalardan foydalanish uchun brauzerda JavaScriptni yoqing.</p></noscript>

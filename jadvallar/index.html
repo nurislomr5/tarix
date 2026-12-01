@@ -16,9 +16,11 @@
         <a href="#/" aria-current="page">Jadvallar</a>
         <a href="../shajara/index.html">Shajara</a>
         <a href="../testlar/index.html">Testlar</a>
+        <a href="../" data-bosh title="Barcha bo‘limlar: xarita, mavzular, testlar…">← Barcha bo‘limlar</a>
       </nav>
     </div>
   </header>
+  <script>if (!/^https?:$/.test(location.protocol)) document.querySelectorAll("[data-bosh]").forEach((a) => a.remove());</script>
   <main id="ilova" tabindex="-1"><p class="xabar">Jadvallar yuklanmoqda…</p></main>
   <noscript><p class="xabar">Jadvallar va mashqlar uchun JavaScriptni yoqing.</p></noscript>
   <script>const jadvallar = []; const jadval = (malumot) => jadvallar.push(malumot);</script>

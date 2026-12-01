@@ -20,6 +20,7 @@
         <a href="#/vaqt" data-bolim="vaqt">Vaqt chizig‘i</a>
         <a href="../platforma/" data-sayt="platforma" title="Interaktiv mavzular">Mavzular ↗</a>
         <a href="../testlar/" data-sayt="testlar" title="Mavzuli testlar">Testlar ↗</a>
+        <a href="../" data-bosh data-sayt="bosh" title="Barcha bo‘limlar: xarita, mavzular, testlar…">← Barcha bo‘limlar</a>
       </nav>
       <div class="qidiruv" role="search">
         <label class="yashirin" for="qidir">Hukmdorni qidirish</label>
@@ -28,6 +29,7 @@
       </div>
     </div>
   </header>
+  <script>if (!/^https?:$/.test(location.protocol)) document.querySelectorAll("[data-bosh]").forEach((a) => a.remove());</script>
   <main id="ilova"><p class="xabar">Yuklanmoqda…</p></main>
   <aside id="kartochka" class="kartochka" hidden aria-live="polite"></aside>
   <script src="malumot/royxat.js"></script>

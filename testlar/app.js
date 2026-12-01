@@ -104,7 +104,7 @@ const daraja = (foiz) => (foiz >= 85 ? "yaxshi" : foiz >= 60 ? "orta" : "past");
 const sinfNav = (hozir) => {
   const xato = daftarSoni(joriyFan);
   const havola = (manzil, nomi, belgi = manzil) => `<a href="#/${manzil}" ${belgi === hozir ? 'aria-current="page"' : ""}>${nomi}</a>`;
-  return `<nav class="sinflar" aria-label="Bo‘limlar">${fanSinflari(joriyFan).map((x) => havola(x.kod, `${x.sinf}-sinf`)).join("")}${havola(`aralash/${joriyFan}`, "Aralash", "aralash")}${havola(`daftar/${joriyFan}`, `Xatolar${xato ? ` <span class="xato-soni">${xato}</span>` : ""}`, "daftar")}${joriyFan === "uz" && window.SHAJARA_MAVZU ? `<a href="${SHAJARA}" class="tashqi">Shajara ↗</a>` : ""}</nav>`;
+  return `<nav class="sinflar" aria-label="Bo‘limlar">${fanSinflari(joriyFan).map((x) => havola(x.kod, `${x.sinf}-sinf`)).join("")}${havola(`aralash/${joriyFan}`, "Aralash", "aralash")}${havola(`daftar/${joriyFan}`, `Xatolar${xato ? ` <span class="xato-soni">${xato}</span>` : ""}`, "daftar")}${joriyFan === "uz" && window.SHAJARA_MAVZU ? `<a href="${SHAJARA}" class="tashqi">Shajara ↗</a>` : ""}${/^https?:$/.test(location.protocol) ? `<a href="../" class="tashqi bosh-havola" title="Barcha bo‘limlar: xarita, mavzular, shajara…">← Barcha bo‘limlar</a>` : ""}</nav>`;
 };
 function navKorsat() {
   const tanlangan = ilova.querySelector(".sinflar [aria-current]");

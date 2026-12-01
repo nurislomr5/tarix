@@ -258,6 +258,8 @@ a.chip:hover { border-color: var(--siyoh); color: var(--siyoh); }
 
 @media (max-width: 700px) {
   .tepa-ichi { gap: 8px 12px; }
+  .menyu { max-width: 100%; overflow-x: auto; scrollbar-width: none; }
+  .menyu a { flex: none; white-space: nowrap; padding: 6px 10px; }
   .qidiruv { order: 3; max-width: none; flex-basis: 100%; }
   .kartochka { top: auto; left: 0; right: 0; bottom: 0; width: auto; max-height: 72vh; border-radius: 18px 18px 0 0; animation-name: kirish-past; }
   @keyframes kirish-past { from { transform: translateY(24px); opacity: 0; } }

@@ -1,5 +1,5 @@
 // tekshir.mjs yaratadi – qo‘lda o‘zgartirmang
-window.VERSIYA = "31332be8";
+window.VERSIYA = "0f0fb786";
 window.TAYYOR = {
   "6-1": 29,
   "6-2": 28,

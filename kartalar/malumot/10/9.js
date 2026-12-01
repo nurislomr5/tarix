@@ -1,0 +1,23 @@
+kartochkalar("10-9", {
+  betlar: [58, 61],
+  kartalar: [
+    { tur: "sana", old: "1873-yildan keyin (Xivada soliqlar)", orqa: "Hosildor yerlarning katta qismi Rossiya tasarrufiga o‘tgach, xonlik xarajatlari yangi yoki oshirilgan soliqlar bilan qoplana boshlagan davr", b: 58, id: "74451d" },
+    { tur: "atama", old: "G‘alla (Xiva qishloq xo‘jaligi)", orqa: "Xiva xonligida asosiy tarmoq bo‘lgan dehqonchilik mahsuloti. Rossiya bilan savdo o‘sishi paxta yetishtirishni ham kuchaytirgan", b: 58, id: "c93a8e" },
+    { tur: "atama", old: "Uy hunarmandchiligi (Xiva xonligi)", orqa: "XIX asr oxiri va XX asr boshida dehqon xo‘jaliklariga qo‘shimcha daromad bergan, ip yigirish, to‘qish, gilam, kigiz va poyabzal tayyorlash kabi kasblar", b: 58, id: "c2132e" },
+    { tur: "atama", old: "Ko‘nchi, bo‘zchi va juvozchi", orqa: "Xiva qishloqlarida etikchi va bo‘yoqchi bilan birga darslikda sanalgan uch hunarmand", b: 58, id: "4e03a8" },
+    { tur: "atama", old: "Tovar-pul munosabatlari (Xiva savdosi)", orqa: "Rossiya, qozoq juzlari, Kavkaz va Eron bilan savdo kuchayib, ichki bozor jonlanishi natijasida qanday iqtisodiy munosabatlar o‘sgan?", b: 58, id: "8837ba" },
+    { tur: "obida", old: "Yangi Urganch, Qo‘ng‘irot, Toshhovuz va Gurlan", orqa: "XX asr boshlariga kelib Xiva shahri bilan birga xonlikning ijtimoiy-iqtisodiy hamda madaniy markaziga aylangan shaharlar", b: 59, id: "cd93c5" },
+    { tur: "obida", old: "Bog‘ot, Mo‘ynoq va Taxta", orqa: "Savdo rivoji va shaharlashuv kuchaygan davrda vujudga kelgan yangi shaharlar", b: 59, id: "f4955b" },
+    { tur: "atama", old: "Rossiya va mahalliy kapital hamkorligi", orqa: "Xiva shaharlarida qo‘shma korxonalar, sanoat va savdo idoralari faoliyati qaysi iqtisodiy aloqaga asoslangan?", b: 59, id: "58243e" },
+    { tur: "atama", old: "Qo‘shma bank uyushmalari", orqa: "Xivadagi mahalliy tadbirkorlar va sarmoyadorlar bozor aloqalarini rivojlantirish uchun qanday moliyaviy tuzilma tuzishga intilgan?", b: 59, id: "750d3b" },
+    { tur: "atama", old: "Beklarbegi (Xivadagi qoraqalpoq urug‘lari)", orqa: "XIX asrning ikkinchi yarmida qoraqalpoq urug‘larini boshqarish, soliq va harbiy xizmatni tartibga solish uchun joriy etilgan lavozim", b: 60, id: "a17195" },
+    { tur: "atama", old: "Biy va oqsoqollar (qoraqalpoq urug‘lari)", orqa: "Qoraqalpoq urug‘ini boshqargan vakillar. Boshqaruvdagi birinchi mansabni Xiva xoni yorliq bilan tasdiqlagan", b: 60, id: "54f17a" },
+    { tur: "atama", old: "Guldor namat", orqa: "Qoraqalpoq ustalari o‘tovlar uchun mato va gilamlardan tashqari tuya junidan qanday bezakli buyum to‘qigan?", b: 60, id: "b1323b" },
+    { tur: "atama", old: "O‘ymakor eshiklar (qoraqalpoq o‘tovi)", orqa: "Qoraqalpoq xalq amaliy san’atida yog‘ochga ishlov berish bilan bog‘liq, o‘tov uchun maxsus tayyorlangan buyum", b: 60, id: "0bb21c" },
+    { tur: "atama", old: "15 ta masjid va 2 ta madrasa (Yangi Urganch)", orqa: "XIX asr o‘rtalarida Yangi Urganchda darslik bo‘yicha qancha ibodatxona va oliy o‘quv yurti bo‘lgan?", b: 61, id: "a85e8c" },
+    { tur: "obida", old: "Qutlug‘ Inoq madrasasi", orqa: "XIX asr o‘rtalarida Hazoraspda 10 ta masjid bilan birga faoliyat ko‘rsatgan o‘quv yurti", b: 61, id: "de9072" },
+    { tur: "atama", old: "Masjid imomi (Xiva xonligi)", orqa: "Diniy vazifasidan tashqari soliq to‘lovchilarni hisobga olgan, soliq yig‘gan va ba’zan suv taqsimotiga ham qatnashgan shaxs", b: 61, id: "4538eb" },
+    { tur: "atama", old: "300 qo‘lyozma va 18 Qur’oni karim nusxasi", orqa: "Xiva Rossiya vassaliga aylangach, Kaufman saroy kutubxonasidan 50 dan ortiq nodir kitob bilan birga musodara qilgan yozma boyliklar", b: 61, id: "b7eb97" },
+    { tur: "shaxs", old: "Bobo Go‘klan", orqa: "Mustamlakachilar zulmiga qarshi Amudaryo bo‘limidagi Biybozor va Nukus volostlarida xalq qo‘zg‘oloniga boshchilik qilgan shaxs", b: 61, id: "f18978" },
+  ],
+});

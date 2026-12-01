@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>O‘zbekiston tarixi — abituriyentlar uchun</title>
+<meta name="description" content="6–11-sinf darsliklari asosida: jonli tarixiy xarita, interaktiv mavzular, 8 mingdan ortiq test, sulolalar shajarasi, aqlli kartochkalar va qiyosiy jadvallar.">
+<meta property="og:title" content="O‘zbekiston tarixi — abituriyentlar uchun">
+<meta property="og:description" content="Jonli xarita, interaktiv mavzular, testlar, shajara, kartochkalar va jadvallar — 6–11-sinf darsliklari asosida.">
+<meta property="og:image" content="https://nurislomr5.github.io/tarix/xarita/ulashish.png">
+<meta property="og:url" content="https://nurislomr5.github.io/tarix/">
+<meta name="theme-color" content="#efe6d5">
+<link rel="icon" href="belgi.svg" type="image/svg+xml">
+<style>
+  :root {
+    --fon: #f4ecdd; --sirt: #fffaf1; --chiziq: #dccfb6; --matn: #2b2419; --xira: #6d6250;
+    --urg: #1f5f74; --urg2: #a2552a; --soya: 0 1px 2px rgb(60 40 10 / .06), 0 6px 20px rgb(60 40 10 / .06);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --fon: #1b1814; --sirt: #24201b; --chiziq: #3a342b; --matn: #eee5d4; --xira: #a99d88;
+      --urg: #7cc1d6; --urg2: #e09a6b; --soya: 0 1px 2px rgb(0 0 0 / .3);
+    }
+  }
+  :root[data-theme="dark"] {
+    --fon: #1b1814; --sirt: #24201b; --chiziq: #3a342b; --matn: #eee5d4; --xira: #a99d88;
+    --urg: #7cc1d6; --urg2: #e09a6b; --soya: 0 1px 2px rgb(0 0 0 / .3);
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--fon); color: var(--matn);
+    font: 17px/1.55 "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+  }
+  main { max-width: 1040px; margin: 0 auto; padding: 56px 16px 40px; }
+  header { margin-bottom: 36px; }
+  .yuqori { font: 600 13px/1 system-ui, sans-serif; letter-spacing: .12em; text-transform: uppercase; color: var(--urg2); }
+  h1 { font-size: clamp(34px, 6vw, 54px); line-height: 1.08; margin: 12px 0 14px; font-weight: 600; text-wrap: balance; }
+  header p { color: var(--xira); max-width: 640px; margin: 0; font-size: 18px; text-wrap: pretty; }
+  .royxat { display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); gap: 16px; }
+  a.karta {
+    display: flex; flex-direction: column; gap: 8px; padding: 22px 22px 20px; border-radius: 14px;
+    background: var(--sirt); border: 1px solid var(--chiziq); box-shadow: var(--soya);
+    color: inherit; text-decoration: none; transition: transform .15s, border-color .15s;
+  }
+  a.karta:hover { transform: translateY(-2px); border-color: var(--urg); }
+  a.karta:focus-visible { outline: 3px solid var(--urg); outline-offset: 2px; }
+  .bosh { display: flex; align-items: center; gap: 12px; }
+  .belgi { width: 40px; height: 40px; flex: none; border-radius: 10px; display: grid; place-items: center; background: color-mix(in srgb, var(--urg) 12%, transparent); color: var(--urg); }
+  .belgi svg { width: 22px; height: 22px; }
+  h2 { font-size: 21px; margin: 0; font-weight: 600; }
+  .karta p { margin: 0; color: var(--xira); font-size: 15.5px; }
+  .ochish { margin-top: auto; padding-top: 6px; font: 600 14px system-ui, sans-serif; color: var(--urg); }
+  footer { margin-top: 44px; padding-top: 18px; border-top: 1px solid var(--chiziq); color: var(--xira); font-size: 14.5px; }
+  @media (max-width: 520px) { main { padding-top: 36px; } }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <div class="yuqori">Abituriyentlar uchun</div>
+    <h1>O‘zbekiston tarixi</h1>
+    <p>6–11-sinf darsliklari asosida tayyorlangan bepul o‘quv vositalari. Ro‘yxatdan o‘tish shart emas — natijalar shu brauzerda saqlanadi.</p>
+  </header>
+
+  <div class="royxat">
+    <a class="karta" href="platforma/">
+      <div class="bosh"><span class="belgi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5V5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2Z"/><path d="M8 7h7M8 11h5"/></svg></span><h2>Interaktiv mavzular</h2></div>
+      <p>Darslik mavzulari hikoya, xarita va o‘yinlar orqali — o‘qib emas, bajarib o‘rganing.</p>
+      <span class="ochish">Ochish →</span>
+    </a>
+    <a class="karta" href="testlar/">
+      <div class="bosh"><span class="belgi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11l3 3 8-8"/><path d="M20 12v7a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h9"/></svg></span><h2>Mavzuli testlar</h2></div>
+      <p>O‘zbekiston va Jahon tarixi bo‘yicha har bir mavzuga test, aralash test va xatolar daftari.</p>
+      <span class="ochish">Ochish →</span>
+    </a>
+    <a class="karta" href="xarita/">
+      <div class="bosh"><span class="belgi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 4 3 6v14l6-2 6 2 6-2V4l-6 2-6-2Z"/><path d="M9 4v14M15 6v14"/></svg></span><h2>Jonli xarita</h2></div>
+      <p>Vaqt slayderini suring: davlatlar chegarasi, shaharlar, voqealar va yurishlar yil sayin.</p>
+      <span class="ochish">Ochish →</span>
+    </a>
+    <a class="karta" href="shajara/">
+      <div class="bosh"><span class="belgi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="5" r="2"/><circle cx="6" cy="19" r="2"/><circle cx="18" cy="19" r="2"/><path d="M12 7v5M6 17v-2a3 3 0 0 1 3-3h6a3 3 0 0 1 3 3v2"/></svg></span><h2>Sulolalar shajarasi</h2></div>
+      <p>Kim kimning farzandi, taxt kimga o‘tdi — 20 sulola va davlat rahbarlari, vaqt chizig‘i bilan.</p>
+      <span class="ochish">Ochish →</span>
+    </a>
+    <a class="karta" href="kartalar/">
+      <div class="bosh"><span class="belgi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="14" height="13" rx="2"/><path d="M7 4h12a2 2 0 0 1 2 2v11"/></svg></span><h2>Aqlli kartochkalar</h2></div>
+      <p>Sanalar, shaxslar va atamalar — har kuni bir necha daqiqa, unutishdan oldin qayta so‘raydi.</p>
+      <span class="ochish">Ochish →</span>
+    </a>
+    <a class="karta" href="jadvallar/">
+      <div class="bosh"><span class="belgi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 10h18M10 4v16"/></svg></span><h2>Qiyosiy jadvallar</h2></div>
+      <p>Uch xonlik, lavozimlar, soliqlar, shartnomalar va adashtiriladigan nomlar — yonma-yon.</p>
+      <span class="ochish">Ochish →</span>
+    </a>
+  </div>
+
+  <footer>Manba: O‘zbekiston tarixi va Jahon tarixi darsliklari (6–11-sinf). Har bir yozuvda darslik beti ko‘rsatilgan.</footer>
+</main>
+</body>
+</html>

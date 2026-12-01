@@ -1,0 +1,93 @@
+mavzu("j6-43", {
+  betlar: [168, 171],
+  savollar: [
+    {
+      t: "Milodiy III asrda Rim imperatorini tanlashda qaysi kuchning ta’siri ortdi?",
+      s: ["Armiya", "Senatning fuqarolik sudi", "Viloyat savdogarlari", "Rim maktablari kengashi"],
+      i: "Armiya tarkibidagi guruhlar o‘rtasidagi kurash ham markaziy hokimiyatni zaiflashtirgan.",
+      b: 168,
+      id: "36eb94",
+    },
+    {
+      t: "Milodiy 330-yilda Konstantin imperiya poytaxtini qaysi shaharga ko‘chirdi?",
+      s: ["Vizantiyga", "Ravennaga", "Aleksandriyaga", "Karfagenga"],
+      i: "Bosfor bo‘g‘ozidagi shahar qayta qurilib, keyinchalik imperator sharafiga Konstantinopol deb ataldi.",
+      b: 168,
+      id: "8fc88c",
+    },
+    {
+      t: "395-yilda Feodosiy vafotidan keyin Rim imperiyasi qanday o‘zgardi?",
+      s: [
+        "Ikki o‘g‘li o‘rtasida G‘arbiy va Sharqiy qismlarga bo‘lindi",
+        "Senat qarori bilan Italiya va Bolqon bitta yangi davlatga birlashdi",
+        "Rim papasi va harbiy qo‘mondon o‘rtasida teng ikkiga bo‘lindi",
+        "Rim yagona markaz ostida barcha g‘arbiy viloyatlarini qayta birlashtirdi",
+      ],
+      i: "Italiya G‘arbiy qismga, Bolqon, Kichik Osiyo va Misr Sharqiy qismga kirgan.",
+      b: 169,
+      id: "1a3956",
+    },
+    {
+      t: "Rim imperiyasi bilan bog‘liq shaxs yoki guruhni hodisa bilan moslashtiring.",
+      moslik: [
+        ["Alarix boshchiligidagi gotlar", "410-yilda Rimni egalladi"],
+        ["Attila boshchiligidagi xunnlar", "452-yilda Italiyaga bostirib kirdi"],
+        ["Vandallar", "455-yilda Rimni ikki hafta taladi"],
+        ["Odoakr", "476-yilda so‘nggi G‘arbiy Rim imperatorini taxtdan tushirdi"],
+      ],
+      i: "Rim shahri uzoq vaqt «boqiy shahar» deb atalgan. Takroriy hujumlar G‘arbiy imperiyadagi zaiflikni ko‘rsatdi.",
+      b: 170,
+      id: "2411ca",
+    },
+    {
+      t: "Odoakr taxtdan tushirgan G‘arbiy Rimning so‘nggi imperatori kim edi?",
+      s: ["Romul Avgustul", "Feodosiy", "Trayan", "Konstantin"],
+      i: "Imperatorlik nishonlari Konstantinopolga jo‘natilgan. Sharqiy Rimda imperator hokimiyati davom etgan.",
+      b: 170,
+      id: "9a2ed1",
+    },
+    {
+      t: "G‘arbiy Rimning oxirgi davridagi voqealarni tartiblang.",
+      tartib: ["Imperiyaning Sharqiy va G‘arbiy qismlarga bo‘linishi", "Gotlarning Rimni egallashi", "Vandallarning Rimni talashi", "G‘arbiy Rim imperiyasining qulashi"],
+      i: "Voqealar 395, 410, 455 va 476-yillarga to‘g‘ri keladi.",
+      b: 171,
+      id: "a0cd3a",
+    },
+    {
+      t: "Tarixchi Rim hokimiyatining yemirilishini izohlash uchun ichki va tashqi omilni birga ko‘rsatmoqchi. Qaysi juftlik mos?",
+      s: [
+        "Hokimiyat uchun kurash va chegaralardagi bosim",
+        "Savdo rivojlanishi va birlikning mustahkamlanishi",
+        "Yangi ibodatxonalar va yunon tili ta’limi",
+        "Sug‘orish ishlari va imperator vakolatining oshishi",
+      ],
+      i: "Chegaralarda katta qo‘shin saqlashga to‘g‘ri kelgan paytda markazda armiya guruhlari o‘rtasida raqobat kechgan.",
+      b: 171,
+      id: "20a04a",
+    },
+    {
+      t: "Rim imperiyasi parchalanishi haqida to‘g‘ri hukmlarni aniqlang.",
+      hukm: [
+        ["Sharqiy qismda yagona imperator hokimiyati saqlanib qolgan", true],
+        ["Rimliklar shimoli-g‘arbdagi qabilalarni «varvarlar» deb atagan", true],
+        ["Odoakr imperatorlik nishonlarini Karfagenga yuborgan", false, "Nishonlar Konstantinopolga yuborilgan."],
+        ["410-yilda Rimga xunnlar kirgan", false, "410-yilda Rimni Alarix boshchiligidagi gotlar egallagan."],
+      ],
+      i: "476-yil G‘arbiy Rim imperiyasining qulashi va qadimgi dunyo tarixining an’anaviy yakun sanasi sifatida olinadi.",
+      b: 171,
+      id: "90319c",
+    },
+    {
+      t: "Alarixning gotlari va vandallar Rimni talagan davrlar davomiyligi qanday farqlangan?",
+      s: [
+        "Gotlar uch kun, vandallar ikki hafta",
+        "Gotlar ikki hafta, vandallar uch kun",
+        "Gotlar bir hafta, vandallar uch hafta",
+        "Gotlar ikki kun, vandallar to‘rt hafta",
+      ],
+      i: "Gotlar Rimga 410-yilda, vandallar esa 455-yilda kirgan. Ikki voqea G‘arbiy imperiya zaiflashuvining alohida bosqichlari edi.",
+      b: 170,
+      id: "a65d16",
+    },
+  ],
+});

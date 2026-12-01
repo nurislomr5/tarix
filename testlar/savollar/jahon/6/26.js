@@ -1,0 +1,85 @@
+mavzu("j6-26", {
+  betlar: [102, 104],
+  savollar: [
+    {
+      t: "Yunon polislarining qanday holati Filipp II ning bosib olish rejasiga imkon yaratgan?",
+      s: [
+        "Ular bir-birlari bilan urushayotgan edi",
+        "Ular umumiy qo‘mondonlik ostida birlashgan edi",
+        "Ular Makedoniya ustidan birgalikda hukmronlik qilgan edi",
+        "Ular Fors bilan mudofaa bitimini tuzgan edi",
+      ],
+      i: "Afina keyinchalik Fiva va bir qator shaharlarni qarshilikka birlashtirishga uringan.",
+      b: 102,
+      id: "49743f",
+    },
+    {
+      t: "Makedoniya piyoda falangasi darslikda necha qator deb tasvirlangan?",
+      s: ["16 qator", "12 qator", "20 qator", "24 qator"],
+      i: "Zich safdagi piyodalar bilan birga otliq qismlar ham Makedoniya qo‘shinida bo‘lgan.",
+      b: 102,
+      id: "46bea0",
+    },
+    {
+      t: "Yunonistonning Makedoniyaga bo‘ysunishi mavzusidagi shaxslarni roli bilan moslashtiring.",
+      moslik: [
+        ["Filipp II", "Yunonistonga yurish qilgan Makedoniya podshosi"],
+        ["Demosfen", "Polislarni Makedoniyaga qarshi birlashishga da’vat etgan notiq"],
+        ["Aleksandr", "Xeroniyada otliq qo‘shinga rahbarlik qilgan shahzoda"],
+      ],
+      i: "Birlashish da’vati natijasida Fiva Afina ittifoqiga qo‘shilgan bo‘lsa-da, Xeroniya natijasi ularning mustaqilligini zaiflashtirdi.",
+      b: 102,
+      id: "4d2f42",
+    },
+    {
+      t: "Qadimgi Beotiyadagi Xeroniya jangi Yunonistonning siyosiy holatini qanday o‘zgartirdi?",
+      s: [
+        "Yunoniston Makedoniyaga qaram bo‘ldi",
+        "Yunoniston Fors davlatiga qaram bo‘ldi",
+        "Makedoniya Afina bilan birga Forsga qaram bo‘ldi",
+        "Yunon shaharlari Sparta hukmronligiga o‘tdi",
+      ],
+      i: "Mil. avv. 338-yildagi mag‘lubiyatdan so‘ng polislarning mustaqil siyosat yuritishi cheklandi.",
+      b: 103,
+      id: "9f739e",
+    },
+    {
+      t: "Forsga qarshi umumiy yurishni rejalashtirgan Filipp II yunon vakillarini qayerda yig‘di?",
+      s: ["Korinfda", "Afinada", "Fivada", "Xeroniyada"],
+      i: "Mil. avv. 337-yildagi yig‘inda Sparta qatnashmadi. A’zolar o‘zaro urush qilmaslikka kelishdilar.",
+      b: 103,
+      id: "2ddd75",
+    },
+    {
+      t: "Yunoniston va Makedoniya tarixidagi voqealarni tartiblang.",
+      tartib: ["Demosfenning polislarni birlashishga chaqirishi", "Makedoniyaning Xeroniyadagi g‘alabasi", "Korinf ittifoqining tuzilishi", "Filipp II dan keyin Aleksandrning hukmdor bo‘lishi"],
+      i: "Xeroniya jangi mil. avv. 338-yilga, Korinf ittifoqi esa undan bir yil keyinga to‘g‘ri keladi.",
+      b: 104,
+      id: "5df02d",
+    },
+    {
+      t: "Korinf ittifoqi va Makedoniya hukmronligiga oid to‘g‘ri hukmlarni belgilang.",
+      hukm: [
+        ["Ittifoq forslarga qarshi umumiy yurishni rejalashtirgan", true],
+        ["Polislar bir-birining ichki ishiga aralashmaslikka kelishgan", true],
+        ["Sparta Korinf yig‘inini boshqargan", false, "Sparta yig‘inda qatnashmagan."],
+        ["Filipp II Forsga qarshi rejalashtirilgan yurishni shaxsan yakunlagan", false, "U yurishni amalga oshirmasidan vafot etgan."],
+      ],
+      i: "Yunon shaharlari kengashi nizolarni hal qilishi lozim edi, tashqi yurishda esa Makedoniya yetakchilik qilgan.",
+      b: 104,
+      id: "e6064f",
+    },
+    {
+      t: "Korinf ittifoqida yunon shaharlari o‘rtasidagi nizolarni qaysi organ hal qilishi kerak edi?",
+      s: [
+        "Yunon shahar-davlatlari kengashi",
+        "Fors shahanshohining viloyat sudi",
+        "Akropoldagi Afina kohinlari hay’ati",
+        "Beshyuzlar kengashining faqat harbiy bo‘limi",
+      ],
+      i: "Ittifoq shaharlar o‘rtasidagi urushlarni to‘xtatish va Forsga qarshi birgalikda harakat qilishni ko‘zlagan.",
+      b: 103,
+      id: "45e3c9",
+    },
+  ],
+});

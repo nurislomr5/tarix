@@ -1,0 +1,23 @@
+kartochkalar("10-7", {
+  betlar: [49, 52],
+  kartalar: [
+    { tur: "atama", old: "Har beshinchi xonadondan bir kishi", orqa: "Darslikka ko‘ra, Farg‘ona viloyatida mardikorlikka odam olish me’yori", b: 49, id: "9fceca" },
+    { tur: "atama", old: "Pora va ro‘yxatdagi adolatsizlik", orqa: "Badavlat xonadon erkaklari chetda qolib, hatto kambag‘al oilaning yagona erkagi ro‘yxatga kiritilishiga sabab bo‘lgan ikki muammo", b: 49, id: "29a7a0" },
+    { tur: "atama", old: "Urgut, Siyob va Xo‘ja Ahror", orqa: "Samarqand atrofida mardikorlikka qarshi norozilik bo‘lgan hududlardan uchtasi", b: 49, id: "33c1f0" },
+    { tur: "sana", old: "1916-yil iyuli (Dahbed noroziligi)", orqa: "Dahbedda mardikorlikka qarshi norozilik bo‘lib o‘tgan davr", b: 49, id: "8cdc81" },
+    { tur: "atama", old: "Mardikorlik ro‘yxatlari", orqa: "Namoyishchilar mahalliy ma’muriyatdagi adolatsizlikka qarshi norozilik paytida qaysi hujjatlarni yirtib tashlagan?", b: 49, id: "1e9370" },
+    { tur: "sana", old: "1916-yil (Jizzax qo‘zg‘oloni)", orqa: "Jizzaxda mardikorlikka qarshi ommaviy qo‘zg‘olon ko‘tarilgan yil. Darslik Toshkent, Samarqand va atrof qishloqlarda ham norozilik bo‘lganini qayd etadi", b: 50, id: "14f2f9" },
+    { tur: "shaxs", old: "Damin kulol", orqa: "Jizzax hunarmandlari bilan birga oqsoqoldan mardikorlik ro‘yxatini berishni talab qilgan shaxs", b: 50, id: "ec7cb0" },
+    { tur: "atama", old: "Harbiy holat (Jizzax qo‘zg‘oloni)", orqa: "Mardikorlik noroziligi ommaviy tus olganida mustamlaka hukumati Turkistonda qanday tartib e’lon qilgan?", b: 50, id: "6dfec8" },
+    { tur: "atama", old: "O‘lim jazosi (Jizzax qo‘zg‘oloni rahbarlari)", orqa: "Qo‘lga olingan qo‘zg‘olon rahbarlari va faol ishtirokchilariga berilgan jazo", b: 50, id: "c94852" },
+    { tur: "atama", old: "Cho‘lga haydash (Jizzax aholisi)", orqa: "Mustamlaka hukumatiga yordam bermagan ayrim aholini uylaridan chiqarib yuborishda ishlatilgan jazo", b: 50, id: "d4ee79" },
+    { tur: "atama", old: "Harbiy tajriba yetishmasligi (Jizzax qo‘zg‘oloni)", orqa: "Qo‘zg‘olonchilar asosan dehqon va hunarmand bo‘lgani bilan bog‘liq mag‘lubiyat omili", b: 51, id: "e9d4e4" },
+    { tur: "atama", old: "Qishloqlarning yondirilishi (Jizzax atrofida)", orqa: "1916-yilgi qo‘zg‘olon bostirilgach, ko‘p oilalarning uy-joysiz qolishiga sabab bo‘lgan chora", b: 51, id: "b4ab13" },
+    { tur: "atama", old: "Oziq-ovqat taqchilligi va narx-navoning oshishi", orqa: "Yozgi qo‘zg‘olon paytida ekinzorlar va qishloq xo‘jaligi mahsulotlari nobud bo‘lishining ikki iqtisodiy oqibati", b: 51, id: "1eae2b" },
+    { tur: "atama", old: "Boquvchisiz qolgan oilalar (mardikorlik oqibati)", orqa: "Turkiston erkaklari front ortidagi ishlarga safarbar etilgach, ko‘plab oilalar qanday ijtimoiy yo‘qotishga duch kelgan?", b: 51, id: "234d12" },
+    { tur: "atama", old: "Jizzax fojiasi", orqa: "Darslikda mustamlakachilik davrida Turkistondagi eng yirik qo‘zg‘olon sifatida ta’riflangan 1916-yil voqealarining tarixiy nomi", b: 52, id: "7a6f2d" },
+    { tur: "atama", old: "Yengillik va murosa (1916-yilgi qo‘zg‘olon oqibati)", orqa: "1916-yilgi ommaviy qarshilik mustamlaka hukumatini aholi bilan munosabatlarda qanday choralar ko‘rishga majbur qilgan?", b: 52, id: "bc6d1e" },
+    { tur: "shaxs", old: "Miyon Buzruk", orqa: "Birinchi jahon urushi davrida Turkistonda g‘alla yetishmovchiligi qimmatchilik va qahatchilikka aylanganini yozgan, parchasi darslikda berilgan muallif", b: 52, id: "b14d94" },
+    { tur: "atama", old: "G‘alla yetishmovchiligi (Miyon Buzruk bayoni)", orqa: "Miyon Buzrukning urush haqidagi parchasida Turkistonda qimmatchilikni kuchaytirgan qaysi oziq-ovqat muammosi tilga olingan?", b: 52, id: "0b2e6c" },
+  ],
+});

@@ -1,0 +1,81 @@
+mavzu("j6-38", {
+  betlar: [148, 151],
+  savollar: [
+    {
+      t: "Rimda «respublika» so‘zi qanday ma’noni bildirgan?",
+      s: ["Xalq ishi, umumiy ish", "Podshoning meros mulki", "Yakka rahbarning qarori", "Harbiylarning jamoa mulki"],
+      i: "Podsho hokimiyatidan keyin muhim ishlar saylov, muhokama va bir necha mansabdor ishtiroki bilan hal qilina boshlagan.",
+      b: 148,
+      id: "2ef588",
+    },
+    {
+      t: "Rim respublikasining boshqaruv lavozimlarini vazifasi bilan moslashtiring.",
+      moslik: [
+        ["Konsul", "Bir yilga saylanadigan ikki bosh mansabdordan biri"],
+        ["Senator", "Oqsoqollar kengashi a’zosi"],
+        ["Liktor", "Konsulning faxriy qorovuli"],
+        ["Diktator", "Favqulodda vaziyatda olti oygacha hokimiyat oladigan shaxs"],
+      ],
+      i: "Xalq majlisi urush, sulh va muhim mansabdorlarni saylashda, Senat esa qonunlarni muhokama qilishda muhim bo‘lgan.",
+      b: 149,
+      id: "ffd7ea",
+    },
+    {
+      t: "Katta urush paytida Rim rahbariga favqulodda vakolat berildi. U ushbu vakolatni eng ko‘pi bilan qancha saqlay olardi?",
+      s: ["Olti oy", "Bir yil", "Ikki yil", "Uch yil"],
+      i: "Bu lavozim odatdagi konsullarning bir yillik vakolatidan boshqa tartibga ega bo‘lgan.",
+      b: 149,
+      id: "f8631c",
+    },
+    {
+      t: "Plebeylarga zarar qiluvchi qonun taklifiga qarshi xalq tribuni qaysi huquqdan foydalangan?",
+      s: [
+        "Veto qo‘yish huquqidan",
+        "Urush e’lon qilish huquqidan",
+        "Forumni boshqarish huquqidan",
+        "Qo‘shinga boshchilik qilish huquqidan",
+      ],
+      i: "Lotincha veto «taqiqlayman» degani. Tribunning qarshiligi bildirilsa, taklif qabul qilinmagan.",
+      b: 150,
+      id: "1a01ca",
+    },
+    {
+      t: "Rimda yozma qonunlar shakllanishini ketma-ket joylashtiring.",
+      tartib: ["Og‘zaki qonunlar asosida sud yuritilishi", "Plebeylar talabi bilan yozma qonun uchun hay’at tuzilishi", "Plebeylarning Muqaddas tog‘ga ketishi", "O‘n ikki mis jadvalning Forumga qo‘yilishi"],
+      i: "Jadvallar xususiy mulk daxlsizligini belgilagan. Barcha fuqarolar uchun qonuniy tenglik keyinroq qaror topgan.",
+      b: 151,
+      id: "4debf3",
+    },
+    {
+      t: "Dastlabki yozma Rim qonunlari hamma ko‘rishi uchun qayerga joylashtirilgan?",
+      s: ["Forumga", "Amfiteatrga", "Konsullar saroyiga", "Kapitoliy xazinasiga"],
+      i: "Ommaga ochiq yozma matn avvalgi og‘zaki qoidalarni tekshirish va solishtirish imkonini bergan.",
+      b: 151,
+      id: "a3ee47",
+    },
+    {
+      t: "Rim respublikasining ijtimoiy va siyosiy tuzilishiga oid to‘g‘ri hukmlarni aniqlang.",
+      hukm: [
+        ["Rimga ko‘chib kelgan odamlar va avlodlari plebeylar deb atalgan", true],
+        ["Mil. avv. III asr boshlariga kelib Rim fuqarolari qonun oldida teng deb hisoblangan", true],
+        ["Konsullikka nomzodning oq kiyimi uning harbiy unvonini bildirgan", false, "«Kandida»ning oq rangi nomzodning pok vijdonli bo‘lishi kerakligini bildirgan."],
+        ["Rim Senati asosiy lavozim sifatida ikki kishidan tuzilgan", false, "Ikki kishi konsul bo‘lgan, Senat esa darslikda 300 kishilik kengash sifatida ko‘rsatilgan."],
+      ],
+      i: "Dastlab patritsiylar hukmronligi kuchli edi. Plebeylar huquq uchun uzoq kurash olib bordi.",
+      b: 151,
+      id: "bc10dd",
+    },
+    {
+      t: "Plebeylar yozma qonunlarni talab qilganida asosiy muammo nima edi?",
+      s: [
+        "Og‘zaki qoidalar asosida sudlarda adolatsiz hukmlar chiqishi",
+        "Barcha qonunlar juda ko‘p bosma nusxada tarqatilgani",
+        "Sudlar qonun loyihalarini boshqa shaharlarga sotgani",
+        "Rim qonunlari yozilgan lavhalar ta’lim muassasalarida buzilgani",
+      ],
+      i: "Yozma qoidalarni Rimning markaziy maydoniga qo‘yish ularni fuqarolarga ko‘rinarli qilgan.",
+      b: 150,
+      id: "81aa40",
+    },
+  ],
+});

@@ -1,0 +1,97 @@
+mavzu("j6-40", {
+  betlar: [155, 159],
+  savollar: [
+    {
+      t: "Rim legionida kichik bo‘linmalar kattasiga qanday birlashgan?",
+      s: [
+        "Senturiya, kogorta, legion",
+        "Kogorta, legion, senturiya",
+        "Legion, senturiya, kogorta",
+        "Senturiya, legion, kogorta",
+      ],
+      i: "Darslikda senturiya 80 kishidan, legion esa o‘nta kogortadan tashkil topgani ko‘rsatilgan.",
+      b: 156,
+      id: "6c2d92",
+    },
+    {
+      t: "Rim hududining chekka viloyatiga tez yetib borish uchun qo‘shin qaysi infratuzilmaga tayangan?",
+      s: [
+        "Tekis yo‘llar tarmog‘iga",
+        "Arena va amfiteatrlar tarmog‘iga",
+        "Sug‘orish kanallari tarmog‘iga",
+        "Ichki savdo bozorlari tarmog‘iga",
+      ],
+      i: "Chegarada tosh qal’alar qurilgani kabi, viloyatlar bilan markazni bog‘lash ham mudofaani mustahkamlagan.",
+      b: 156,
+      id: "4160f4",
+    },
+    {
+      t: "Rim va Karfagen o‘rtasida birinchi Puni urushini qaysi hudud uchun raqobat keltirib chiqardi?",
+      s: ["Sitsiliya", "Korsika", "Krit oroli", "Kipr"],
+      i: "Rimliklar Karfagenni Puna deb atagan. Birinchi urush tugagach, rimliklar orolni olib, Karfagenni o‘lpon to‘lashga majbur qildi.",
+      b: 157,
+      id: "7093da",
+    },
+    {
+      t: "Puni urushlaridagi voqealarni eng avvalgisidan boshlab joylashtiring.",
+      tartib: ["Birinchi urush natijasida Sitsiliyaning Rimga o‘tishi", "Kann yaqinida Gannibalning g‘alabasi", "Zama yaqinida Ssipionning g‘alabasi", "Uchinchi urushda Karfagenning vayron qilinishi"],
+      i: "Kann mil. avv. 216-yilda, Zama 202-yilda, Karfagenning vayron qilinishi 146-yilda yuz berdi.",
+      b: 158,
+      id: "b1e01c",
+    },
+    {
+      t: "Gannibal Italiyadagi g‘alabalaridan keyin nima uchun Shimoliy Afrikaga qaytdi?",
+      s: [
+        "Ssipion Karfagen joylashgan hududga kelgani uchun",
+        "Rim kuchlari Alpdan Ispaniyaga chekingani uchun",
+        "Karfagen Rim bilan dastlabki savdo bitimini imzolagani uchun",
+        "Sitsiliya Karfagenda harbiy kuch yuborishni so‘ragani uchun",
+      ],
+      i: "Italiya aholisi Karfagen qo‘shinini qo‘llamadi. Rim Shimoliy Afrikada bosim o‘tkazgach, urushning yo‘nalishi o‘zgardi.",
+      b: 158,
+      id: "04cf59",
+    },
+    {
+      t: "Rim harbiy tarixi va boshqaruv atamalarini izohi bilan moslashtiring.",
+      moslik: [
+        ["Triumf", "Senat qarori bilan o‘tkazilgan g‘alaba tantanasi"],
+        ["Provinsiya", "Bosib olingan va Rimga bo‘ysungan hudud"],
+        ["Prokonsul", "Provinsiya noibi"],
+      ],
+      i: "Karfagen Shimoliy Afrika sohilida bo‘lgan. Sitsiliya, Korsika, Sardiniya va Ispaniyaning ayrim hududlari Rimga bo‘ysungan.",
+      b: 159,
+      id: "5a4970",
+    },
+    {
+      t: "Rim nega bosib olingan viloyatlarni «Bo‘lib tashlab, hukmronlik qil!» tamoyili asosida boshqargan?",
+      s: [
+        "Viloyatlar Rimga qarshi birlashmasligi uchun",
+        "Viloyatlar bitta mahalliy qo‘shinga bo‘ysunishi uchun",
+        "Viloyatlar konsullarni umumiy saylovda saylashi uchun",
+        "Viloyatlar mustaqil ittifoqda bitta davlat tuzishi uchun",
+      ],
+      i: "Provinsiyalarga tayinlangan prokonsullar keng vakolatlarga ega bo‘lgan.",
+      b: 159,
+      id: "c59f38",
+    },
+    {
+      t: "Rim qo‘shini va g‘alaba tantanasiga oid to‘g‘ri hukmlarni belgilang.",
+      hukm: [
+        ["Armiyaga 17 yoshga yetgan erkak fuqarolar olinishi mumkin edi", true],
+        ["Triumfda g‘olib sarkarda lavr gulchambari taqqan", true],
+        ["Bir legion faqat bir senturiyadan tashkil topgan", false, "Legion bir nechta kogortaga, kogortalar senturiyalarga bo‘lingan."],
+        ["Davlat chegarasida tosh qal’alar qurish taqiqlangan", false, "Rim chegaralarda mudofaa qal’alari qurgan."],
+      ],
+      i: "Dastlab yer egalari jalb qilingan qo‘shin keyinchalik doimiylashdi. Senat harbiy g‘alabalarni ommaviy marosim bilan nishonlagan.",
+      b: 156,
+      id: "f7d183",
+    },
+    {
+      t: "Ikkinchi Puni urushida Gannibal Ispaniyadan Shimoliy Italiyaga qaysi tog‘lar orqali kirgan?",
+      s: ["Alp tog‘lari orqali", "Apennin tog‘lari orqali", "Bolqon tog‘lari orqali", "Karpat tog‘lari orqali"],
+      i: "Karfagen sarkardasi Italiyada mil. avv. 216-yilgi Kann jangida g‘alaba qozongan.",
+      b: 157,
+      id: "f7a6ed",
+    },
+  ],
+});

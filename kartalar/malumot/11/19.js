@@ -1,0 +1,23 @@
+kartochkalar("11-19", {
+  betlar: [120, 124],
+  kartalar: [
+    { tur: "sana", old: "1992 va 1998-yillar (Rossiya bilan hamkorlik)", orqa: "Davlatlararo munosabatlar va do‘stlik asoslari shartnomasi hamda 1998–2007-yillarga iqtisodiy hamkorlikni chuqurlashtirish shartnomasi imzolangan yillar", b: 120, id: "4f632f" },
+    { tur: "sana", old: "2004 va 2005-yillar (Rossiya bilan strategik sheriklik va ittifoqchilik)", orqa: "Mos ravishda O‘zbekiston–Rossiya strategik sheriklik va Moskvada ittifoqchilik munosabatlari shartnomalari tuzilgan yillar", b: 120, id: "e2cc14" },
+    { tur: "sana", old: "2012 va 2013-yillar (Toshkent va Moskva uchrashuvlari)", orqa: "Toshkentda strategik sheriklikni chuqurlashtirish deklaratsiyasi qabul qilingan va keyingi aprelda Islom Karimov Vladimir Putin bilan Moskvada uchrashgan yillar", b: 120, id: "c9644f" },
+    { tur: "sana", old: "2017-yil apreli (Rossiyaga davlat tashrifi)", orqa: "Shavkat Mirziyoyev tashrifi yakunida siyosat, savdo, sarmoya va boshqa sohalarda jami 16 mlrd dollarlik 55 hujjat imzolangan oy", b: 120, id: "8282f6" },
+    { tur: "sana", old: "1991-yil 27-dekabr (Xitoy mustaqillikni tan olishi)", orqa: "Xitoy Xalq Respublikasi O‘zbekiston mustaqilligini tan olgan sana. Diplomatik munosabatlar 1992-yil yanvarda o‘rnatilgan", b: 121, id: "74bb75" },
+    { tur: "sana", old: "2005 va 2010-yillar (Xitoy bilan do‘stlik va hamkorlik)", orqa: "Do‘stlik va sheriklik shartnomasi hamda munosabatlarni har tomonlama chuqurlashtirish qo‘shma deklaratsiyasi imzolangan yillar", b: 121, id: "cd8fe2" },
+    { tur: "atama", old: "Xitoy bilan strategik sheriklik hujjatlari", orqa: "2012-yilda strategik sheriklik, 2013-yilda uni chuqurlashtirish e’lon qilingan. 2024-yil 24-yanvardagi bayonot bilan har qanday sharoitda har tomonlama strategik sheriklik darajasiga chiqilgan", b: 121, y: "Tashqi ishlar vazirligi, O‘zbekiston tashqi siyosati", id: "fc3d9f" },
+    { tur: "sana", old: "2017-yil 11–13-may (Xitoyga davlat tashrifi)", orqa: "Shavkat Mirziyoyev va Si Szinpin qo‘shma bayonot imzolagan, tashrif davomida jami 23 mlrd dollarlik 105 hujjat tuzilgan kunlar", b: 121, id: "963dd4" },
+    { tur: "sana", old: "1992-yil fevrali va marti (AQSH bilan munosabatlar)", orqa: "AQSH davlat kotibi kelib, diplomatik munosabatlar o‘rnatilgan va keyin Toshkentda AQSH elchixonasi ochilgan oylar", b: 122, id: "a082b8" },
+    { tur: "sana", old: "1996-yil iyuni (Islom Karimov va Bill Klinton)", orqa: "Siyosiy, iqtisodiy va xavfsizlik masalalari muhokama qilingan AQSH tashrifi oyi. Shu yili O‘zbekistonning AQSHdagi elchixonasi ochilgan", b: 122, id: "983a3f" },
+    { tur: "sana", old: "2002-yil marti (Islom Karimovning AQSHga tashrifi)", orqa: "Rasmiy delegatsiya AQSHga borgan oy. O‘sha yili Islom Karimovga Amerika jamoatchiligining «Xalqaro miqyosdagi lider» mukofoti berilgan", b: 122, id: "976780" },
+    { tur: "sana", old: "2017-yil mayi (Ar-Riyodda ilk uchrashuv)", orqa: "Shavkat Mirziyoyev va Donald Tramp AQSH va arab-musulmon davlatlari sammitida ilk bor uchrashgan oy", b: 122, id: "ba2233" },
+    { tur: "sana", old: "2017-yil 19-sentabr (Nyu-Yorkdagi uchrashuv)", orqa: "Shavkat Mirziyoyev BMT Bosh Assambleyasining 72-sessiyasi doirasida BMT Bosh kotibi Antoniu Guterrish bilan uchrashgan sana", b: 123, id: "78f886" },
+    { tur: "obida", old: "Registon maydonining maketi (BMT)", orqa: "72-sessiya doirasida BMTning Nyu-Yorkdagi binosiga o‘rnatilgan Samarqand yodgorligi nusxasi", b: 123, id: "3f743d" },
+    { tur: "shaxs", old: "Kristin Lagard va Jim Yeng Kim", orqa: "Nyu-Yorkda O‘zbekiston Prezidenti bilan uchrashgan Xalqaro valuta jamg‘armasi boshqaruv direktori va Jahon banki prezidenti", b: 123, id: "d3a436" },
+    { tur: "atama", old: "AQSHdagi vatandoshlar bilan uchrashuv", orqa: "2017-yilgi safarda chet elda yashayotgan o‘zbekistonliklar ilm-fan, ta’lim, texnologiya va investitsiya sohalari yuzasidan fikr almashgan tadbir", b: 123, id: "b37830" },
+    { tur: "atama", old: "Strategik sherik (tashqi siyosat)", orqa: "Uzoq muddatli muhim yo‘nalishlarda bitim va muvofiqlashtirilgan hamkorlikka tayanuvchi davlat. Mavzu Rossiya, Xitoy va AQSH bilan munosabatlarni taqqoslaydi", b: 124, id: "eea3be" },
+    { tur: "atama", old: "Rossiya, Xitoy va AQSH (tashriflar taqqoslanishi)", orqa: "2017-yilda Rossiya bilan 55, Xitoy bilan 105 hujjat imzolangan. AQSH safari BMT 72-sessiyasi va vatandoshlar bilan uchrashuvni qamragan (120–123-betlar)", b: 124, id: "2dd5fb" },
+  ],
+});

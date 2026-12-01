@@ -1,0 +1,23 @@
+kartochkalar("6-5", {
+  betlar: [25, 27],
+  kartalar: [
+    { tur: "atama", old: "Xettlar", orqa: "Kichik Osiyoda temirdan dastlab mehnat qurollari yasay boshlagan xalq", b: 25, id: "c2994a" },
+    { tur: "sana", old: "mil. avv. XIV–XIII asrlar", orqa: "Kichik Osiyodagi xettlar temirdan birinchi bo‘lib foydalana boshlagan davr", b: 25, id: "b4da62" },
+    { tur: "atama", old: "Erish harorati (temir)", orqa: "Temirga ishlov berishni misga qaraganda qiyinlashtirgan fizik xususiyat, darslikda taxminan 1500 °C deb berilgan", b: 25, id: "08686a" },
+    { tur: "atama", old: "Mesopotamiya, Eron va Kavkazorti", orqa: "Xettlardan keyin temirdan foydalana boshlagan, Kichik Osiyoga qo‘shni o‘lkalar guruhi", b: 25, id: "9660c9" },
+    { tur: "shaxs", old: "Tutanxamon", orqa: "Maqbarasidan eng dastlabki temir zeb-ziynatlari topilgan Misr fir’avni", b: 26, id: "e6e03f" },
+    { tur: "obida", old: "Maykop qo‘rg‘oni", orqa: "Kavkazdagi, qadimgi temir taqinchoqlar topilgan yodgorlik", b: 26, id: "f36f41" },
+    { tur: "atama", old: "Temir omoch va bolta", orqa: "Katta maydonlarga ishlov berish imkonini yaratgan ikki mehnat quroli", b: 26, id: "ba13c3" },
+    { tur: "sana", old: "mil. avv. IX–VIII asrlar (O‘rta Osiyo temir qurollari)", orqa: "O‘rta Osiyodan topilgan temirdan yasalgan ilk mehnat qurollari mansub davr", b: 26, id: "6d9b2c" },
+    { tur: "atama", old: "Harbiy demokratiya", orqa: "Ilk davlatchilikka o‘tishda qabila ittifoqlariga saylangan harbiy sardorlar yetakchilik qilgan boshqaruv shakli", b: 26, id: "1609a1" },
+    { tur: "atama", old: "Kohinlar, jangchilar, dehqonlar va hunarmandlar", orqa: "O‘rta Osiyoda temir asri boshlarida aholi bo‘lingan to‘rtta ijtimoiy guruh", b: 26, id: "2e329a" },
+    { tur: "sana", old: "mil. avv. VI–V asrlar (bronza qozon)", orqa: "Temir davri mavzusida tasvirlangan bronza qozon mansub davr", b: 26, id: "9fdeda" },
+    { tur: "atama", old: "Nmana", orqa: "«Avesto»da O‘rta Osiyo jamiyati asosini tashkil etgan katta patriarxal oilaning nomi", b: 27, id: "503cb0" },
+    { tur: "atama", old: "Vis", orqa: "«Avesto»da bir necha katta patriarxal oila birlashuvidan hosil bo‘lgan urug‘ jamoasi", b: 27, id: "a15150" },
+    { tur: "atama", old: "Varzana", orqa: "«Avesto»da hududiy qo‘shnichilik jamoasining nomi", b: 27, id: "018aca" },
+    { tur: "atama", old: "Zantu", orqa: "«Avesto»da hududiy qo‘shnichilik jamoalari birlashib hosil qilgan qabilaning nomi", b: 27, id: "0e4acf" },
+    { tur: "atama", old: "Dax’yu", orqa: "«Avesto»da o‘z yerini himoya qilish uchun uyushgan bir qancha qabilaning ittifoqi", b: 27, id: "a920ac" },
+    { tur: "sana", old: "mil. avv. VII–VI asrlar (temir pichoq)", orqa: "Temir davri mavzusida tasvirlangan pichoq mansub davr", b: 27, id: "2132ec" },
+    { tur: "sana", old: "mil. avv. 1-ming yillik (temir xanjar)", orqa: "Temirdan ishlangan xanjar va qin namunasiga darslikda berilgan sana", b: 27, id: "430864" },
+  ],
+});

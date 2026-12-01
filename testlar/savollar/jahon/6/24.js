@@ -1,0 +1,88 @@
+mavzu("j6-24", {
+  betlar: [93, 97],
+  savollar: [
+    {
+      t: "Afinada erkak fuqarolar yangi qonunlarni muhokama qilish uchun qaysi maydonda yig‘ilganlar?",
+      s: ["Agorada", "Akropolda", "Palestrada", "Pireyda"],
+      i: "Maydon shahar markazida joylashgan. Fuqarolar oyiga to‘rt marta yig‘ilib, ovoz bergan.",
+      b: 93,
+      id: "4085b8",
+    },
+    {
+      t: "Mil. avv. 621-yilga oid qattiq jazolari bilan mashhur Afina qonunlarini kim tuzgan?",
+      s: ["Drakont", "Solon", "Perikl", "Fidiy"],
+      i: "Qonunlarning o‘ta og‘irligi afinaliklar noroziligiga sabab bo‘lgan.",
+      b: 94,
+      id: "7e0fac",
+    },
+    {
+      t: "Solon islohotidan so‘ng afinalik dehqon qarzi tufayli qullikka tushishi mumkinmi?",
+      s: [
+        "Yo‘q, qarz tufayli qullikka aylantirish bekor qilindi",
+        "Ha, dehqonning oilasi bilan birga qullikka berilishi shart bo‘ldi",
+        "Ha, qarzdor faqat o‘z mulkini sotishdan bosh tortganda qul bo‘ldi",
+        "Yo‘q, faqat barcha yerlarini aristokratlarga bergan taqdirda",
+      ],
+      i: "Mil. avv. 594-yilgi islohotlar Xalq majlisini tikladi va qarzdor dehqonlarning ahvolini yengillashtirdi.",
+      b: 95,
+      id: "752ac7",
+    },
+    {
+      t: "Afina boshqaruv organlarini vakolati bilan moslashtiring.",
+      moslik: [
+        ["Xalq majlisi", "Qonun va muhim xarajatlarni tasdiqlash"],
+        ["Beshyuzlar kengashi", "Kundalik joriy masalalarni hal qilish"],
+        ["Xalq sudi", "Ayblov va himoyani eshitish"],
+        ["Strateg", "Darslikka ko‘ra Beshyuzlar kengashiga rahbarlik"],
+      ],
+      i: "Xalq majlisiga yigirma yoshdan, Xalq sudiga o‘ttiz yoshdan boshlab fuqarolar jalb qilingan.",
+      b: 96,
+      id: "d8da43",
+    },
+    {
+      t: "Afina fuqarosi saylagan mansabdor o‘z vazifasini bajarmadi. Majlis qanday chora ko‘ra olgan?",
+      s: [
+        "Uni muddati tugamasidan lavozimdan ozod qilish",
+        "Uning vakolatini ovoz berishsiz doimiy qilish",
+        "Uni majlisda hisobot berishdan ozod qilish",
+        "Mansabni uning merosxo‘riga topshirish",
+      ],
+      i: "Saylangan shaxslar majlisga hisobot berib turgan, lavozim meros bo‘lib o‘tmagan.",
+      b: 96,
+      id: "c55a39",
+    },
+    {
+      t: "Afina siyosiy tarixidagi burilishlarni qadimgisidan boshlab joylashtiring.",
+      tartib: ["Drakont qonunlarining joriy etilishi", "Solon islohotlari", "Perikl davrida demokratiyaning ravnaqi", "Perikl vafotidan keyin ayrim qonunlarning bekor qilinishi"],
+      i: "Drakont qonunlari mil. avv. 621-yilda, Solon islohotlari 594-yilda, Periklning strateglik davri 443–429-yillarda bo‘lgan.",
+      b: 96,
+      id: "1cf394",
+    },
+    {
+      t: "Perikl tashabbusi bilan Akropolda qurilgan Parfenon kimga bag‘ishlangan?",
+      s: ["Iloha Afinaga", "Iloh Zevsga", "Iloh Apollonga", "Iloha Geraga"],
+      i: "Perikl davrida shahar qurilishi rivojlangan, uning do‘stlari orasida tarixchi Gerodot va haykaltarosh Fidiy bor edi.",
+      b: 97,
+      id: "e507a2",
+    },
+    {
+      t: "Afinadagi demokratiyaga oid to‘g‘ri hukmlarni belgilang.",
+      hukm: [
+        ["Perikl davlat lavozimlarida ishlaganlarga haq to‘lashni joriy qilgan", true],
+        ["Xalq majlisi harbiy va qurilish xarajatlari bo‘yicha ham ovoz bergan", true],
+        ["Meteklar va ayollar Xalq majlisida erkak fuqarolar bilan teng ovoz bergan", false, "Qonunlarni muhokama qilish va ovoz berish huquqi erkak fuqarolarga tegishli edi."],
+        ["Aristokratlar oddiy xalqning yunoncha nomi edi", false, "Oddiy xalq «demos», aslzodalar «aristokratlar» deb atalgan."],
+      ],
+      i: "«Demos» xalq, «kratos» hokimiyat degan ma’noni anglatadi. Qadimgi Afinada siyosiy ishtirok fuqarolik bilan cheklangan.",
+      b: 97,
+      id: "45f5c8",
+    },
+    {
+      t: "Mil. avv. 443–429-yillarda darslikka ko‘ra kim 15 bor strateg etib saylangan?",
+      s: ["Perikl", "Drakont", "Solon", "Miltiad"],
+      i: "Afina aynan shu davrda siyosiy qudratga erishgan va Akropoldagi katta qurilishlar boshlangan.",
+      b: 96,
+      id: "2c40c4",
+    },
+  ],
+});

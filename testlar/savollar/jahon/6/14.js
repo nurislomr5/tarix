@@ -1,0 +1,88 @@
+mavzu("j6-14", {
+  betlar: [57, 60],
+  savollar: [
+    {
+      t: "Ahamoniylar davlatiga qachon va qaysi hududda asos solingan?",
+      s: [
+        "Mil. avv. VI asrda hozirgi Eronda",
+        "Mil. avv. VIII asrda hozirgi Livanda",
+        "Mil. avv. VII asrda hozirgi Misrda",
+        "Mil. avv. IV asrda hozirgi Turkiyada",
+      ],
+      i: "Bu hududda ilgari kassiylar va elamiylar yashagan, keyin midiyaliklar va forslar ham joylashgan.",
+      b: 57,
+      id: "10cab4",
+    },
+    {
+      t: "Qadimgi Eron davlatlari va hukmdorlarini ular bilan bog‘liq ma’lumotga moslashtiring.",
+      moslik: [
+        ["Elam", "Mil. avv. III ming yillikda Suza markaz bo‘lgan davlat"],
+        ["Midiya", "Kiaksar davrida Bobil bilan ittifoq tuzgan davlat"],
+        ["Kir II", "Forslarni birlashtirib, Lidiya va Bobilni egallagan hukmdor"],
+        ["Kambiz II", "Misrni Fors davlatiga qo‘shgan hukmdor"],
+      ],
+      i: "Eron karvon yo‘llari chorrahasida bo‘lgan. Tog‘oldi vodiylarida dehqonchilik, dashtda chorvachilik rivojlangan.",
+      b: 58,
+      id: "3b24a8",
+    },
+    {
+      t: "Mil. avv. 558-yilda forslarni o‘z hokimiyati ostida kim birlashtirdi?",
+      s: ["Kir II", "Kambiz II", "Doro I", "Kserks"],
+      i: "Midiya bo‘ysundirilgach, bu hukmdor Armaniston, Lidiya va Bobilga tomon yurishlarni davom ettirgan.",
+      b: 58,
+      id: "f54ed2",
+    },
+    {
+      t: "Qaysi hukmdor mil. avv. 522-yilda taxtga chiqib, bosib olingan hududlardagi qo‘zg‘olonlarni bostirgan?",
+      s: ["Doro I", "Kir II", "Kambiz II", "Kiaksar"],
+      i: "U hukmronlik qilgan davrda saltanat Shimoliy Hindistondan O‘rtayer dengizigacha cho‘zilgan.",
+      b: 58,
+      id: "72d8dc",
+    },
+    {
+      t: "Savdogar Fors saltanatining turli viloyatlarida bir xil oltin tanga bilan to‘lay oldi. U qaysi tangani ishlatgan?",
+      s: ["Darik", "Draxma", "Denariy", "Sestertsiy"],
+      i: "Doro I savdoni yengillashtirgan yagona pul bilan birga «shoh yo‘li»ni ham bunyod ettirgan.",
+      b: 59,
+      id: "7816c6",
+    },
+    {
+      t: "Doro I tuzgan harbiy-ma’muriy o‘lkalar qanday atalgan?",
+      s: ["Satrapliklar", "Shahar-polislar", "Nomlar", "Prefekturalar"],
+      i: "Bu taqsimot ulkan saltanatni hududlar orqali boshqarish imkonini bergan.",
+      b: 59,
+      id: "3f692d",
+    },
+    {
+      t: "Ahamoniylar tarixidagi voqealarni qadimgisidan boshlab joylashtiring.",
+      tartib: ["Kir II ning forslarni birlashtirishi", "Kambiz II ning Misrni egallashi", "Doro I ning saltanat taxtiga chiqishi", "Aleksandrning Fors davlatini egallashi"],
+      i: "Kir II dan so‘ng Kambiz II Misrni egalladi. Doro I mil. avv. 522-yilda, Aleksandr esa mil. avv. 330-yilda muhim burilish yasadi.",
+      b: 59,
+      id: "0948d7",
+    },
+    {
+      t: "Ahamoniylar davri madaniyati va siyosatiga oid to‘g‘ri hukmlarni belgilang.",
+      hukm: [
+        ["Suza va Ekbatana muhim savdo markazlari edi", true],
+        ["Behistun, Naqshi Rustam va Persepol bitiklari muhim voqealar haqida ma’lumot beradi", true],
+        ["Persepoldagi bo‘rtma tasvirlarda bo‘ysundirilgan elatlar hech qachon tasvirlanmagan", false, "Tasvirlarda elatlarning o‘lpon olib kelayotgan vakillari bor."],
+        ["Doro I ning yunon koloniyalari va Frakiyani egallashi yunon-fors munosabatlarini tinchlantirdi", false, "Bu yunon-fors urushlarining boshlanishiga sabab bo‘lgan."],
+      ],
+      i: "Saroy tasvirlari va mixxatli bitiklar davlat tuzilishi hamda yurishlarni o‘rganish uchun manba bo‘ladi.",
+      b: 60,
+      id: "a0b115",
+    },
+    {
+      t: "Doro I ning «shoh yo‘li» qaysi yo‘nalishda qurilgan?",
+      s: [
+        "Persepoldan O‘rtayer dengizi tomon",
+        "Suzadan Gang daryosining quyi oqimi tomon",
+        "Ekbatanadan Nil daryosining janubi tomon",
+        "Bobildan Qizil dengizning janubiy qirg‘og‘i tomon",
+      ],
+      i: "Savdo yo‘li va yagona oltin tanga saltanatning olis hududlari o‘rtasida aloqa qilishni osonlashtirgan.",
+      b: 59,
+      id: "8c31fe",
+    },
+  ],
+});

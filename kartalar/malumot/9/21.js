@@ -1,0 +1,23 @@
+kartochkalar("9-21", {
+  betlar: [120, 122],
+  kartalar: [
+    { tur: "atama", old: "Massagetlar (qoraqalpoq ajdodlari)", orqa: "Darslikka ko‘ra, Orol dengizining janubiy sohillarida yashagan, qoraqalpoqlarning eng qadimgi ajdodlaridan sanalgan qabilalar", b: 120, id: "620667" },
+    { tur: "sana", old: "XI asr (qoraqalpoq xalqining shakllanishi)", orqa: "Quyi Amudaryoda turkiy bijanak qabilasi negizida qoraqalpoq xalqining shakllanish jarayoni yakunlangan asr", b: 120, id: "27545f" },
+    { tur: "atama", old: "G‘arbiy Xorazm, Ustyurt va Volga sohili", orqa: "Oltin O‘rda hukmronligi davrida qoraqalpoqlar yashagan uch hudud", b: 120, id: "0b4dd2" },
+    { tur: "atama", old: "No‘g‘ay xonligi (qoraqalpoqlar tarixi)", orqa: "XV asr ikkinchi yarmidan XVI asr ikkinchi yarmigacha qoraqalpoqlar tarkibida yashagan davlat", b: 120, id: "a5d825" },
+    { tur: "sana", old: "1557–1558-yillar (No‘g‘ay xonligidagi ocharchilik)", orqa: "Ashtarxon Rossiyaga o‘tgach, No‘g‘ay xonligida ikki yil ekin bitmay, ocharchilik ko‘chishni kuchaytirgan davr", b: 120, id: "d4c081" },
+    { tur: "atama", old: "Sirdaryo sohillari (No‘g‘ay xonligidan ko‘chish)", orqa: "Amudaryo bo‘yidagi avvalgi yerlar suvsiz bo‘lgani uchun qoraqalpoqlar No‘g‘ay xonligidan ketib qayerga joylashgan?", b: 120, id: "052a2b" },
+    { tur: "sana", old: "XVII asr boshlari (Amudaryo o‘zani)", orqa: "Amudaryo eski o‘zaniga qaytib Orolga quyila boshlagach, qoraqalpoqlar qadimiy yerlarini qayta o‘zlashtirishga kirishgan davr", b: 121, id: "f1906b" },
+    { tur: "atama", old: "Orol (Aran) davlati", orqa: "XVII asrda Xiva xonligining shimolida qoraqalpoqlar va Xorazmga ko‘chgan o‘zbeklar birgalikda tuzgan davlat", b: 121, id: "e78133" },
+    { tur: "atama", old: "Farg‘ona vodiysi (qoraqalpoqlar ko‘chishi)", orqa: "XVIII asrda qoraqalpoqlarning bir qismi ko‘chib o‘tgan vodiy. Asosiy qismi XIX asr boshlarida quyi Amudaryoga ko‘chgan", b: 121, id: "f6160c" },
+    { tur: "sana", old: "1598-yil (qoraqalpoqlar nomi qayd etilishi)", orqa: "Abdullaxon II Sig‘noqdagi Ziyovuddin maqbarasiga bergan yorliqnomada qoraqalpoq xalqi nomi to‘liq qayd etilgan yil", b: 121, id: "262d29" },
+    { tur: "asar", old: "Qoraqalpoqnoma (etnik tarix)", orqa: "To‘lepbergen Qayipbergenovning qoraqalpoq nomi va xalqning ko‘chishlari haqida ma’lumot beruvchi asari", b: 121, id: "796bb8" },
+    { tur: "atama", old: "Qipchoq dashti qabilalari (qoraqalpoq etnogenezi)", orqa: "Darslikda qoraqalpoq tiliga ta’sir ko‘rsatgani va xalqning shakllanishida muhim o‘rin tutgani aytilgan qabilalar", b: 121, id: "ea6e81" },
+    { tur: "atama", old: "Chyorniye klobuki", orqa: "XII asr rus manbalarida qoraqalpoqlarga nisbatan qo‘llangan nom. Mahalliy manbalarda «qora bo‘rkli» shakli ham uchraydi", b: 122, id: "6a1af0" },
+    { tur: "atama", old: "Qoraqalpoq (etnonim)", orqa: "Olimlar talqiniga ko‘ra, o‘g‘uz-bijanak qabilalari qalpog‘ining shakli va rangiga ishora qiluvchi, qipchoq tiliga mansub xalq nomi", b: 122, id: "8900aa" },
+    { tur: "sana", old: "1714-yil (Sirdaryo bo‘yi qoraqalpoqlari)", orqa: "Eshmuhammad boshchiligida Sirdaryo bo‘yidagi qoraqalpoq yetakchilari alohida davlatga birlashgan yil", b: 122, id: "960adb" },
+    { tur: "shaxs", old: "Eshmuhammad (Eshimxon)", orqa: "Sirdaryo bo‘yidagi qoraqalpoqlarni 1714-yilda birlashtirgan hukmdor", b: 122, id: "77880a" },
+    { tur: "atama", old: "Kichik juz (Sirdaryodagi qoraqalpoqlar)", orqa: "Yangi qoraqalpoq davlati iqtisodiy-siyosiy jihatdan qaram bo‘lib qolgan qozoq xonligi", b: 122, id: "e364fa" },
+    { tur: "atama", old: "Yasoq (qoraqalpoqlar va Kichik juz)", orqa: "Qoraqalpoqlar Kichik juzga harbiy jangchi berish bilan birga to‘lashga majbur bo‘lgan o‘lpon", b: 122, id: "f933ed" },
+  ],
+});

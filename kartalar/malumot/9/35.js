@@ -1,0 +1,23 @@
+kartochkalar("9-35", {
+  betlar: [181, 183],
+  kartalar: [
+    { tur: "sana", old: "XVI asr boshlari (Turkistonning dastlabki bo‘linishi)", orqa: "Temuriylar davridagi yagona saltanat darslik bayonida dastlab ikki o‘zbek xonligiga bo‘lingan davr", b: 181, id: "366cc0" },
+    { tur: "sana", old: "1709-yil (Turkistonda uchinchi xonlik)", orqa: "Farg‘onada mustaqil davlat paydo bo‘lib, Turkistondagi o‘zbek xonliklari soni uchtaga yetgan yil", b: 181, id: "03784d" },
+    { tur: "atama", old: "Mang‘it, qo‘ng‘irot va ming (uch xonlik sulolalari)", orqa: "Mos ravishda Buxoro amirligi, Xiva va Qo‘qon xonliklarida hokimiyat yuritgan sulola va urug‘ vakillari", b: 181, id: "a75146" },
+    { tur: "atama", old: "Farg‘onaning ajralishini tan olmaslik", orqa: "Buxoro amirining Qo‘qon davlatiga nisbatan qanday siyosati urush va hudud talashishga sabab bo‘lgan?", b: 181, id: "d68f63" },
+    { tur: "sana", old: "XV asr oxirlari (Yevropada markazlashuv)", orqa: "Fransiya va Angliya kabi markazlashgan kuchli Yevropa davlatlari qaror topgan davr", b: 181, id: "f18bd8" },
+    { tur: "sana", old: "XVIII asr (Britaniyada sanoat to‘ntarilishi)", orqa: "Buyuk Britaniyada mashinalar ishlab chiqarishda keng qo‘llanib, qo‘l mehnatini siqib chiqara boshlagan davr", b: 182, id: "686470" },
+    { tur: "sana", old: "1825-yil (ilk temiryo‘l)", orqa: "Darslikda ilk temiryo‘l qurilishi uchun berilgan yil", b: 182, id: "d355f6" },
+    { tur: "atama", old: "Cho‘yan, temir va po‘lat", orqa: "Temiryo‘llar qurila boshlagach ehtiyoji keskin ortgan uch metall mahsulot", b: 182, id: "e9b6a6" },
+    { tur: "atama", old: "Parovozsozlik", orqa: "Temiryo‘l qurilishi rivojlanishi bilan paydo bo‘lgan, bug‘ mashinalari asri bilan bog‘liq yangi sanoat tarmog‘i", b: 182, id: "549789" },
+    { tur: "sana", old: "XIX asrning 40-yillari (Yevropa qishloq xo‘jaligi)", orqa: "Darslikka ko‘ra, qishloq xo‘jaligida ham mashinalar va kimyoviy o‘g‘itdan foydalanila boshlagan davr", b: 182, id: "9c1f04" },
+    { tur: "atama", old: "Tijorat banklari (Yevropa sanoatlashuvi)", orqa: "Temiryo‘l va yirik korxonalar katta mablag‘ talab qilishi natijasida qudrati ortib, xalqaro miqyosda ishlay boshlagan muassasalar", b: 182, id: "2c2bc5" },
+    { tur: "atama", old: "Yerning davlat mulki bo‘lib qolishi", orqa: "Darslik tahlilida Yevropadagi xususiy yer egaligidan farq qilgan, Turkistonda saqlanib qolgan mulkchilik tartibi", b: 182, id: "5fb6aa" },
+    { tur: "atama", old: "Ikki barobar (jon boshiga daromad)", orqa: "Darslikka ko‘ra, XIX asr boshlarida Yevropa aholi jon boshiga daromad bo‘yicha Osiyodan qancha o‘zib ketgan?", b: 183, id: "dc0273" },
+    { tur: "atama", old: "Oilaviy hunarmandchilik", orqa: "Darslikda Osiyoda fabrika ishlab chiqarishigacha yuksalmagan, ko‘pincha uy xo‘jaligi doirasida rivojlangan ishlab chiqarish shakli", b: 183, id: "5e1d5b" },
+    { tur: "atama", old: "Ekstensiv rivojlanish", orqa: "Texnika qo‘llanishi cheklangan xo‘jalikda unumdorlikni oshirish orqali o‘sish o‘rniga yetakchi bo‘lib qolgan rivojlanish usuli", b: 183, id: "25e798" },
+    { tur: "atama", old: "Yagona ichki bozor (Turkiston xonliklari)", orqa: "Xonliklarga bo‘linish natijasida Turkiston hududida qanday iqtisodiy makon shakllanmay qolgan?", b: 183, id: "755b53" },
+    { tur: "sana", old: "XVI asr (dengiz savdo yo‘llari)", orqa: "Dengiz savdo yo‘llari ochilishi natijasida Buyuk ipak yo‘lining ahamiyati kamaygan davr", b: 183, id: "3f94ef" },
+    { tur: "sana", old: "XIX asrning ikkinchi yarmi (Turkiston mustamlakaga aylanishi)", orqa: "Darslik Turkistonning siyosiy bo‘linishi va iqtisodiy zaiflashuvi natijasida Rossiya imperiyasi mustamlakasiga aylangan davr", b: 183, id: "cc88b2" },
+  ],
+});

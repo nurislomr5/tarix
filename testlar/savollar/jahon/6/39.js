@@ -1,0 +1,91 @@
+mavzu("j6-39", {
+  betlar: [152, 155],
+  savollar: [
+    {
+      t: "Rim shahriga suv bir necha qavatli ko‘prikka o‘xshagan inshoot orqali keldi. Inshoot qanday atalgan?",
+      s: ["Akveduk", "Forum", "Amfiteatr", "Triumf arkasi"],
+      i: "Akveduk gravitatsiya bilan suvni shahar ichidagi quvurlar va foydalanish joylariga yetkazishga imkon bergan.",
+      b: 152,
+      id: "f717fb",
+    },
+    {
+      t: "Rim shahridagi buyum va joylarni vazifasi bilan moslashtiring.",
+      moslik: [
+        ["Mozaika", "Shisha yoki tosh parchalaridan tuzilgan tasvir"],
+        ["Freska", "Xom suvoq ustiga chizilgan rasm"],
+        ["Forum", "Bozor, yig‘ilish va ibodatxona joylashgan markaz"],
+        ["Toga", "Kishining yoshini yoki ijtimoiy mavqeini bildirgan libos"],
+      ],
+      i: "Badavlat rimliklarning villalarida isitiladigan pol va suv quvurlari bo‘lishi mumkin edi.",
+      b: 152,
+      id: "f74244",
+    },
+    {
+      t: "Rimlik o‘g‘il bolaning libosi va yoshiga oid bosqichlarni tartiblang.",
+      tartib: ["Pushti yo‘lli togani kiyib yurish", "O‘n to‘rt yoshda voyaga yetgan deb hisoblanish", "Oppoq togaga o‘tish"],
+      i: "Toganing rangi va bezagi odamning yoshiga hamda jamiyatdagi mavqeiga ishora qilgan.",
+      b: 152,
+      id: "e72a60",
+    },
+    {
+      t: "Rim xudolarini homiylik sohalari bilan moslashtiring.",
+      moslik: [
+        ["Yupiter", "Osmon va Rim davlatining himoyasi"],
+        ["Mars", "Urush"],
+        ["Neptun", "Dengiz"],
+        ["Vulqon", "Olov va temirchilik"],
+      ],
+      i: "Rim xudolarining bir qismi yunon ilohlariga o‘xshatilgan. Muhim ishlardan oldin qurbonlik bag‘ishlangan.",
+      b: 153,
+      id: "9f24ed",
+    },
+    {
+      t: "Rim diniy e’tiqodidagi ilohlarni tegishli sohalar bilan moslashtiring.",
+      moslik: [
+        ["Merkuriy", "Savdo-sotiq"],
+        ["Morfey", "Uyqu"],
+        ["Diana", "Ov"],
+        ["Venera", "Bahor va sevgi"],
+      ],
+      i: "Turli ilohlar xo‘jalik, kundalik hayot va huquq bilan bog‘langan.",
+      b: 153,
+      id: "8c58c3",
+    },
+    {
+      t: "Rim diniy marosimlaridagi kishilar va joyni vazifasi bilan moslashtiring.",
+      moslik: [
+        ["Pontifiklar", "Marosim qoidalari va bayramlar taqvimini nazorat qilish"],
+        ["Avgurlar", "Tabiat alomatlari asosida fol ochish"],
+        ["Vestalkalar", "Vesta ibodatxonasidagi muqaddas olovni saqlash"],
+        ["Altar", "Qurbonlik keltiriladigan ko‘tarma joy"],
+      ],
+      i: "Buyuk pontifik ruhoniylar hay’atiga rahbarlik qilgan. Vesta xonadon o‘chog‘i bilan bog‘langan.",
+      b: 154,
+      id: "8e979b",
+    },
+    {
+      t: "Rim amaldori muhim ishni boshlamoqchi edi. Avgurlar qushlar parvozini noxush belgi deb bildi. Ishga qanday munosabatda bo‘lishgan?",
+      s: [
+        "Uni boshqa vaqtga qoldirishgan",
+        "Uni kechasi majburan tugatishgan",
+        "Uni darhol ommaviy bayramga aylantirishgan",
+        "Uni davlat bayrami sifatida belgilashgan",
+      ],
+      i: "Alomatlar ko‘ngildagidek bo‘lmasa, odamlar ishni boshlashni xavfli deb hisoblagan.",
+      b: 154,
+      id: "41d04b",
+    },
+    {
+      t: "Rim shaharlari va e’tiqodiga oid to‘g‘ri hukmlarni belgilang.",
+      hukm: [
+        ["Yustitsiya odil sudlov, Fortuna taqdir bilan bog‘langan", true],
+        ["Baxus may xudosi deb hisoblangan", true],
+        ["Vesta ibodatxonasidagi olovni avgurlar saqlagan", false, "Muqaddas olovni vestalkalar saqlagan."],
+        ["Freska tosh parchalarini terib tayyorlangan", false, "Freska xom suvoqqa chizilgan, tosh va shisha parchali tasvir mozaika edi."],
+      ],
+      i: "Qadimgi Rimda jamoat binolari va diniy marosimlar shahar hayotining ko‘rinadigan qismi edi.",
+      b: 154,
+      id: "1f8f84",
+    },
+  ],
+});

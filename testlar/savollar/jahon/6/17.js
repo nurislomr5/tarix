@@ -1,0 +1,80 @@
+mavzu("j6-17", {
+  betlar: [68, 71],
+  savollar: [
+    {
+      t: "Xitoyning qadimgi sivilizatsiyalari qaysi daryo vodiylarida vujudga kelgan?",
+      s: ["Xuanxe va Yantszi", "Hind va Gang", "Dajla va Frot", "Nil va Iordan"],
+      i: "Daryo vodiylarida dehqonchilik va ilk davlatlar rivojlanishi uchun qulay sharoit bo‘lgan.",
+      b: 68,
+      id: "d09109",
+    },
+    {
+      t: "Xitoyning Xuanxe o‘rta oqimidagi ilk davlatini qaysi sulola boshqargan?",
+      s: ["Sya", "Shan", "Chjou", "Xan"],
+      i: "Darslik ilk davlatning vujudga kelishini mil. avv. III ming yillik oxiriga qo‘yadi. Keyin Shan hukmdori ushbu sulolani ag‘dargan.",
+      b: 69,
+      id: "22f3e8",
+    },
+    {
+      t: "Qaysi qadimgi davlat hukmdorlari o‘zlarini «Osmon o‘g‘illari» deb ataganlar?",
+      s: ["Chjou hukmdorlari", "Sya hukmdorlari", "Shan hukmdorlari", "Xan hukmdorlari"],
+      i: "Shimoliy Xitoyni qamrab olgan yirik davlat «Osmon ostidagi podsholik» sifatida tasvirlangan.",
+      b: 70,
+      id: "88d1c3",
+    },
+    {
+      t: "Qadimgi Xitoy dehqonchilik va hunarmandchiligini mahsulotlari bilan moslashtiring.",
+      moslik: [
+        ["Tut bargi va ipak qurti", "Pilladan shoyi olish"],
+        ["Choy daraxti", "Bargidan ichimlik tayyorlash"],
+        ["Javdar va bug‘doy", "Dastlabki asosiy dala ekinlari"],
+      ],
+      i: "Darslikda dehqonchilik qadrlangan kasb sifatida ta’riflanadi.",
+      b: 70,
+      id: "85ff52",
+    },
+    {
+      t: "Chekka viloyat noiblari mustaqillikka intildi, markaz zaiflashdi va ko‘chmanchilar hujum qildi. Bu qaysi davrga olib keldi?",
+      s: [
+        "Ko‘p podsholiklar davriga",
+        "Xan davlatining oltin davriga",
+        "Markazlashgan Sya davriga",
+        "Shan davlatining ilk gullashiga",
+      ],
+      i: "Mil. avv. VIII–VII asrlarda boshlangan zaiflashuvdan so‘ng VII–V asrlardagi siyosiy tarqoqlik kuchaydi.",
+      b: 70,
+      id: "27ccee",
+    },
+    {
+      t: "Qadimgi Xitoy siyosiy tarixini qadimgisidan boshlab joylashtiring.",
+      tartib: ["Sya sulolasining ilk hukmronligi", "Shanning Sya hukmdorini taxtdan ag‘darishi", "Chjouning Shan hududlarini birlashtirishi", "Ko‘p podsholiklar davrining boshlanishi"],
+      i: "Sya va Shandan keyin Chjou kuchaydi. Chjou zaiflashgach viloyatlar bo‘linib ketgan.",
+      b: 71,
+      id: "d12f81",
+    },
+    {
+      t: "Qadimgi Xitoy xo‘jaligi va siyosatiga oid to‘g‘ri hukmlarni belgilang.",
+      hukm: [
+        ["Ipak qurtlarini boqishda tutdan foydalanilgan", true],
+        ["Raqib podsholiklarni Sin davlati hukmdori birlashtirgan", true],
+        ["Chjou davlati faqat janubiy orollardan iborat edi", false, "Chjou davlati Shimoliy Xitoyni o‘z ichiga olgan."],
+        ["Sholi yetishtirishdan oldin Xitoyda dehqonchilik yuritilmagan", false, "Xitoyda sholidan avval javdar va bug‘doy yetishtirilgan."],
+      ],
+      i: "Musobaqalashgan podsholiklar o‘rtasidagi uzoq kurash yagona hokimiyat o‘rnatilishi bilan tugagan.",
+      b: 71,
+      id: "be621a",
+    },
+    {
+      t: "«Kurashayotgan podsholiklar» davridagi uzoq urushlar qanday yakun topgan?",
+      s: [
+        "Sin hukmdori raqiblarini yengib, yagona davlat tuzgan",
+        "Shan va Sya hukmdorlari tinchlik bitimi bilan hokimiyatni bo‘lishgan",
+        "Chjou hukmdori davlatni bo‘lib, viloyatlar mustaqilligini tan olgan",
+        "Savdogarlar siyosiy hokimiyatni egallab, podsholiklarni tugatgan",
+      ],
+      i: "Urushlar ikki yuz yildan ortiq davom etgan. Ularning yakuni siyosiy markazlashuv uchun yo‘l ochgan.",
+      b: 71,
+      id: "7b9f58",
+    },
+  ],
+});

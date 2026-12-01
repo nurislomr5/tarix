@@ -1,0 +1,23 @@
+kartochkalar("7-39", {
+  betlar: [146, 147],
+  kartalar: [
+    { tur: "atama", old: "Madrasa (Temuriylar davri)", orqa: "Temuriylar davrida davlat va badavlat kishilar mablag‘idan qurilib, ilohiyot va dunyoviy fanlardan oliy ta’lim bergan maskan", b: 146, id: "d1fa7c" },
+    { tur: "atama", old: "Riyozat va handasa", orqa: "Temuriylar madrasalarida o‘qitilgan matematika va geometriyaning darslikda berilgan nomlari", b: 146, id: "c347e0" },
+    { tur: "atama", old: "Ilmi aruz va qofiya", orqa: "Temuriylar madrasalarida o‘qitilgan she’riyat va arab tili morfologiyasi uchun darslikda qo‘llangan nomlar", b: 146, id: "d27c55" },
+    { tur: "sana", old: "1404-yil (Saroymulkxonim madrasasi)", orqa: "Saroymulkxonim Samarqandda hashamatli madrasa qurdirgan yil", b: 146, id: "b31d26" },
+    { tur: "obida", old: "Amir Feruzshoh madrasasi va xonaqohi", orqa: "Hirot tevaragida shuhrat qozongan, bir amir nomi bilan bog‘liq ikki ta’lim inshooti", b: 146, id: "649320" },
+    { tur: "obida", old: "Ixlosiya madrasasi va Xalosiya xonaqohi", orqa: "Husayn Boyqaro davrida Hirotdagi Injil anhori bo‘yida barpo qilingan ikki maskan", b: 146, id: "985071" },
+    { tur: "atama", old: "Har oylik tanlov", orqa: "Madrasada ta’limni davom ettiradigan talabalar bilimiga qarab qanday tartibda saralangan?", b: 146, id: "f24258" },
+    { tur: "sana", old: "1417, 1420 va 1433-yillar", orqa: "Ulug‘bek farmoni bilan mos ravishda Buxoro, Samarqand va G‘ijduvondagi madrasalar qad ko‘targan yillar", b: 146, id: "d3a92a" },
+    { tur: "obida", old: "Ulug‘bekning Buxoro madrasasi", orqa: "Darvozasiga ilm olish musulmon ayol va erkakning burchi ekanligi yozilgan ilmgoh", b: 146, id: "4b2d86" },
+    { tur: "obida", old: "Ulug‘bekning Samarqand madrasasi", orqa: "1420-yilda ochilgan, ikki qavatli va ellik hujrali, zamonasining dorilfununi bo‘lgan maskan", b: 147, id: "754e85" },
+    { tur: "atama", old: "Qaznoq, yotoqxona va darsxona", orqa: "Ulug‘bekning Samarqand madrasasidagi har bir hujra bo‘lingan uch xona", b: 147, id: "0a4d01" },
+    { tur: "atama", old: "Qaznoq", orqa: "Samarqanddagi Ulug‘bek madrasasi hujrasining ombor sifatida xizmat qilgan xonasi", b: 147, id: "f619a9" },
+    { tur: "shaxs", old: "Shamsiddin Muhammad Xavofiy", orqa: "Ulug‘bek madrasasining yetakchi mudarrisi. Ochilish kuni 90 talaba qatnashgan ilk darsni o‘qigan", b: 147, id: "026fa3" },
+    { tur: "atama", old: "Ilmi hay’at (madrasa darsi)", orqa: "Samarqanddagi Ulug‘bek madrasasida Qozizoda Rumiy dars bergan astronomiya fani", b: 147, id: "045867" },
+    { tur: "atama", old: "Sanad", orqa: "Kamida 15–16 yil o‘qib, dasturdagi fanlarni to‘la o‘zlashtirgan va imtihondan o‘tgan talabaga berilgan shahodatnoma", b: 147, id: "054b70" },
+    { tur: "obida", old: "Xonim, Qutbiddin Sadr va Muhammad Sadr madrasalari", orqa: "Ulug‘bek ilmgohidan tashqari Temuriylar davrida Samarqandda faoliyat olib borgan uch madrasa", b: 147, id: "03f164" },
+    { tur: "atama", old: "Temur va Ulug‘bek kutubxonalari", orqa: "Noyob qadimgi va o‘rta asr asarlari saqlangan Samarqanddagi ikki hukmdor kutubxonasi", b: 147, id: "f7c98a" },
+    { tur: "atama", old: "Shohrux, Boysung‘ur, Husayn Boyqaro va Navoiy kutubxonalari", orqa: "Temuriylar davrida Hirotda boy kitob xazinalari bilan tanilgan to‘rt siymo", b: 147, id: "90d746" },
+  ],
+});

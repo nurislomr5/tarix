@@ -1,0 +1,23 @@
+kartochkalar("7-35", {
+  betlar: [131, 133],
+  kartalar: [
+    { tur: "obida", old: "O‘tror (Amir Temurning vafoti)", orqa: "Amir Temur 1405-yil 18-fevralda, Xitoy tomon yurish vaqtida vafot etgan shahar", b: 131, id: "0b8ae3" },
+    { tur: "atama", old: "Muxolafatchi kuchlar", orqa: "Temur saltanatiga bo‘ysungan uzoq hududlarda ajralib chiqish uchun qulay payt kutgan tomonlar", b: 131, id: "41e865" },
+    { tur: "shaxs", old: "Pirmuhammad (taxt vorisi)", orqa: "Kobul, Qandahor va Hindiston viloyatlarini boshqargan, Temur umrining oxirida valiahd belgilagan nabirasi", b: 131, id: "7e4e11" },
+    { tur: "shaxs", old: "Xalil Sulton Mirzo", orqa: "Mironshohning o‘g‘li, Pirmuhammaddan oldin Samarqandni egallab oliy hokimiyatni qo‘lga olgan temuriy", b: 131, id: "c0ab1c" },
+    { tur: "sana", old: "1405-yil 18-mart", orqa: "Xalil Sulton Samarqandni egallab, o‘zini Movarounnahrning oliy hukmdori deb e’lon qilgan kun", b: 131, id: "ab300a" },
+    { tur: "shaxs", old: "Amir Xudoydot va Shayx Nuriddin", orqa: "Xalil Sultonga qarshi dastlab isyon ko‘targan amirlar", b: 132, id: "cee6b0" },
+    { tur: "shaxs", old: "Sulton Husayn Mirzo (Xalilning ukasi)", orqa: "Amudaryoning chap sohilida o‘z hokimiyatini o‘rnatish niyatida akasiga qarshi bosh ko‘targan temuriy shahzoda", b: 132, id: "83228e" },
+    { tur: "shaxs", old: "Pir Ali Toz", orqa: "1407-yilda Pirmuhammadga qarshi fitnaga boshchilik qilgan vazir", b: 132, id: "3f9d1b" },
+    { tur: "sana", old: "1407-yil 22-fevral", orqa: "Temurning valiahdi Pirmuhammad vaziri boshliq fitnachilar qo‘lida halok bo‘lgan sana", b: 132, id: "9f70e6" },
+    { tur: "shaxs", old: "Qora Yusuf", orqa: "Mironshoh halok bo‘lgan jangda unga raqib bo‘lgan Qoraqo‘yunli turkmanlarining boshlig‘i", b: 132, id: "5c8be0" },
+    { tur: "sana", old: "1408-yil 22-aprel", orqa: "Mironshoh Qora Yusufga qarshi jangda halok bo‘lgan, Ozarbayjon va Iroq Temuriylar qo‘lidan ketgan sana", b: 132, id: "76c7f4" },
+    { tur: "atama", old: "Sheroz yaqinidagi jang", orqa: "1409-yil bahorida Zarafshon bo‘yida Xudoydot Xalil Sulton qo‘shinini mag‘lub etib, hukmdorni asir olgan to‘qnashuv", b: 132, id: "0cb67c" },
+    { tur: "sana", old: "1409-yil 25-aprel", orqa: "Xurosondagi amirlar isyonini bostirgan Shohrux Amudaryodan o‘tib, Samarqandga yurish qilgan kun", b: 132, id: "b487e3" },
+    { tur: "shaxs", old: "Shohrux (hokimiyatning qaror topishi)", orqa: "Besh yilga yaqin davom etgan taxt kurashlaridan so‘ng Movarounnahr va Xurosonda o‘z hokimiyatini o‘rnatgan temuriy hukmdor", b: 133, id: "a2d8f2" },
+    { tur: "obida", old: "Hirot (Shohrux davlati)", orqa: "Temur saltanati asosiy qismi ikki davlat bo‘lib idora etilganida, Amudaryodan janubdagi qismning markazi", b: 133, id: "76e164" },
+    { tur: "obida", old: "Samarqand (Ulug‘bek davlati)", orqa: "Amudaryodan shimoldagi Movarounnahr va Turkistonni o‘z ichiga olgan qismning poytaxti", b: 133, id: "c6312e" },
+    { tur: "atama", old: "Xuroson va Movarounnahr (Shohrux davri)", orqa: "Temur saltanati asosiy qismi Shohrux va Ulug‘bek boshqaruvida bo‘lgan ikki tarixiy o‘lka", b: 133, id: "4b5ef2" },
+    { tur: "shaxs", old: "Mirzo Ulug‘bek (Shohrux davrida)", orqa: "Samarqanddan turib Amudaryodan shimoldagi Temuriylar mulkini boshqargan temuriy hukmdor", b: 133, id: "d3ff76" },
+  ],
+});

@@ -1,0 +1,81 @@
+mavzu("j6-25", {
+  betlar: [98, 101],
+  savollar: [
+    {
+      t: "Doro I elchilarining «yer va suv» talabi yunon shaharlari uchun nimani anglatgan?",
+      s: [
+        "Fors hukmdoriga bo‘ysunishni",
+        "Dengiz savdosi bitimini tuzishni",
+        "Yunon kemalariga port ochishni",
+        "Birgalikda sug‘orish havzasi qurishni",
+      ],
+      i: "Kichik Osiyodagi yunon shaharlari bosib olingach, bosim Yunonistonning boshqa shaharlariga ham kuchaygan.",
+      b: 98,
+      id: "c727af",
+    },
+    {
+      t: "Mil. avv. 490-yilda Marafonda yunon qo‘shiniga kim boshchilik qilgan?",
+      s: ["Miltiad", "Leonid", "Demosfen", "Perikl"],
+      i: "Yunonlarning g‘alaba xabari Afinaga yugurib yetkazilgani haqidagi rivoyat uzoq masofaga marafon yugurishi nomi bilan bog‘langan.",
+      b: 99,
+      id: "49c771",
+    },
+    {
+      t: "Yunon-fors urushlaridagi jangni ajratib turadigan hodisa bilan moslashtiring.",
+      moslik: [
+        ["Marafon", "Miltiad boshchiligidagi yunonlarning g‘alabasi"],
+        ["Fermopil", "Leonid va uch yuz spartalikning qarshiligi"],
+        ["Salamin", "Birlashgan yunon flotining g‘alabasi"],
+        ["Plateya", "Mil. avv. 479-yilda fors quruqlik qo‘shini mag‘lubiyati"],
+      ],
+      i: "Doro I davridagi Marafondan keyin uning o‘g‘li Kserks yurish boshlagan.",
+      b: 101,
+      id: "0db12d",
+    },
+    {
+      t: "Nega triyeralar tor Salamin bo‘g‘ozida yunon flotiga ustunlik bergan?",
+      s: [
+        "Ular sayoz joy va qoyalar orasidan oson o‘tgan",
+        "Ular faqat ochiq dengizda to‘g‘ri yo‘nalishda suza olgan",
+        "Ular portga faqat chuqur suv orqali kira olgan",
+        "Ular sayoz suvga kirganda boshqaruvini yo‘qotgan",
+      ],
+      i: "Tez harakatlana olgan yunon kemalari sayoz va qoyali bo‘g‘ozga mos bo‘lgan.",
+      b: 100,
+      id: "7284e5",
+    },
+    {
+      t: "Yunon-fors urushlari voqealarini qadimgisidan boshlab joylashtiring.",
+      tartib: ["Marafon jangi", "Fermopil jangi", "Salamin jangi", "Plateya jangi"],
+      i: "Marafon mil. avv. 490-yilda, Fermopil va Salamin 480-yilda, Plateya 479-yilda bo‘lgan.",
+      b: 101,
+      id: "17332a",
+    },
+    {
+      t: "Yunon-fors urushlari darslikda qaysi yilgi sulh bilan yakunlangan deb beriladi?",
+      s: ["Mil. avv. 449-yilgi sulh", "Mil. avv. 479-yilgi sulh", "Mil. avv. 480-yilgi sulh", "Mil. avv. 490-yilgi sulh"],
+      i: "Plateyadagi g‘alaba fors qo‘shinining Yunonistonda qayta ustunlikka erishish urinishini barbod qilgan.",
+      b: 101,
+      id: "dca0ee",
+    },
+    {
+      t: "Yunon-fors urushlariga oid to‘g‘ri hukmlarni aniqlang.",
+      hukm: [
+        ["Afina va Sparta Forsga bo‘ysunishga rozi bo‘lmagan", true],
+        ["Fermopildan keyin Kserks qo‘shini Afinani egallagan", true],
+        ["Salamin ochiq dashtdagi quruqlik jangi bo‘lgan", false, "Salamin tor bo‘g‘ozda bo‘lgan dengiz jangi edi."],
+        ["Forslar Plateyada yunonlarning birlashgan qo‘shinini yenggan", false, "Plateyada yunon qo‘shini g‘alaba qilgan."],
+      ],
+      i: "Polislarning qarshilik va hamkorlik shakllari quruqlikdagi hamda dengizdagi natijalarga ta’sir qilgan.",
+      b: 101,
+      id: "568d61",
+    },
+    {
+      t: "Marafon jangi haqidagi rivoyatda g‘alaba xabari qaysi shaharga yetkazilgan?",
+      s: ["Afinaga", "Spartaga", "Fivaga", "Korinfga"],
+      i: "Rivoyatda yuguruvchi taxminan 42 kilometr masofani bosib o‘tgani aytiladi.",
+      b: 99,
+      id: "29c3af",
+    },
+  ],
+});

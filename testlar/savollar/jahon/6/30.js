@@ -1,0 +1,91 @@
+mavzu("j6-30", {
+  betlar: [115, 117],
+  savollar: [
+    {
+      t: "Yunon afsonalaridagi mavjudotlarni tasviri bilan moslashtiring.",
+      moslik: [
+        ["Sirena", "Yarim qush, yarim ayol"],
+        ["Kentavr", "Yarim ot, yarim inson"],
+        ["Siklop", "Peshanasida bitta ko‘zi bor mavjudot"],
+        ["Atlas", "Osmon gumbazini yelkasida suyab turgan titan"],
+      ],
+      i: "Yunoncha «mif» so‘zi afsona ma’nosini bildiradi. Rivoyatlar xalqlarning tabiat va qahramonlik haqidagi tasavvurlarini ko‘rsatadi.",
+      b: 115,
+      id: "977493",
+    },
+    {
+      t: "Yunon afsonasida olam va xudolar kelib chiqishining ketma-ketligini belgilang.",
+      tartib: ["Geya va Uranning paydo bo‘lishi", "Ularning farzandlari titanlarning hukmronligi", "Olimp xudolarining titanlar hokimiyatiga barham berishi"],
+      i: "Geya Yer, Uran Osmon timsoli edi. Ularning avlodlari haqidagi rivoyat hokimiyatning almashishini tasvirlaydi.",
+      b: 115,
+      id: "99d32e",
+    },
+    {
+      t: "Afsonada dastlab Yerni o‘rab turgan dengizlarning hukmdori qaysi titan edi?",
+      s: ["Okean", "Kronos", "Prometey", "Atlas"],
+      i: "Atlas haqidagi afsonada osmon gumbazi, ushbu titan haqidagi afsonada esa dengizlar markazda turadi.",
+      b: 115,
+      id: "ea312b",
+    },
+    {
+      t: "Gerakl nega Olimp xudolari saltanatida faxrli o‘rin olgan deb hikoya qilinadi?",
+      s: [
+        "O‘n ikki jasorat ko‘rsatgani uchun",
+        "Yunon shaharlariga o‘n ikki qonun bergani uchun",
+        "Dengizlarga o‘n ikki titan yuborgani uchun",
+        "Olimpda o‘n ikki ibodatxona qurgani uchun",
+      ],
+      i: "Axilles va Gerakl yunon afsonalaridagi bahodirlar. Ularning jasorati turli rivoyatlarda tasvirlangan.",
+      b: 116,
+      id: "6fcaf3",
+    },
+    {
+      t: "Yunon ilohlarini afsonalardagi hokimiyat sohasi bilan moslashtiring.",
+      moslik: [
+        ["Zevs", "Osmon va oliy hokimiyat"],
+        ["Poseydon", "Dengiz"],
+        ["Aid", "Marhumlar saltanati"],
+        ["Demetra", "Dehqonchilik va hosildorlik"],
+      ],
+      i: "Olam boshqaruvi osmon, dengiz va marhumlar saltanati o‘rtasida taqsimlangan deb ishonilgan.",
+      b: 116,
+      id: "659385",
+    },
+    {
+      t: "Olimp ilohlarini ular homiylik qilgan sohalar bilan moslashtiring.",
+      moslik: [
+        ["Afina", "Donishmandlik"],
+        ["Apollon", "Musiqa va she’riyat"],
+        ["Femida", "Adliya"],
+        ["Gefest", "Temirchilik va hunarmandchilik"],
+      ],
+      i: "Yunonlar kasb, san’at va tabiat hodisalarini turli ilohlar bilan bog‘lagan.",
+      b: 117,
+      id: "8c6eb1",
+    },
+    {
+      t: "Afsonani o‘qigan tadqiqotchi unda xudolar o‘zaro tortishishini va odamlar kabi rashk qilishini ko‘rdi. Bu nimani ko‘rsatadi?",
+      s: [
+        "Yunonlar xudolarni insoniy fazilatlar bilan tasavvur qilgan",
+        "Yunonlar ilohlar hech qachon inson ishlariga aralashmasligini tasvirlagan",
+        "Yunonlar afsonalarda faqat yulduzlarning harakatini tushuntirgan",
+        "Yunonlar ibodatxona o‘rnida faqat saroy qurishga intilgan",
+      ],
+      i: "Yunonlar bu ilohlar sharafiga ibodatxonalar qurgan va qurbonlik keltirgan.",
+      b: 117,
+      id: "8ea9d8",
+    },
+    {
+      t: "Yunon mifologiyasiga oid to‘g‘ri hukmlarni aniqlang.",
+      hukm: [
+        ["Gelios Quyosh, Artemida ov bilan bog‘langan", true],
+        ["Satirlar va nimfalar o‘rmon, daryo va tog‘larda yashaydi deb tasavvur qilingan", true],
+        ["Dionis temirchilar homiysi, Ares esa savdo xudosi bo‘lgan", false, "Dionis uzumchilik, Ares urush, Gefest temirchilik bilan bog‘langan."],
+        ["Miflarda barcha xudolar murosali va muloyim qilib tasvirlangan", false, "Olimp xudolari insonlar kabi tortishadigan, ba’zan qattiqqo‘l va qasoskor qilib tasvirlangan."],
+      ],
+      i: "Yunonlar hayot, tabiat va inson faoliyatini ko‘plab ilohlar hamda afsonaviy mavjudotlar orqali tasvirlagan.",
+      b: 117,
+      id: "1a8999",
+    },
+  ],
+});

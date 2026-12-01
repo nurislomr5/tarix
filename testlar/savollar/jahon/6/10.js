@@ -1,0 +1,98 @@
+mavzu("j6-10", {
+  betlar: [40, 42],
+  savollar: [
+    {
+      t: "Nega misrliklar yozuvni «xudolar kalomi» deb atashgan?",
+      s: [
+        "Duolar va diniy marosimlar yozib borilgani uchun",
+        "Yozuv asosan savdogarlarning hisobiga xizmat qilgani uchun",
+        "Barcha yozuvlar matematik jadvallardan iborat bo‘lgani uchun",
+        "Har bir bitik faqat yil boshlanishini belgilagani uchun",
+      ],
+      i: "Yunoncha «iyeroglif» atamasi toshga chekilgan muqaddas bitikni anglatadi.",
+      b: 40,
+      id: "ebd0f9",
+    },
+    {
+      t: "Misr yozuvi darslikda necha iyeroglifdan tashkil topgan deb ko‘rsatilgan?",
+      s: ["750 ta", "570 ta", "350 ta", "950 ta"],
+      i: "Ko‘plab belgilarni o‘rganish mushkul bo‘lgani uchun xattotlikni bilganlar jamiyatda yuqori mavqega ega edi.",
+      b: 40,
+      id: "7c797a",
+    },
+    {
+      t: "Misr xattoti papirusga qanday asbob bilan yozgan?",
+      s: [
+        "Qamishdan tayyorlangan qilqalam bilan",
+        "Suyakdan ishlangan o‘ymakor keski bilan",
+        "Pishgan loydan ishlangan mix tayoqcha bilan",
+        "Toshga naqsh o‘yadigan mis iskana bilan",
+      ],
+      i: "Mineral bo‘yoqlardan siyoh sifatida foydalanilgan. Mashq uchun sopol parchasi va ohaktosh ham ishlatilgan.",
+      b: 40,
+      id: "6f933c",
+    },
+    {
+      t: "Bir olim bir ma’nodagi yunoncha va misrcha bitikni taqqosladi. U qaysi yodgorlikdan foydalandi?",
+      s: ["Rozett bitiktoshidan", "Behistun bitiklaridan", "Xammurapi ustunidan", "Nineviya taxtachalaridan"],
+      i: "Bitik Qohira yaqinidan topilgan va Londondagi Britaniya muzeyida saqlanadi.",
+      b: 41,
+      id: "b161cf",
+    },
+    {
+      t: "Misr iyerogliflarini o‘qishga olib kelgan ishlarni ketma-ket qo‘ying.",
+      tartib: ["Rozett toshidagi parallel yozuvlarni aniqlash", "Yunoncha matn ma’nosini tushunish", "Matnlarni taqqoslab, iyeroglif ma’nosini aniqlash", "Boshqa Misr bitiklarini o‘qish"],
+      i: "Jak-Fransua Shampolyon 1822-yilda Misr matnlarini o‘qishga muvaffaq bo‘ldi.",
+      b: 41,
+      id: "d60249",
+    },
+    {
+      t: "Misrliklar 365 kunlik yilni qanday taqsimlaganlar?",
+      s: [
+        "30 kunlik 12 oy va 5 bayram kuniga",
+        "29 kunlik 12 oy va 17 bayram kuniga",
+        "28 kunlik 13 oy va 1 bayram kuniga",
+        "36 kunlik 10 oy va 5 bayram kuniga",
+      ],
+      i: "Taqvim yulduzlarni kuzatish orqali dehqonchilik muddatlarini belgilashga yordam bergan.",
+      b: 41,
+      id: "269fec",
+    },
+    {
+      t: "Misrda shakllangan bilim va asboblarni vazifasi bilan moslashtiring.",
+      moslik: [
+        ["Astronomiya", "Yulduzlarga qarab ekish va o‘rish muddatini aniqlash"],
+        ["Geometriya", "Yer yuzasini va maydonni o‘lchash"],
+        ["Podsho tirsagi", "52,5 santimetrli yagona uzunlik o‘lchovi"],
+        ["Suv soati", "Suvning bo‘lmalar orasida oqishi bilan vaqtni o‘lchash"],
+      ],
+      i: "Anhor qazish, inshoot qurish va dehqonchilik kundalik amaliy bilimlarni rivojlantirgan.",
+      b: 42,
+      id: "15efe4",
+    },
+    {
+      t: "Misr yozuvi va nazariy bilimlariga oid to‘g‘ri hukmlarni aniqlang.",
+      hukm: [
+        ["Papirus yozuv uchun o‘simlik poyasidan tayyorlangan", true],
+        ["Misrliklar arifmetikada kasrlar va maxrajlarni ham bilgan", true],
+        ["Har bir odamning tirsagi bir xil bo‘lgani uchun yagona o‘lchov qabul qilindi", false, "Tirsak uzunligi odamlarda har xil bo‘lgani uchun yagona o‘lchov joriy etildi."],
+        ["Suv soatida vaqt yulduzlarning o‘rniga qarab o‘lchangan", false, "U 24 bo‘lmali idishda suvning oqishi asosida ishlagan."],
+      ],
+      i: "Yozuv diniy va tarixiy manbalarni saqlagan, sanash va o‘lchash esa xo‘jalikda qo‘l kelgan.",
+      b: 42,
+      id: "9adb85",
+    },
+    {
+      t: "Rozett bitiktoshi o‘qilgach, tarixchilar uchun qanday yangi imkoniyat paydo bo‘ldi?",
+      s: [
+        "Papiruslar va inshootlardagi yozuvlarni manba sifatida o‘rganish",
+        "Tarixiy ma’lumotni faqat yunon yozuvlari orqali o‘rganish",
+        "Qadimgi Misr tili o‘rniga yunon tili joriy qilinganini aniqlash",
+        "Misr tarixidagi barcha voqealarni taqvimlarsiz aniq sanalash",
+      ],
+      i: "Misr yozuvida duolar va diniy marosimlardan tashqari jamiyat haqida ma’lumot beradigan bitiklar ham saqlangan.",
+      b: 41,
+      id: "2d236a",
+    },
+  ],
+});

@@ -1,0 +1,90 @@
+mavzu("j6-23", {
+  betlar: [91, 93],
+  savollar: [
+    {
+      t: "Qarzga botgan va yersiz qolgan yunon nega ko‘chib ketishni o‘ylagan?",
+      s: [
+        "Boshqa yurtda yer va tirikchilik manbaini topish uchun",
+        "Davlatdagi barcha yerlarni zodagonlarga qaytarib berish uchun",
+        "O‘z shahridagi sud lavozimini saqlab qolish uchun",
+        "Faqat o‘z polisi ichida hunarmandchilikni kengaytirish uchun",
+      ],
+      i: "Yangi hudud o‘zlashtirish bu kishilarga yashash va xo‘jalik yuritish uchun yangi joy topish imkonini bergan.",
+      b: 91,
+      id: "d829e8",
+    },
+    {
+      t: "Dastlabki yunon ko‘chmanchilari qaysi g‘arbiy hududlarga o‘rnashgan?",
+      s: [
+        "Sitsiliya sohili va Apenninning janubiga",
+        "Sardiniya shimoli va Galliyaning ichkarisiga",
+        "Bolqon shimoli va Dunayning yuqori oqimiga",
+        "Misrning ichkari qismi va Sinay tog‘lariga",
+      ],
+      i: "Yunonlar O‘rtayer va Qora dengizning boshqa sohillarida ham manzilgohlar barpo etgan.",
+      b: 91,
+      id: "a53f85",
+    },
+    {
+      t: "Yunon koloniyasi rivojlanishini ketma-ket joylashtiring.",
+      tartib: ["Yersiz ko‘chmanchilarning safarga chiqishi", "Dengiz sohilida manzilgoh barpo etilishi", "O‘z hokimi va qonuni bor shahar-davlat shakllanishi", "Ellada bilan muntazam savdoning rivojlanishi"],
+      i: "Ko‘chmanchilar safar oldidan qurbonlik keltirib, vatanni eslatadigan olovni ham olib ketgan.",
+      b: 92,
+      id: "1af497",
+    },
+    {
+      t: "Yunon koloniyalari mavzusidagi atamalarni izohi bilan moslashtiring.",
+      moslik: [
+        ["Ellada", "Yunonlar o‘z vataniga bergan nom"],
+        ["Ellinlar", "Yunonlarning o‘zlari uchun ishlatgan nomi"],
+        ["Varvarlar", "Yunonlar boshqa xalqlarga nisbatan ishlatgan atama"],
+      ],
+      i: "Koloniyadagi yunonlar ona polislar bilan aloqani saqlagan.",
+      b: 92,
+      id: "7b3f00",
+    },
+    {
+      t: "Olviya, Xersones va Pantikapey qaysi suv havzasi sohillarida joylashgan?",
+      s: ["Qora dengizda", "Adriatika dengizida", "Qizil dengizda", "Ion dengizida"],
+      i: "Mil. avv. VIII–VI asrlardagi bu jarayon «Buyuk Yunon koloniyalashtirishi» deb atalgan.",
+      b: 92,
+      id: "2fe221",
+    },
+    {
+      t: "Yunonlar Finikiya alifbosini o‘zlashtirgach unga qanday o‘zgartirish kiritishgan?",
+      s: [
+        "Unli tovushlar uchun harflar kiritgan",
+        "Undosh tovushlarni alifbodan butunlay chiqarib tashlagan",
+        "Harflarni faqat so‘z ifodalovchi rasmlarga almashtirgan",
+        "Yozuv tartibini faqat raqamlar shakliga aylantirgan",
+      ],
+      i: "Mil. avv. VIII asrda shakllangan yunon alifbosi 24 ta harfdan iborat bo‘lgan.",
+      b: 92,
+      id: "b9458f",
+    },
+    {
+      t: "Yunon koloniyalari haqida to‘g‘ri hukmlarni belgilang.",
+      hukm: [
+        ["Koloniyalardan Elladaga g‘alla, metallar va qullar olib kelingan", true],
+        ["Ko‘plab koloniyalarda o‘z tangalari zarb qilingan", true],
+        ["Koloniyalar Yunoniston polislari bilan barcha aloqalarni uzgan", false, "Muntazam aloqalar va savdo davom etgan."],
+        ["Yangi manzilgohlar faqat ichki tog‘li hududlarda tashkil topgan", false, "Ko‘plab yunon koloniyalari dengiz sohillarida vujudga kelgan."],
+      ],
+      i: "Savdo almashinuvi koloniyalar va ona polislar hunarmandchiligini rag‘batlantirgan.",
+      b: 92,
+      id: "b469a8",
+    },
+    {
+      t: "Yunon ko‘chmanchilari jo‘nashdan oldin savatchada olov olib ketgan. Bu olov nimani anglatgan?",
+      s: [
+        "Vatanining bir parchasini",
+        "Koloniyaning oltin zaxirasini",
+        "Savdogarning davlatga to‘lovini",
+        "Yangi shaharning bojxona belgisini",
+      ],
+      i: "Yo‘lga chiqishdan oldingi qurbonlik va olov vatan bilan ruhiy aloqani ifodalagan.",
+      b: 91,
+      id: "acccfe",
+    },
+  ],
+});

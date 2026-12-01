@@ -1,0 +1,93 @@
+mavzu("j6-13", {
+  betlar: [53, 57],
+  savollar: [
+    {
+      t: "Ossuriya dastlab qayerda vujudga kelgan?",
+      s: [
+        "Dajla va Frotning yuqori oqimida",
+        "Nilning quyi oqimi va deltasida",
+        "Gang vodiysining quyi oqimida",
+        "O‘rtayer dengizining g‘arbiy sohilida",
+      ],
+      i: "Dehqonchilik va savdo uning asosiy tinch mashg‘ulotlari edi. Bosib olingan hududlardan o‘lpon ham yig‘ilgan.",
+      b: 53,
+      id: "78e35a",
+    },
+    {
+      t: "Oshshurbanapal hukmronligida Nineviya qanday madaniy markazga aylandi?",
+      s: [
+        "Mixxatli loy taxtachalar kutubxonasi jamlandi",
+        "Papirusga bitilgan yunon dramalari jamlandi",
+        "Pergamentdagi Rim qonunlari to‘plandi",
+        "Iyeroglifli Misr taqvimlari nashr qilindi",
+      ],
+      i: "Poytaxt Oshshurdan Nineviyaga ko‘chgan. Bu yerda saroylar va ibodatxonalar ham barpo etilgan.",
+      b: 54,
+      id: "40c67b",
+    },
+    {
+      t: "Ossuriya mil. avv. 605-yilga kelib qaysi davlatlar zarbasidan zavolga yuz tutdi?",
+      s: ["Bobil va Midiya", "Xett va Mitanni", "Finikiya va Yahudiya", "Fors va Lidiya"],
+      i: "Dastlab kichik daryo hududida vujudga kelgan davlat keyin qo‘shni yurtlarni o‘ziga bo‘ysundirgan edi.",
+      b: 54,
+      id: "f4d20b",
+    },
+    {
+      t: "Old Osiyo davlatlarini hududi yoki poytaxti bilan moslashtiring.",
+      moslik: [
+        ["Ossuriya", "Nineviya"],
+        ["Xett podsholigi", "Xattusa"],
+        ["Mitanni", "Hozirgi Suriya hududi"],
+        ["Urartu", "Tushpa"],
+      ],
+      i: "Kichik Osiyoda mil. avv. XVIII asr atrofida Xett davlati tuzilgan. «Dengiz xalqlari» Xattusani vayron qilgan.",
+      b: 54,
+      id: "da2588",
+    },
+    {
+      t: "Urartudagi qabilalar Ossuriya hujumlariga qarshi birlashishni tezlashtirdi. Bunga qanday ehtiyoj sabab bo‘ldi?",
+      s: [
+        "Mudofaani yagona davlatda tashkil qilish ehtiyoji",
+        "O‘rtayer dengizida savdo koloniyalari ochish ehtiyoji",
+        "Yangi yozuv tizimini birgalikda yaratish ehtiyoji",
+        "Janubiy dengizlarda kema qurishni kengaytirish ehtiyoji",
+      ],
+      i: "Urartu mil. avv. IX–VIII asr boshlarida ravnaq topgan, Teyshebaini qal’asi yo‘qotilgach esa zaiflashgan.",
+      b: 55,
+      id: "8099d1",
+    },
+    {
+      t: "Tir, Sidon va Ugarit qaysi qadimgi savdo hududining shaharlari edi?",
+      s: ["Finikiya", "Urartu", "Mitanni", "Elam"],
+      i: "Bu hudud O‘rtayer dengizining sharqiy sohilida, hozirgi Livan va Suriyaning bir qismida joylashgan.",
+      b: 55,
+      id: "399451",
+    },
+    {
+      t: "Finikiya yozuvi haqidagi jarayonni ketma-ket joylashtiring.",
+      tartib: ["Finikiyada undosh harfli alifbo yaratilishi", "Finikiya alifbosining yunonlar tomonidan o‘zlashtirilishi", "Yunonlar alifboga unli harflarni qo‘shishi"],
+      i: "Mil. avv. X asrdagi finikiyaliklar alifbosida 22 undosh bor edi.",
+      b: 55,
+      id: "1302b9",
+    },
+    {
+      t: "Old Osiyo xalqlariga oid to‘g‘ri hukmlarni aniqlang.",
+      hukm: [
+        ["Isroil podsholigi Falastin hududida mil. avv. XI asrda vujudga kelgan", true],
+        ["Finikiyaliklar yog‘och, metall va gazlama bilan savdo qilgan", true],
+        ["Xettlar poytaxti Tushpa bo‘lgan", false, "Xettlar poytaxti Xattusa, Urartu poytaxti Tushpa edi."],
+        ["Yahudiylarning qadimgi rivoyatlari Oshshurbanapalning alohida qonun to‘plamiga birlashtirilgan", false, "Darslik ularni Bibliyaga jamlangan diniy kitoblarga bog‘laydi."],
+      ],
+      i: "«Bibliya» yunonchada «kitob» ma’nosini anglatadi. Unda Odam ato, Momo havo va To‘fon haqidagi rivoyatlar bor.",
+      b: 56,
+      id: "78313d",
+    },
+    {
+      t: "Ossuriya, Xett, Mitanni davlatlari va Finikiya shahar-davlatlari qaysi davrda shakllangan ilk siyosiy birliklar sifatida berilgan?",
+      s: ["Mil. avv. II ming yillikda", "Mil. avv. IV ming yillikda", "Mil. avv. VI asrda", "Mil. avv. III asrda"],
+      i: "Bu davlatlar va shaharlar Old Osiyoda savdo, mudofaa va siyosiy raqobat bilan bog‘langan.",
+      b: 53,
+      id: "6b1e84",
+    },
+  ],
+});

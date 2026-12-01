@@ -1,0 +1,92 @@
+mavzu("j6-12", {
+  betlar: [49, 52],
+  savollar: [
+    {
+      t: "«Bobil» nomi qanday ma’noni anglatadi?",
+      s: ["Xudolar darvozasi", "Ikki daryo oralig‘i", "Quyosh shahri", "Podsholar vodiysi"],
+      i: "Frot va Dajla o‘zanlari bir-biriga yaqinlashadigan hudud kemada savdo qilishga qulay edi.",
+      b: 49,
+      id: "ebcfef",
+    },
+    {
+      t: "Mil. avv. XVIII asrda Mesopotamiyani Bobil atrofida kim birlashtirdi?",
+      s: ["Xammurapi", "Sargon I", "Kir II", "Navuxodonosor II"],
+      i: "Shu davrda Bobil yirik davlatga aylangan va hukmdor o‘z qonunlari bilan tanilgan.",
+      b: 49,
+      id: "caaec4",
+    },
+    {
+      t: "Xammurapi qonunlari nega oddiy podsho buyrug‘idan ko‘ra kuchliroq deb hisoblangan?",
+      s: [
+        "Ular xudolar irodasi sifatida talqin qilingan",
+        "Ular faqat ixtiyoriy kelishuv sifatida tarqatilgan",
+        "Ularni har shahar fuqarolari o‘zlari qayta tasdiqlagan",
+        "Ular faqat savdogarlar kengashi tavsiyasi hisoblangan",
+      ],
+      i: "Qoidalar shaharlarning tosh ustunlariga yozilgan va talonchilik hamda o‘g‘rilikka qarshi qat’iy jazolarga tayangan.",
+      b: 50,
+      id: "0e4c70",
+    },
+    {
+      t: "Bobil davlatchiligi tarixidagi voqealarni tartiblang.",
+      tartib: ["Xammurapi Mesopotamiyani birlashtiradi", "Kassitlar bosqinidan so‘ng Bobil inqirozga yuz tutadi", "Navuxodonosor II davrida Yangi Bobil ravnaq topadi", "Forslar Bobilni egallaydi"],
+      i: "Yangi Bobil podsholigi mil. avv. VII asrda vujudga keldi va mil. avv. 539-yilda mustaqilligini yo‘qotdi.",
+      b: 51,
+      id: "cd9eee",
+    },
+    {
+      t: "Bobilda sakkizta darvozadan qaysi biri afsonaviy hayvonlar tasvirlangan koshinlari bilan mashhur bo‘lgan?",
+      s: ["Ishtar darvozasi", "Shamash darvozasi", "Sina darvozasi", "Ea darvozasi"],
+      i: "Shaharning bosh ko‘chasi shu darvozadan boshlangan. Navuxodonosor II davrida pishgan g‘isht qo‘llanishi kengaydi.",
+      b: 51,
+      id: "6691b3",
+    },
+    {
+      t: "Qadimgi maktab o‘quvchisi afsonani ko‘chirib, yozuvini uzoq vaqt saqlamoqchi. U qanday yo‘l tutgan?",
+      s: [
+        "Nam loy taxtachaga yozib, taxtachani pishirgan",
+        "Quruq mum taxtachaga yozib, taxtachani eritgan",
+        "Qamish tolasiga yozib, uni katta xumda ho‘llagan",
+        "Nam yog‘ochga yozib, yozuvni loy bilan yopgan",
+      ],
+      i: "Loy taxtachalar dastlab quyoshda quritilib, keyin xumdonda pishirilgan va ilk kitoblar vazifasini bajargan.",
+      b: 51,
+      id: "e983ca",
+    },
+    {
+      t: "Mesopotamiya bilimlarini ularning amaliy natijasi bilan moslashtiring.",
+      moslik: [
+        ["Astronomiya", "Quyosh va Oy taqvimini tuzish"],
+        ["Tabobat", "Dori tayyorlash bo‘yicha yo‘riqnomalar"],
+        ["Geografiya", "Dengizda kemada suzish imkoniyati"],
+      ],
+      i: "Zikkuratlarning baland maydonchalari osmonni kuzatishga qulay bo‘lgan.",
+      b: 52,
+      id: "baad4f",
+    },
+    {
+      t: "Bobil davlati va madaniyatiga oid to‘g‘ri hukmlarni belgilang.",
+      hukm: [
+        ["Shumer taqvimida Quyosh yili 365 kun, Oy yili 354 kun hisoblangan", true],
+        ["Dastlab ayrim mixxat belgilari «suv» va «quyosh» kabi so‘zlarni rasm bilan bildirgan", true],
+        ["Navuxodonosor II davrida Bobilning mudofaa devorlari butunlay buzilgan", false, "U shaharni mustahkamlab, devorlar qurilishida pishgan g‘isht ishlatishni buyurgan."],
+        ["Mil. avv. 539-yilda Bobil mustaqilligini tiklagan", false, "Bobil o‘sha yili Fors davlati tarkibiga o‘tgan."],
+      ],
+      i: "Shumer va Akkad an’analari Bobil madaniyatining rivojlanishiga asos bo‘lgan.",
+      b: 52,
+      id: "ee8c11",
+    },
+    {
+      t: "Navuxodonosor II hukmronligi davridagi qaysi voqea Bobilning g‘arbga ta’sirini ko‘rsatadi?",
+      s: [
+        "Iyerusalimning egallanishi va vayron qilinishi",
+        "Xattusaning «dengiz xalqlari» tomonidan olinishi",
+        "Kritdagi Knossning axeylar qo‘liga o‘tishi",
+        "Mil. avv. 539-yilda forslarning Bobilga kirishi",
+      ],
+      i: "Darslik uning Bobilni mustahkam qal’aga aylantirishini ham shu davrning muhim o‘zgarishi deb ko‘rsatadi.",
+      b: 50,
+      id: "4cee15",
+    },
+  ],
+});

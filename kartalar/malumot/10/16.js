@@ -1,0 +1,23 @@
+kartochkalar("10-16", {
+  betlar: [99, 101],
+  kartalar: [
+    { tur: "shaxs", old: "Asfandiyorxon", orqa: "Muhammad Rahimxon II vafotidan keyin Rossiya imperiyasi yordami bilan taxtga chiqqan, 1910–1918-yillarda hukmronlik qilgan xon", b: 99, id: "dd4097" },
+    { tur: "atama", old: "Konstitutsiyaviy monarxiya (Yosh xivaliklar)", orqa: "Xon hokimiyati saqlangan holda uni deputatlar Majlisi va Nozirlar kengashi vakolatlari cheklashi ko‘zda tutilgan tuzum", b: 99, id: "ae28b7" },
+    { tur: "sana", old: "1917-yil 4 va 5-aprel", orqa: "Xon devonxonasi oldida bir necha ming kishilik namoyish o‘tgan va keyingi kuni Asfandiyorxon Yosh xivaliklar manifestini imzolagan sanalar", b: 99, id: "6c3f94" },
+    { tur: "shaxs", old: "Polvonniyoz Hoji Yusupov va Husaynbek Matmurodov", orqa: "Yosh xivaliklar manifesti yuzasidan Asfandiyorxon qabul qilgan delegatsiyaning ikki rahbari", b: 99, id: "cfa218" },
+    { tur: "sana", old: "1917-yil 26-aprel", orqa: "Xiva Majlisining 30 xivalik deputat va yetti turkman vakili qatnashgan ilk sessiyasi bo‘lgan sana", b: 99, id: "2906e0" },
+    { tur: "atama", old: "Moliya vazirligi va suv taqsimoti islohoti", orqa: "Yosh xivaliklar davlat xarajatlarini nazorat qilish va sug‘orishni tartibga solish uchun taklif qilgan ikki o‘zgarish", b: 99, id: "a2b1d1" },
+    { tur: "atama", old: "Majlisning tarqatilishi (1917-yil Xiva)", orqa: "Vazirlar kengashi saylanganidan ikki oy o‘tmasdan konservativ kuchlar to‘ntarishi natijasida parlament bilan nima yuz bergan?", b: 99, id: "65d6f1" },
+    { tur: "atama", old: "Bepul maktab va shifoxonalar", orqa: "Yosh xivaliklar manifestida bolalar ta’limi va aholining sog‘lig‘i uchun ochish talab qilingan ikki turdagi muassasa", b: 100, id: "301871" },
+    { tur: "atama", old: "Begor (lug‘at)", orqa: "Yosh xivaliklar manifestida butunlay tugatilishi talab qilingan majburiy mehnat", b: 100, id: "95b161" },
+    { tur: "atama", old: "Yer va mulkni qaytarish (Yosh xivaliklar manifesti)", orqa: "Yosh xivaliklar xon va beklar tomonidan kambag‘al aholidan tortib olingan boylikka nisbatan qanday chora taklif qilgan?", b: 100, id: "3daf60" },
+    { tur: "shaxs", old: "Junaydxon (Qurbon Mamed)", orqa: "1915-yilda Asfandiyorxon turkman qabilalariga sardor etib tayinlagan, keyin bosh qo‘mondonlikka ko‘tarilgan yovmut yetakchisi", b: 100, id: "8e244b" },
+    { tur: "sana", old: "1918-yil oktyabri (Xiva to‘ntarishi)", orqa: "Junaydxon davlat to‘ntarishi uyushtirib, Nurullaboy saroyida Asfandiyorxonga suiqasd qilgan davr", b: 100, id: "5607bf" },
+    { tur: "shaxs", old: "Said Abdulla (Xivaning so‘nggi xoni)", orqa: "Asfandiyorxondan keyin taxtga chiqqan, amaliy hokimiyat Junaydxon qo‘lida qolgan hukmdor", b: 100, id: "2787cf" },
+    { tur: "sana", old: "1920-yil yanvari va fevral boshi (Said Abdullaning taxtdan ketishi)", orqa: "Sovet qo‘shini 1920-yil yanvaridan Xivaga qarshi yurib, qator shaharlarni egallagach, Said Abdulla taxtdan voz kechgan davr", b: 101, id: "1b697e" },
+    { tur: "sana", old: "1920-yil 27–30-aprel", orqa: "Xivadagi Butunxorazm qurultoyi Xiva xonligi tugatilgani va Xorazm Xalq Sovet Respublikasi tuzilganini e’lon qilgan kunlar", b: 101, id: "3de020" },
+    { tur: "atama", old: "XXSR muvaqqat Konstitutsiyasi", orqa: "Yangi Xorazm Xalq Sovet Respublikasi uchun Butunxorazm qurultoyida qabul qilingan asosiy hujjat", b: 101, id: "d2314b" },
+    { tur: "atama", old: "Xalq Nozirlar Kengashi (Xorazm)", orqa: "Butunxorazm qurultoyi saylagan o‘n besh kishilik hukumat", b: 101, id: "088389" },
+    { tur: "shaxs", old: "Polvonniyoz Yusupov (XXSR hukumati)", orqa: "Yosh xivaliklar rahbarlaridan biri, Xorazm Xalq Nozirlar Kengashining birinchi raisi", b: 101, id: "19adb7" },
+  ],
+});

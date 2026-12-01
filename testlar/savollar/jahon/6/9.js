@@ -1,0 +1,102 @@
+mavzu("j6-9", {
+  betlar: [37, 39],
+  savollar: [
+    {
+      t: "Memfis yaqinidagi eng katta piramida kim uchun qurilgan?",
+      s: ["Xufu", "Xafra", "Menkaura", "Tutanxamon"],
+      i: "Yunonlar uni Xeops deb atagan. Inshoot mil. avv. 2600-yillar atrofida qurilgan va dastlab 147 metr baland bo‘lgan.",
+      b: 37,
+      id: "ea1a36",
+    },
+    {
+      t: "Piramidaning ichki xonalaridan biridagi sarkofag qanday buyum bo‘lgan?",
+      s: [
+        "Toshdan yasalgan tobut",
+        "Dinga oid yozuvli ustun",
+        "Marosim asbobi qo‘yiladigan tokcha",
+        "Toshdan ishlangan duo lavhasi",
+      ],
+      i: "Ichki xonalar dahliz bilan tutashgan. Sarkofagga fir’avnning mumiyolangan jasadi qo‘yilgan.",
+      b: 37,
+      id: "2ffb78",
+    },
+    {
+      t: "Misr dafn me’morchiligidagi inshoot va timsollarni tavsifi bilan moslashtiring.",
+      moslik: [
+        ["Piramida", "Qadimgi podsholik fir’avni dafn etilgan ehrom"],
+        ["Tutanxamon maqbarasi", "Yangi podsholikda qoyaga o‘yilgan daxma"],
+        ["Sfinks", "Arslon gavdali va odam boshli tosh haykal"],
+      ],
+      i: "Memfis yaqinidagi Xufu, Xafra va Menkaura piramidalari dunyoning yetti mo‘jizasidan biri bo‘lgan majmuani tashkil etadi.",
+      b: 38,
+      id: "38b4d2",
+    },
+    {
+      t: "Daxma ichidagi bitiklar marhum hukmdorga nima uchun kerak deb ishonilgan?",
+      s: [
+        "Unga o‘zga hayotga o‘tishda yordam berishi uchun",
+        "Maqbaraning qaysi hukmdor tomonidan sotilganini bilish uchun",
+        "Quruvchilarning tosh uchun qancha haq olganini qayd etish uchun",
+        "Kelajakdagi hukmdorlarning nasabini oldindan yozib qo‘yish uchun",
+      ],
+      i: "Munojot va qarg‘ishlardan iborat yozuvlar diniy tasavvurlarni aks ettiradi.",
+      b: 38,
+      id: "ce3f33",
+    },
+    {
+      t: "Osiris sudi tasvirida yurak va pat turgan tarozi teng keldi. Bu misrliklar e’tiqodida nimani bildirgan?",
+      s: [
+        "Marhumning ezgu hayot kechirganini",
+        "Marhumning fir’avn oilasidan bo‘lganini",
+        "Marhumning mamlakat tashqarisida yashaganini",
+        "Marhumning boy oilaga mansubligini",
+      ],
+      i: "Yurak og‘ir kelishi marhum yomon ishlar qilgan deb hukm chiqarilishiga sabab bo‘lgan.",
+      b: 38,
+      id: "c4f684",
+    },
+    {
+      t: "Qadimgi Misrdagi dafn jarayonini ishlarning ketma-ketligida joylashtiring.",
+      tartib: ["Marhum jasadiga ishlov berish", "Jasadni mato bilan o‘rash va tumor qo‘yish", "Mumiyolangan jasadni tobutga solish", "Tobutni maqbaraga joylashtirish"],
+      i: "Tibbiy bilimli kohinlar olib borgan mumiyolash qariyb 70 kun davom etgan.",
+      b: 39,
+      id: "f4986a",
+    },
+    {
+      t: "Mumiyolashning qimmatligi dafn marosimlariga qanday ta’sir qilgan?",
+      s: [
+        "Bunday marosimga asosan boy oilalarning qurbi yetgan",
+        "Bunday marosim xarajatini barcha fir’avnlar birgalikda qoplagan",
+        "Barcha oilalar uchun bir xil dafn xarajatlari belgilangan",
+        "Bunday udum shahar va qishloq aholisida birdek arzon bo‘lgan",
+      ],
+      i: "Jasadga ishlov berish, mato va bezak tayyorlash ko‘p vaqt hamda mablag‘ talab qilgan.",
+      b: 39,
+      id: "8a2ed8",
+    },
+    {
+      t: "Misr maqbaralari va dafn e’tiqodiga oid to‘g‘ri hukmlarni aniqlang.",
+      hukm: [
+        ["Sfinks toshdan ishlangan va darslikda 20 metr balandlikda deb berilgan", true],
+        ["Bastet mushuk timsolida tasvirlangan", true],
+        ["Yangi podsholik davrida fir’avnlar uchun piramidalar qurilishi avj olgan", false, "Yangi podsholikda fir’avnlarni qoyaga o‘yilgan maqbaralarga dafn etishgan."],
+        ["Mumiyolash faqat bir kun davom etgan", false, "Jasadga ishlov berish va uni o‘rash qariyb 70 kun davom etgan."],
+      ],
+      i: "Qoyaga o‘yilgan maqbaralar va qadimgi ehromlar turli davrlarga tegishli.",
+      b: 39,
+      id: "09c436",
+    },
+    {
+      t: "Xufu ehromi qurilishida xomashyo qayerdan keltirilgan?",
+      s: [
+        "Nilning o‘ng sohilidagi yassi tog‘lardan",
+        "Nil deltasidagi botqoq va qumloq orollardan",
+        "Nubiyaning janubidagi tropik o‘rmonlardan",
+        "Liviya sohilidagi ko‘chmanchilar manzilidan",
+      ],
+      i: "Darslikda og‘ir tosh bo‘laklari katta miqdorda olib kelingani va ehrom ichida dahlizlar qurilgani tasvirlanadi.",
+      b: 37,
+      id: "9e0048",
+    },
+  ],
+});

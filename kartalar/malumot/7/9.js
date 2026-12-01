@@ -1,0 +1,23 @@
+kartochkalar("7-9", {
+  betlar: [31, 33],
+  kartalar: [
+    { tur: "atama", old: "Sug‘orish inshootlarining buzilishi", orqa: "Fath davrida ekinzorlar suvsiz qolib qurishiga sabab bo‘lgan iqtisodiy zarar", b: 31, id: "33b097" },
+    { tur: "atama", old: "Boj va tovon (fath oqibatlari)", orqa: "Sulhga majbur bo‘lgan Buxoro, Poykand va Sug‘d hukmdorlaridan undirilgan ikki turdagi to‘lov", b: 31, id: "86d981" },
+    { tur: "atama", old: "Mahalliy yigitlarning safarbarligi", orqa: "Movarounnahr fathidan keyin minglab mahalliy kishilar xalifalik qo‘shinlariga jalb etilgan jarayon", b: 31, id: "88e7d2" },
+    { tur: "atama", old: "Ajamlar", orqa: "Arab qo‘shinlari bilan birga kelib, istilo qilingan shaharlarda joylashtirilgan eronliklar nomi", b: 31, id: "5ad25a" },
+    { tur: "atama", old: "Xonadonlarning yarmi", orqa: "Marv, Poykand, Buxoro va Samarqandda arablar va eronliklarga shahar yoki uy-joylarning qancha ulushi bo‘shatib berilgan?", b: 31, id: "37e696" },
+    { tur: "atama", old: "Xiroj, ushr, zakot va jizya", orqa: "Arablar istilodan keyin Movarounnahrda joriy qilgan to‘rt soliq nomi", b: 31, id: "b6d261" },
+    { tur: "atama", old: "Jizya", orqa: "Islomni qabul qilmagan kishilardan olingan jon solig‘i", b: 32, id: "269d70" },
+    { tur: "atama", old: "Zakot", orqa: "Darslikdagi lug‘atga ko‘ra, mol-mulkning qirqdan biri miqdorida olingan soliq", b: 32, id: "eb2ad9" },
+    { tur: "atama", old: "Xiroj", orqa: "Darslikdagi lug‘atga ko‘ra, hosilning uchdan biri miqdorida olingan yer solig‘i", b: 32, id: "30822c" },
+    { tur: "atama", old: "Masjid (machit)", orqa: "Musulmonlar jamoa bo‘lib namoz o‘qiydigan, arabcha «sajda qilinadigan joy» ma’nosidagi ibodatxona", b: 32, id: "1808ee" },
+    { tur: "obida", old: "Buxorodagi jome masjidi", orqa: "Qutayba Buxoro markazidagi zardushtiylar ibodatxonasini aylantirgan diniy bino", b: 32, id: "5d72b7" },
+    { tur: "atama", old: "2 dirham", orqa: "Qutayba masjidda ibodat qilgan mahalliy aholiga hadya etishni joriy qilgan pul miqdori", b: 32, id: "addd8f" },
+    { tur: "atama", old: "Qarzdor taxtachasi", orqa: "Solig‘ini vaqtida to‘lamagan kishining bo‘yniga osib qo‘yilgan yozuvli belgi", b: 32, id: "db65dd" },
+    { tur: "atama", old: "Soliqlardan ozod etish (ilk da’vat)", orqa: "Islomni yangi qabul qilgan mahalliy aholiga dastlab xiroj va jizya bo‘yicha berilgan yengillik", b: 32, id: "4ee2ce" },
+    { tur: "asar", old: "Sug‘diy kitob va hujjatlar", orqa: "Istilo oqibatida yo‘q qilingan, mahalliy yozuvda bitilgan diniy va ma’rifiy matnlar, ilmiy asarlar va muhim qog‘ozlar", b: 33, id: "8f2936" },
+    { tur: "obida", old: "Quva budda ibodatxonasi", orqa: "Arab istilosi davrida haykallari parchalangan Farg‘ona vodiysidagi tarixiy diniy inshoot", b: 33, id: "fdfb9a" },
+    { tur: "obida", old: "Afrosiyob (saroy devoriy suratlari)", orqa: "Istilodan zarar ko‘rgan, saroyidagi odam tasvirlari shikastlangan Samarqand yodgorligi", b: 33, id: "7d0d10" },
+    { tur: "atama", old: "Sanamlar", orqa: "Sug‘diy kitob va hujjatlar qatori istilochilar yo‘q qilgan diniy tasvirlar yoki haykallar", b: 33, id: "3a39be" },
+  ],
+});

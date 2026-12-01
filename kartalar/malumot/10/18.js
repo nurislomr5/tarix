@@ -1,0 +1,23 @@
+kartochkalar("10-18", {
+  betlar: [105, 108],
+  kartalar: [
+    { tur: "shaxs", old: "P. Kobozev", orqa: "Sovet hukumati O‘rta Osiyoning favqulodda komissari qilib Toshkentga yuborgan bolshevik", b: 105, id: "4d89f8" },
+    { tur: "sana", old: "1918-yil 30-aprel (Turkiston ASSR)", orqa: "Turkiston Sovet Respublikasi haqidagi nizom qabul qilinib, RSFSR tarkibidagi avtonom respublika tuzilishi e’lon qilingan sana", b: 105, id: "fe37ac" },
+    { tur: "atama", old: "Turkiston Markaziy Ijroiya Komiteti va Xalq Komissarlari Soveti", orqa: "1918-yilgi nizom asosida tuzilgan ikki markaziy boshqaruv idorasi", b: 105, id: "bae96d" },
+    { tur: "atama", old: "Turkiston ASSR hududi", orqa: "Turkiston o‘lkasi chegaralaridagi yerlar yangi avtonom respublika tarkibiga kirgan. Buxoro amirligi va Xiva xonligi alohida qolgan", b: 105, id: "769e9c" },
+    { tur: "atama", old: "Turkiston Sovet Respublikasi haqidagi nizom", orqa: "Respublikaning hududi, davlat qurilishi, qonunchilik va ijro idoralari, mahalliy idoralar vakolati hamda RSFSR bilan munosabatini belgilagan hujjat", b: 105, id: "178eff" },
+    { tur: "atama", old: "Turkiston komissiyasi", orqa: "Turkiston ASSRdagi muhim ijtimoiy-siyosiy, iqtisodiy va madaniy masalalar roziligisiz hal qilinmagan, Moskva tuzgan idora", b: 106, id: "64edd6" },
+    { tur: "atama", old: "RSFSR markaziy hukumati", orqa: "1918-yilgi nizom bo‘yicha avtonom Turkiston Respublikasi o‘z harakatlarini muvofiqlashtirishi kerak bo‘lgan hokimiyat", b: 106, id: "d187cc" },
+    { tur: "atama", old: "Sovet avtonomiyasi (Turkiston ASSR)", orqa: "Turkistonning nizomda avtonom deb belgilangan, muhim qarorlari esa Moskva tayinlagan komissiya roziligiga bog‘langan boshqaruv shakli", b: 106, id: "a92337" },
+    { tur: "sana", old: "1918–1920-yillar (harbiy kommunizm)", orqa: "Butun sanoat ishlab chiqarishi davlat qo‘liga o‘tib, qattiq markazlashtirilgan boshqaruv tatbiq etilgan davr", b: 107, id: "f819ae" },
+    { tur: "atama", old: "Oziq-ovqat razvyorstkasi", orqa: "Dehqonlar yetishtirgan ortiqcha mahsulotni davlatga topshirish majburiyati", b: 107, id: "5c7275" },
+    { tur: "atama", old: "Natura (harbiy kommunizm)", orqa: "Bozor tugatilgach pul muomalasining o‘rnini egallagan, hisob-kitobda mahsulotdan foydalanish shakli", b: 107, id: "149fb4" },
+    { tur: "atama", old: "Mehnat militarizatsiyasi", orqa: "Harbiy kommunizm davrida mehnatga yaroqli aholini majburiy mehnatga jalb qilish siyosati", b: 107, id: "20ed48" },
+    { tur: "sana", old: "1920-yil (Turkistondan oziq-ovqat olib chiqilishi)", orqa: "Turkistondan markazga tashilgan non va boshqa oziq-ovqat miqdori bir necha marta ortgan yil", b: 107, id: "beae4b" },
+    { tur: "atama", old: "Temiryo‘l transporti (davlat mulkiga o‘tishi)", orqa: "Harbiy kommunizm davrida banklar, bosmaxonalar va yirik hamda o‘rta sanoat korxonalari qatorida davlat hisobiga o‘tkazilgan transport sohasi", b: 107, id: "55a5a8" },
+    { tur: "atama", old: "Yangi iqtisodiy siyosat (YIS yoki NEP)", orqa: "1921-yil bahoridagi iqtisodiy burilish. Harbiy kommunizm usullaridan voz kechilib, ishlab chiqaruvchilarga, ayniqsa dehqonlarga, bir qadar erkinlik berildi", b: 108, id: "739704" },
+    { tur: "atama", old: "Yer-suv islohoti (dastlabki maqsad)", orqa: "Yirik yer egaligini tugatish, ko‘chmanchi aholini o‘troqlashtirish va yerlarni kam yerli hamda yersiz dehqonlarga taqsimlash siyosati", b: 108, id: "2cfb29" },
+    { tur: "atama", old: "1 722 626 va 600 000 desyatina", orqa: "Yer-suv islohotida yer jamg‘armasiga qo‘shilgan va mahalliy aholiga ekin hamda yaylov uchun ajratilgan maydonlar", b: 108, id: "568f55" },
+    { tur: "sana", old: "1921–1922-yillar (xususiy mulkni tugatish)", orqa: "Yettisuv, Sirdaryo, Farg‘ona va Samarqandda yirik yer egaligi tugatila boshlangan, vaqf yerlari ham islohotga tortilgan davr", b: 108, id: "28318c" },
+  ],
+});

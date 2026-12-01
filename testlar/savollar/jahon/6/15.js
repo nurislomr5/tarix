@@ -1,0 +1,87 @@
+mavzu("j6-15", {
+  betlar: [61, 64],
+  savollar: [
+    {
+      t: "Qadimgi Hindistonning dehqonchilik rivojiga qanday tabiiy sharoit yordam bergan?",
+      s: [
+        "Daryo toshqinlari unumdor loyqa olib kelgan",
+        "Qirg‘oq sho‘r suvi ekinlarni muntazam sug‘organ",
+        "Sovuq tog‘ shamollari yil bo‘yi hosilni tezlatgan",
+        "Yomg‘irsiz cho‘l tuprog‘i o‘zi namni to‘plagan",
+      ],
+      i: "Hind va Gang vodiylarida issiq iqlim va daryo suvi dehqonchilik uchun sharoit yaratgan.",
+      b: 61,
+      id: "d4c062",
+    },
+    {
+      t: "Qadimgi Hindistonda sovuq shamollar va bosqinlarga tabiiy to‘siq bo‘lgan tog‘lar qaysi?",
+      s: ["Himolay", "Zagros", "Kavkaz", "Tavr"],
+      i: "Tog‘ tizmasi yarimorol va unga tutash daryo vodiylarining shimoliy tomonida joylashgan.",
+      b: 61,
+      id: "8134dd",
+    },
+    {
+      t: "Mudofaa devori, ko‘chalarga bo‘lingan mavzelar va pishgan g‘ishtli binolar topildi. Bu belgilarga qaysi qadimgi shaharlar mos?",
+      s: ["Moxenjodaro va Xarappa", "Pataliputra va Koshala", "Ur va Lagash", "Memfis va Fiva"],
+      i: "Bu ikki shahar mil. avv. III ming yillikda Hind daryosi havzasida taraqqiy etgan.",
+      b: 62,
+      id: "44444a",
+    },
+    {
+      t: "Hind daryosi vodiysidagi o‘zgarishlarni qadimgisidan boshlab joylashtiring.",
+      tartib: ["Daryo bo‘yida dehqonchilik rivojlanishi", "Yirik shahar va hunarmandchilik markazlari ravnaq topishi", "Shaharlarga tez-tez toshqin xavf solishi", "Hind vodiysi shaharlarining zavolga yuz tutishi"],
+      i: "Katta shaharlar mil. avv. III ming yillikda rivojlandi, mil. avv. XVIII asrdan boshlab esa tez-tez toshqin va o‘rmonlarning kengayishi ular uchun xavf tug‘dirdi.",
+      b: 62,
+      id: "2b6495",
+    },
+    {
+      t: "Qadimgi Hindistonning varna guruhlarini mashg‘uloti bilan moslashtiring.",
+      moslik: [
+        ["Braxmanlar", "Kohinlar"],
+        ["Kshatriylar", "Jangchilar"],
+        ["Vayshilar", "Dehqon, hunarmand va savdogarlar"],
+        ["Shudralar", "Xizmatkorlar va qullar"],
+      ],
+      i: "Bola tug‘ilgan oilasining varnasiga kirgan, varna o‘zgartirish va boshqa guruhga uylanish mumkin bo‘lmagan.",
+      b: 63,
+      id: "f7e959",
+    },
+    {
+      t: "Hind diniy e’tiqodidagi ilohlarni rivoyat va vazifalari bilan moslashtiring.",
+      moslik: [
+        ["Indra", "Momaqaldiroq xudosi"],
+        ["Ganesha", "Fil boshli donishmandlik xudosi"],
+        ["Braxma", "Rivoyatda varnalarni yaratgan oliy xudo"],
+      ],
+      i: "Qurg‘oqchilik yoki jaladan qo‘rqish tabiat kuchlari bilan bog‘liq rivoyatlarda aks etgan.",
+      b: 63,
+      id: "3d4efd",
+    },
+    {
+      t: "Qadimgi Hindistonda varnalardan hech biriga mansub bo‘lmagan kishilar qanday atalgan?",
+      s: ["Chandallar", "Shudralar", "Vayshilar", "Kshatriylar"],
+      i: "Ularga boshqa guruhdagi odamlar bilan bir uyda yashash yoki bir dasturxonda ovqatlanish taqiqlangan.",
+      b: 64,
+      id: "f457b7",
+    },
+    {
+      t: "Hind vodiysi va qadimgi hind e’tiqodiga oid to‘g‘ri hukmlarni aniqlang.",
+      hukm: [
+        ["Hindlar sigirni muqaddas hayvon deb bilgan", true],
+        ["Jonning bir tanadan boshqasiga o‘tishiga ishonilgan", true],
+        ["Qadimgi Hindistonda shaharlar faqat Gang vodiysida paydo bo‘lgan", false, "Moxenjodaro va Xarappa Hind daryosi havzasida joylashgan."],
+        ["Varnalar o‘rtasida nikohga hech qanday cheklov bo‘lmagan", false, "Turli varnalarga mansub kishilar o‘rtasida nikohga yo‘l qo‘yilmagan."],
+      ],
+      i: "Aholi shakarqamish va paxta yetishtirgan, fillarni qo‘lga o‘rgatgan.",
+      b: 64,
+      id: "c12a03",
+    },
+    {
+      t: "Braxma haqidagi rivoyatda jangchilar uning qaysi a’zosidan yaratilgan deb hisoblangan?",
+      s: ["Qo‘llaridan", "Og‘zidan", "Qovurg‘asidan", "Tovonidan"],
+      i: "Rivoyat tabaqalar o‘rtasidagi farqni diniy tasavvur orqali izohlagan.",
+      b: 63,
+      id: "f2c8a5",
+    },
+  ],
+});

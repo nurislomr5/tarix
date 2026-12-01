@@ -1,0 +1,102 @@
+mavzu("j6-27", {
+  betlar: [104, 107],
+  savollar: [
+    {
+      t: "Qadimgi yunon maktabi sport, she’riyat va musiqani o‘rgatish orqali qanday maqsadni ko‘zlagan?",
+      s: [
+        "Faol fuqaro va vatan himoyachisini tarbiyalashni",
+        "Faqat ruhoniylarni davlat boshqaruviga tayyorlashni",
+        "Barcha o‘quvchilarni dengiz savdogari qilib yetishtirishni",
+        "Faqat haykaltarosh va rassomlarni tayyorlashni",
+      ],
+      i: "Ta’limda jismoniy tayyorgarlik bilan bir qatorda badiiy tarbiyaga ham ahamiyat berilgan.",
+      b: 104,
+      id: "72c001",
+    },
+    {
+      t: "Yunon haykaltaroshi arslonni yengayotgan Gerakl orqali qanday idealni ifodalagan?",
+      s: [
+        "Jismoniy barkamollik va kuchni",
+        "Savodxonlik va notiqlikni",
+        "Savdogarlik va boylikni",
+        "Keksalik va sokinlikni",
+      ],
+      i: "Haykaltarosh tananing chiniqqani va harakatdagi kuchini ko‘rinadigan qilib tasvirlashga intilgan.",
+      b: 105,
+      id: "238eb6",
+    },
+    {
+      t: "Yunon yigitlari tarbiyasining qismlarini mashg‘ulot bilan moslashtiring.",
+      moslik: [
+        ["Umumiy ta’lim", "She’riyat va musiqa"],
+        ["Harbiy tayyorgarlikning birinchi yili", "Uyda yashab, jismoniy chidamlilikni rivojlantirish"],
+        ["Harbiy tayyorgarlikning ikkinchi yili", "Qal’alarda xizmat yoki Pireyda dengizchilik"],
+      ],
+      i: "Umumiy ta’limdan keyingi harbiy tayyorgarlik ikki yil davom etgan.",
+      b: 105,
+      id: "f96d23",
+    },
+    {
+      t: "Birinchi qadimgi Olimpiya o‘yinlari qachon o‘tkazilgan?",
+      s: ["Mil. avv. 776-yilda", "Mil. avv. 754-yilda", "Mil. avv. 594-yilda", "Mil. avv. 490-yilda"],
+      i: "Keyingi o‘yinlar to‘rt yilda bir marta o‘tkazilgan va Zevsga bag‘ishlangan.",
+      b: 105,
+      id: "9cee1f",
+    },
+    {
+      t: "Qaysi mashqlar qadimgi Olimpiya beshkurashini tashkil etgan?",
+      s: [
+        "Uzunlikka sakrash, disk, nayza, yugurish va kurash",
+        "Uzunlikka sakrash, disk, arava poygasi, yugurish va kurash",
+        "Uzunlikka sakrash, nayza, ot poygasi, yugurish va kurash",
+        "Balandlikka sakrash, disk, nayza, yugurish va ot poygasi",
+      ],
+      i: "Ot yoki arava poygasi alohida musobaqa hisoblangan.",
+      b: 106,
+      id: "f5ece1",
+    },
+    {
+      t: "Olimpiya o‘yinlari paytida bir-biriga qarshi urushayotgan yunon shaharlari nega jangni to‘xtatgan?",
+      s: [
+        "Qatnashchilar Olimpiyaga xavfsiz borishi uchun",
+        "G‘olib davlat barcha raqiblarga soliq belgilashi uchun",
+        "Sportchilar urushdan keyin saroyda yig‘ilishi uchun",
+        "O‘yinlar faqat harbiy askarlar bilan o‘tishi uchun",
+      ],
+      i: "O‘yinlarga turli yunon polislaridan sportchi va tomoshabinlar kelgan.",
+      b: 106,
+      id: "8d3ef3",
+    },
+    {
+      t: "Olimpiya o‘yinlari tarixidagi voqealarni tartiblang.",
+      tartib: ["Ilk qadimgi Olimpiya o‘yinlari", "Qadimgi o‘yinlarning to‘xtashi", "Zamonaviy Olimpiya o‘yinlarining tiklanishi"],
+      i: "Darslik sanalari mil. avv. 776-yil, milodiy 394-yil va 1896-yilni ko‘rsatadi.",
+      b: 107,
+      id: "154469",
+    },
+    {
+      t: "Qadimgi Olimpiya o‘yinlariga oid to‘g‘ri hukmlarni aniqlang.",
+      hukm: [
+        ["Rivoyatda Gerakl o‘yinlar asoschisi deb hisoblangan", true],
+        ["G‘oliblarga zaytun novdasidan to‘qilgan gulchambar berilgan", true],
+        ["Qadimgi o‘yinlar faqat janglarda g‘alaba qilgan qullar uchun edi", false, "Sha’niga dog‘ tushirmagan ozod yunonlar qatnashgan."],
+        ["Uch marta g‘olib bo‘lgan sportchiga haykal o‘rnatish mumkin bo‘lmagan", false, "Uch karra g‘olib o‘z haykalini o‘rnatish huquqiga ega bo‘lgan."],
+      ],
+      i: "O‘yinlar yunonlar uchun vaqt hisoblash va umumiy bayram an’anasiga ham aylangan.",
+      b: 106,
+      id: "6a1551",
+    },
+    {
+      t: "Qadimgi yunon sporti bilan hozirgi Olimpiya o‘yinlarini bog‘laydigan ramziy an’ana qaysi?",
+      s: [
+        "Olimpiya mash’alasini yoqish",
+        "Olimpiya g‘olibiga shahar hokimligini berish",
+        "O‘yinlarda faqat arava poygasini tashkil etish",
+        "Olimpiya sanalaridan davlat taqvimi sifatida foydalanish",
+      ],
+      i: "Qadimgi davrda o‘yinlar Zevsga bag‘ishlangan, zamonaviy tiklanish 1896-yilda yuz bergan.",
+      b: 106,
+      id: "a05fad",
+    },
+  ],
+});

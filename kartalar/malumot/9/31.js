@@ -1,0 +1,23 @@
+kartochkalar("9-31", {
+  betlar: [165, 166],
+  kartalar: [
+    { tur: "atama", old: "Maktab va madrasa (Qo‘qon ta’limi)", orqa: "Qo‘qon xonligi ta’lim tizimining an’anaviy ikki bosqichi", b: 165, id: "d6b5f0" },
+    { tur: "atama", old: "Quyi maktab (Qo‘qon ta’limi)", orqa: "Masjid qoshida ishlagan, ikki yildan besh yilgacha o‘qitgan va 10–30 nafar o‘quvchini qamragan ta’lim muassasasi", b: 165, id: "bef4dd" },
+    { tur: "atama", old: "Yuqori maktab (Qo‘qon ta’limi)", orqa: "Quyi maktabdan tashqari faqat shaharlarda va katta qishloqlarda faoliyat yuritgan maktab turi", b: 165, id: "c30e1e" },
+    { tur: "atama", old: "Otinoyilar", orqa: "Qo‘qon xonligida qiz bolalar alohida ta’lim olgan maktablarda dars bergan ayollar", b: 165, id: "eadb90" },
+    { tur: "atama", old: "350 dan ortiq madrasa (Qo‘qon xonligi)", orqa: "Darslikka ko‘ra, XIX asr o‘rtasida Qo‘qon, Marg‘ilon, Andijon, Toshkent, Xo‘jand va O‘shda jami qancha madrasa faoliyat ko‘rsatgan?", b: 165, id: "612a8a" },
+    { tur: "shaxs", old: "Dilshodi Barno", orqa: "Xotiralarida 51 yil maktabdorlik qilgani va 890 qizga savod o‘rgatganini qayd etgan, «Muhojirlar tarixi»ni yozgan shoira", b: 165, id: "4901cf" },
+    { tur: "shaxs", old: "Anbar Otin", orqa: "Dilshodi Barnoning darslikda iqtidorli o‘quvchilardan biri sifatida tilga olingan shogirdi", b: 165, id: "a1e473" },
+    { tur: "asar", old: "Inson matonati va muhojirlar tarixi", orqa: "Dilshodi Barnoning «Muhojirlar tarixi» va tanlangan she’rlari qatorida bizgacha yetib kelgan, urushlarning xalq hayotiga ta’sirini yoritgan asari", b: 165, id: "27f650" },
+    { tur: "obida", old: "Norbo‘tabiy, Chalpak va Modarixon madrasalari", orqa: "Jome, Oliy, Kamol qozi, Dasturxonchi va Miyon Hazrat bilan birga Qo‘qon shahridagi mashhur o‘quv yurtlaridan uchtasi", b: 166, id: "5b65e6" },
+    { tur: "obida", old: "Ko‘kaldosh va Baroqxon (Toshkent madrasalari)", orqa: "Darslikdagi ro‘yxatda Qo‘qon xonligi davridan oldin Toshkentda qurilgan ikki mashhur madrasa", b: 166, id: "72da6a" },
+    { tur: "obida", old: "Muslihiddin madrasasi", orqa: "Qo‘qon xonligi davrida Xo‘janddagi mashhur madrasa", b: 166, id: "cadef4" },
+    { tur: "obida", old: "Sayidahmadxo‘ja madrasasi", orqa: "Qo‘qon xonligi davrida Marg‘ilondagi mashhur madrasa", b: 166, id: "bfae6b" },
+    { tur: "atama", old: "Tajvid (Qo‘qon madrasalari)", orqa: "Madrasa dasturidagi Qur’onni qiroat bilan o‘qish ilmi", b: 166, id: "0f4308" },
+    { tur: "atama", old: "Faroiz", orqa: "Qo‘qon madrasalarida o‘qitilgan islomiy meros huquqi", b: 166, id: "edf318" },
+    { tur: "atama", old: "Vaqf mulki (Qo‘qon ta’limi)", orqa: "Xonlikdagi maktab va madrasalar moliyalashtirilgan mulk turi", b: 166, id: "f2763a" },
+    { tur: "asar", old: "Bo‘ston va Guliston", orqa: "Qo‘qon maktabxonalarida So‘fi Olloyor asaridan keyin o‘rganilgan XIII asr shoiri Sa’diy Sheroziyning ikki asari", b: 166, id: "f205cc" },
+    { tur: "asar", old: "Devon (Hofiz Sheroziy)", orqa: "1326–1389-yillarda yashagan shoirning maktabxonada axloqiy tarbiya uchun asosiy qo‘llanma bo‘lgan lirik she’rlari to‘plami", b: 166, id: "cdb05e" },
+    { tur: "atama", old: "40 ga yaqin tarixiy asar (Minglar davri)", orqa: "Darslikda Minglar hukmronligi tarixini tadqiq qilgan mualliflar nazm va nasrda nechta tarixiy asar yozgani qayd etilgan?", b: 166, id: "c9eb64" },
+  ],
+});

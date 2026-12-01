@@ -1,0 +1,23 @@
+kartochkalar("10-17", {
+  betlar: [102, 104],
+  kartalar: [
+    { tur: "sana", old: "1917-yil 26–28-noyabr", orqa: "Qo‘qonda Butunturkiston o‘lka musulmonlarining favqulodda IV qurultoyi o‘tgan kunlar", b: 102, id: "3fe727" },
+    { tur: "atama", old: "Turkistonni boshqarish shakli", orqa: "Qo‘qondagi favqulodda IV qurultoy kun tartibining markaziy masalasi", b: 102, id: "52942a" },
+    { tur: "sana", old: "1917-yil 27-noyabr (Turkiston Muxtoriyati)", orqa: "Qo‘qondagi qurultoy Turkistonni Rossiya Federativ Respublikasi tarkibida hududiy muxtor deb e’lon qilgan sana", b: 102, id: "8ca488" },
+    { tur: "atama", old: "Muvaqqat kengash va Turkiston Milliy majlisi", orqa: "Ta’sis majlisi chaqirilguncha Turkiston Muxtoriyatida hokimiyatni amalga oshirgan ikki idora", b: 102, id: "29ba64" },
+    { tur: "atama", old: "Teng huquqli ishtirok (Qo‘qon qurultoyi)", orqa: "Demokratik musulmon ziyolilari talabi bilan Turkistonning yevropalik aholisi vakillariga ham qurultoyda berilgan huquq", b: 102, id: "912b24" },
+    { tur: "atama", old: "Ikki hokimiyatchilik (Turkiston, 1917)", orqa: "Milliy o‘zini o‘zi belgilashni yoqlagan Muxtoriyat hukumati bilan Toshkentdagi bolshevik hokimiyati bir vaqtda mavjud bo‘lgan holat", b: 102, id: "c821ab" },
+    { tur: "shaxs", old: "Behbudiy (Qo‘qon qurultoyi)", orqa: "Qurultoyda ishtirok etganini va Muxtoriyat e’lon qilinganidan quvonganini «Hurriyat» gazetasida yozgan jadid", b: 103, id: "737e88" },
+    { tur: "shaxs", old: "Fitrat (Muxtoriyat haqidagi maqola)", orqa: "1917-yilda «Hurriyat»da Turkiston Muxtoriyatini uzoq yillik zulmga qaramay asrab kelingan orzu sifatida tasvirlagan muallif", b: 103, id: "93cdba" },
+    { tur: "asar", old: "Hurriyat (Muxtoriyat e’lon qilinganida)", orqa: "1917-yilda Behbudiy va Fitratning Qo‘qonda e’lon qilingan Muxtoriyat haqidagi fikrlarini chop etgan gazeta", b: 103, id: "410532" },
+    { tur: "atama", old: "Muxtoriyat (hududiy boshqaruv)", orqa: "Muayyan hududning kengroq davlat tarkibida o‘z boshqaruviga ega bo‘lishi", b: 103, id: "be50ac" },
+    { tur: "sana", old: "1918-yil 19-yanvar (Orenburg)", orqa: "Bolsheviklar Orenburgni egallagan kun. Shundan keyin Moskva bilan Turkiston o‘rtasida temiryo‘l qatnovi tiklangan", b: 103, id: "8796db" },
+    { tur: "sana", old: "1918-yil 31-yanvar (Muxtoriyatni tarqatish qarori)", orqa: "Toshkent bolsheviklari Qo‘qondagi Turkiston Muxtoriyati hukumatini tarqatish to‘g‘risida qaror qabul qilgan kun", b: 103, id: "069e5c" },
+    { tur: "atama", old: "72 kun (Turkiston Muxtoriyati)", orqa: "O‘lkadagi ilk demokratik va xalqchil hukumat darslikka ko‘ra qancha yashagan?", b: 104, id: "182cb1" },
+    { tur: "shaxs", old: "Ivan Tobolin", orqa: "Turkiston Muxtoriyatini o‘z hokimiyatiga xavf deb bilgan Toshkent Sovetining rahbari", b: 104, id: "306299" },
+    { tur: "sana", old: "1918-yil 19–26-yanvar (Sovetlarning IV syezdi)", orqa: "Turkiston ishchi, soldat va dehqon deputatlari sovetlarining favqulodda syezdi Muxtoriyatni kuch bilan tugatishga qaror qilgan kunlar", b: 104, id: "cf5af3" },
+    { tur: "sana", old: "1918-yil 30-yanvar (Muxtoriyatga qarshi harakat)", orqa: "Turkiston Xalq Komissarlari Soveti Muxtoriyatga qarshi harbiy harakatni boshlagan kun. Qo‘qonda ko‘plab aholi halok bo‘lgan", b: 104, id: "f66b7b" },
+    { tur: "sana", old: "1918-yil 22-fevral (Qo‘qondagi shartnoma)", orqa: "Rus-Osiyo bankida imzolangan bitimda aholi o‘lka Xalq Komissarlari Soveti hamda mahalliy sovetlarni tan olishi qayd etilgan sana", b: 104, id: "e6168f" },
+    { tur: "atama", old: "Milliy laylatulqadrimiz", orqa: "Fitrat Muxtoriyat e’lon qilingan 27-noyabr tunini qanday atagan? Cho‘lpon va Hamza ham hukumatni she’rlarida olqishlagan", b: 104, id: "2122da" },
+  ],
+});

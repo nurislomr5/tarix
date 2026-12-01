@@ -1,0 +1,80 @@
+mavzu("j6-37", {
+  betlar: [145, 147],
+  savollar: [
+    {
+      t: "Apennin yarimorolida dehqonchilik va chorvachilikning rivojlanishiga qanday tabiiy sharoit yordam bergan?",
+      s: [
+        "Iliq iqlim, mo‘tadil yomg‘ir va unumdor yerlar",
+        "Yil bo‘yi qurg‘oqchilik va kuchli sovuq shamollar",
+        "Faqat tog‘larda uchraydigan doimiy qor qoplami",
+        "Sohildan ichkarigacha cho‘zilgan sho‘r qumli dasht",
+      ],
+      i: "Iliq iqlim va o‘tloqlar yunon ko‘chmanchilariga ham ta’sir qilgan. Darslik «Italiya» nomini «buzoqchalar o‘lkasi» deb izohlaydi.",
+      b: 145,
+      id: "2e5a48",
+    },
+    {
+      t: "Qadimgi Italiya geografiyasiga oid nomlarni tavsiflari bilan moslashtiring.",
+      moslik: [
+        ["Po", "Yarimorolning eng katta daryosi"],
+        ["Lig‘urlar", "Chorvachilik bilan mashg‘ul qadimgi qabila"],
+        ["Etrusklar", "Shimoli-g‘arbda yashagan va shahar-davlatlar ittifoqini tuzgan xalq"],
+      ],
+      i: "Italiklar Apennin yarimorolidagi qabilalarning umumiy nomi bo‘lgan.",
+      b: 145,
+      id: "b672fb",
+    },
+    {
+      t: "Etrusklar Sharq bilan erkin savdo qilish yo‘lidagi kurashda kim bilan ittifoq tuzgan?",
+      s: ["Karfagen bilan", "Sparta bilan", "Miken bilan", "Fors bilan"],
+      i: "Etrusklarning o‘n ikki shahar-davlatdan iborat ittifoqi mil. avv. VIII asrda vujudga kelgan. Raqiblari yunon koloniyalari edi.",
+      b: 146,
+      id: "3deae6",
+    },
+    {
+      t: "Tibr yaqinidagi yetti tepalik orasida paydo bo‘lgan shahar uchun toshqin qanday mudofaa afzalligi bergan?",
+      s: [
+        "Botqoqlik hujum qiluvchilarning yo‘lini to‘sgan",
+        "Toshqin tepaliklarni yirik savdo bandargohlariga aylantirgan",
+        "Oqim tepaga ko‘tarilib, shahar devorlarini barcha tomondan yuvgan",
+        "Yomg‘ir suv bo‘ylab shahar ichiga kirishni osonlashtirgan",
+      ],
+      i: "Shahar kichik dehqonchilik manzilgohlarining birlashuvidan shakllangan, Kapitoliy tepaligiga keyinroq qal’a qurilgan.",
+      b: 146,
+      id: "1dc917",
+    },
+    {
+      t: "Rimga asos solingan an’anaviy sana qaysi?",
+      s: ["Mil. avv. 753-yil", "Mil. avv. 776-yil", "Mil. avv. 509-yil", "Mil. avv. 494-yil"],
+      i: "Rivoyatda Romul va Rem ismli egizaklarni ona bo‘ri boqadi, keyin cho‘pon ularni tarbiyalaydi.",
+      b: 146,
+      id: "874c92",
+    },
+    {
+      t: "Rimning ilk davriga oid voqealarni darslikdagi ketma-ketlikda joylashtiring.",
+      tartib: ["Tibr bo‘yidagi manzilgohlar birlashishi", "Rimning saylanadigan podsholar davri", "Mag‘rur Tarkviniyning Rimdan quvilishi", "Rim respublikasining e’lon qilinishi"],
+      i: "Tarkviniy quvg‘in qilinishi bilan hokimiyatning bir kishida jamlanishiga qarshi yangi tuzum yaratildi.",
+      b: 147,
+      id: "5b57e4",
+    },
+    {
+      t: "Qadimgi Italiya va Rimga oid to‘g‘ri hukmlarni aniqlang.",
+      hukm: [
+        ["Mil. avv. VIII–VI asrlarda yunonlar Italiya sohillarida koloniyalar qurgan", true],
+        ["Egizaklarni emizgan ona bo‘ri Rim timsoliga aylangan", true],
+        ["Rim respublikasi mil. avv. 753-yilda e’lon qilingan", false, "Rimning an’anaviy asos sanasi mil. avv. 753-yil, respublika sanasi 509-yil."],
+        ["Rimning dastlabki hukmdorlari faqat savdogarlik bilan shug‘ullangan", false, "Hukmdor harbiy boshliq, sudya va kohin vakolatlarini birlashtirgan."],
+      ],
+      i: "Italiyadagi yunon koloniyalari, etrusk ittifoqi va Rimning vujudga kelishi alohida tarixiy jarayonlar edi.",
+      b: 147,
+      id: "2ac76f",
+    },
+    {
+      t: "Rimliklar dushmandan mudofaa qilish uchun qaysi tepalikda qal’a qurdilar?",
+      s: ["Kapitoliyda", "Palatinda", "Aventinda", "Eskvilinda"],
+      i: "Yetti tepalikdagi dastlabki manzilgohlar Tibr suvi va botqoqlikdan tabiiy mudofaa sifatida ham foydalangan.",
+      b: 147,
+      id: "abd2b2",
+    },
+  ],
+});

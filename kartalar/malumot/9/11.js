@@ -1,0 +1,23 @@
+kartochkalar("9-11", {
+  betlar: [53, 55],
+  kartalar: [
+    { tur: "atama", old: "Dargoh (Ashtarxoniylar boshqaruvi)", orqa: "Shayboniylar davridagi mavqeyini saqlab qolgan asosiy boshqaruv idorasi, ya’ni oliy devon", b: 53, id: "565f6f" },
+    { tur: "atama", old: "Chuhra oqosi", orqa: "Hukmdorga yaqin kishilar tayinlangan, xos soqchilar boshlig‘i hamda saroy qo‘riqlanishiga javobgar mansabdor", b: 53, id: "57cfd2" },
+    { tur: "atama", old: "Otaliq (Ashtarxoniylar mahalliy boshqaruvi)", orqa: "Ashtarxoniylar davrida ayniqsa mahalliy idorada ta’siri ortgan, kelib chiqishida shahzodalar tarbiyasi bilan bog‘liq mansab", b: 53, id: "553bfb" },
+    { tur: "atama", old: "Qushbegi (Ashtarxoniylar dargohi)", orqa: "Ov ishlari uchun mas’ul bo‘lib, imtiyozlari ortgach ayrim mansablarga tayinlash va xon yorlig‘isiz yozma ko‘rsatma berish vakolatiga ega amaldor", b: 53, id: "760502" },
+    { tur: "atama", old: "Balx mulkining janubiy hududlari", orqa: "Safaviylar Xurosonni egallagach, Ashtarxoniylarning tashqi siyosatida qaysi sarhadlarni himoya qilish muhim vazifaga aylangan?", b: 54, id: "5a14d8" },
+    { tur: "atama", old: "Yaxshi qo‘shnichilik (Safaviylar elchiligi)", orqa: "Usmonlilar bosimi oshganida Safaviylarning Buxoroga elchi yuborib, tinchlik o‘rnatish uchun qo‘llagan diplomatik yo‘li", b: 54, id: "5f151c" },
+    { tur: "shaxs", old: "Jahongir podshoh", orqa: "Imomqulixon qimmatbaho sovg‘alar bilan yuborgan elchini ehtirom bilan qabul qilgan Boburiy hukmdor, Akbarshohning o‘g‘li", b: 54, id: "9a1ddd" },
+    { tur: "sana", old: "1657-yil (Abdulazizxonning Hindistonga elchisi)", orqa: "Buxoro hukmdori naqshbandiya tariqati vakilini Hindistonga elchi qilib yuborgan yil", b: 54, id: "e1ba5d" },
+    { tur: "shaxs", old: "Rustambiy va Muhammad Sharif", orqa: "Abdulazizxon hukmronligida Hindistonga borgan ikki Buxoro elchisi", b: 54, id: "a156c9" },
+    { tur: "shaxs", old: "Yakkatozxon", orqa: "Ashtarxoniylar zamonida Hindistondan Buxoroga kelgan, elchiliklar almashinuvida qatnashgan vakil", b: 54, id: "8e4144" },
+    { tur: "sana", old: "1691-yil (Usmonli elchisi Mustafo)", orqa: "Sulton Ahmad II Eronga qarshi hamkorlik taklifi bilan Subhonqulixon saroyiga elchi yuborgan yil", b: 54, id: "ac7965" },
+    { tur: "shaxs", old: "Mulla Farrux", orqa: "1671-yilda ikki davlat aloqalarini yaxshilash uchun Buxorodan Moskvaga yuborilgan elchi", b: 54, id: "380e3d" },
+    { tur: "atama", old: "Metall va undan yasalgan buyumlar (Rossiya savdo taqiqi)", orqa: "Harbiy sohada muhim hisoblangani uchun Rossiya buxorolik savdogarlarga olib chiqishni taqiqlagan tovarlar", b: 55, id: "5d131c" },
+    { tur: "atama", old: "Volgabo‘yi, Ural va G‘arbiy Sibir", orqa: "Rossiya hukumati aholisi o‘zbek savdogarlari bilan aloqa qilishining oldini olishga uringan uch hudud", b: 55, id: "52573d" },
+    { tur: "shaxs", old: "Ivan Xoxlov va aka-uka Pazuxinlar", orqa: "Ashtarxoniylar davrida Buxoroga kelgan, darslikda boshqa rossiyalik vakillar bilan birga sanalgan elchilar", b: 55, id: "f90bdc" },
+    { tur: "shaxs", old: "Daudov va Muhammad Yusuf Qosimov", orqa: "Darslikda Xoxlov, Pazuxinlar hamda Beneveni bilan bir qatorda tilga olingan Buxorodagi Rossiya elchilari", b: 55, id: "eb0039" },
+    { tur: "sana", old: "XVIII asr boshlari (Rossiyaning siyosiy elchiliklari)", orqa: "Rossiya Buxoroga savdo-iqtisodiy kelishuvlardan tashqari muayyan siyosiy masalalarni hal qilishga vakil yubora boshlagan davr", b: 55, id: "9c97e8" },
+    { tur: "shaxs", old: "Florio Beneveni", orqa: "Pyotr I dan Buxoro bilan ittifoq masalasini ko‘tarish va xonlikning Eron, Xiva hamda Usmonlilar bilan aloqalarini o‘rganish topshirig‘ini olgan elchi", b: 55, id: "576108" },
+  ],
+});

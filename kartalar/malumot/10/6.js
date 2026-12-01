@@ -1,0 +1,23 @@
+kartochkalar("10-6", {
+  betlar: [46, 48],
+  kartalar: [
+    { tur: "sana", old: "1914-yil (Birinchi jahon urushi)", orqa: "Yirik davlatlarning ziddiyatlari urushga aylangan yil. Darslikda urushda jami 38 davlat qatnashgani qayd etilgan", b: 46, id: "99e5f5" },
+    { tur: "atama", old: "Antanta", orqa: "Birinchi jahon urushida Rossiya, Angliya va Fransiya birlashgan ittifoq", b: 46, id: "3a8406" },
+    { tur: "atama", old: "Germaniya, Avstriya-Vengriya va Italiya", orqa: "Darslik Antantaga qarshi tuzilgan urushdan oldingi ittifoq bilan bog‘lagan uch davlat", b: 46, id: "c559fa" },
+    { tur: "atama", old: "Ommaviy safarbarlik (Rossiya imperiyasi)", orqa: "Rossiya urushda qatnashishi munosabati bilan e’lon qilingan va Turkiston singari mustamlakalarga ham tatbiq etilgan chora", b: 46, id: "91b541" },
+    { tur: "atama", old: "19–43 yosh (Turkistonning yevropalik aholisi)", orqa: "Urush boshlanishida Turkistondagi yevropalik aholining harbiy xizmatga chaqirilgan erkaklari yosh chegarasi", b: 46, id: "cf4e82" },
+    { tur: "atama", old: "Asosiy boquvchidan ayrilish (urush oqibati)", orqa: "Ommaviy safarbarlikda erkaklarning urushga yuborilishi ko‘plab oilalarni qanday ahvolga tushirgan?", b: 46, id: "36ca90" },
+    { tur: "sana", old: "1914-yil (Turkistonda favqulodda muhofaza)", orqa: "Urush boshlanganidan keyin Turkistonda favqulodda muhofaza holati e’lon qilingan yil", b: 47, id: "0b5c89" },
+    { tur: "atama", old: "Davlat moliyasi inqirozi", orqa: "Urush talafotlari va ko‘paygan harbiy xarajatlarni qoplash uchun yangi choralar ko‘rilishiga sabab bo‘lgan iqtisodiy holat", b: 47, id: "386922" },
+    { tur: "atama", old: "Paxtaga o‘zgarmas davlat narxi", orqa: "Urush xarajatlarini qoplash uchun joriy etilgan, boshqa narxlar oshganida paxtakorning hosil xarajatini qoplamay qolgan narx tartibi", b: 47, id: "90fe82" },
+    { tur: "atama", old: "50 so‘mgacha jarima", orqa: "Favqulodda holat tartibini buzganlik uchun darslikda qayd etilgan pul jazosi chegarasi", b: 47, id: "0aa0b7" },
+    { tur: "atama", old: "3 oygacha qamoq", orqa: "Favqulodda holat tartibini buzganlar uchun jarimadan tashqari belgilangan ozodlikdan mahrum etish muddati", b: 47, id: "d022e9" },
+    { tur: "atama", old: "Narxlarning umumiy o‘sishi (urush davrida)", orqa: "Birinchi jahon urushi davrida paxtaning davlat bahosi o‘zgarmagan bir paytda boshqa narxlardagi qaysi o‘zgarish hosil yetishtirishni qimmatlashtirgan?", b: 47, id: "422324" },
+    { tur: "atama", old: "Front ortidagi ishlar", orqa: "Jang maydonini ta’minlash, vayronagarchilikni bartaraf etish va boshqa yordamchi yumushlar qanday umumiy nom bilan atalgan?", b: 48, id: "4c9630" },
+    { tur: "atama", old: "Turkiston, Sibir va Kavkaz", orqa: "Rossiya imperiyasi urush paytida front ortiga ishchi olishga qaror qilgan tub aholi yashovchi uch hudud", b: 48, id: "43e1eb" },
+    { tur: "atama", old: "Oziq-ovqat (front ortidagi ta’minot)", orqa: "Vayronagarchilikni bartaraf etish bilan birga frontga yetkazilishi izdan chiqqan, askarlar tirikchiligi uchun zarur yuk", b: 48, id: "8622eb" },
+    { tur: "atama", old: "Mardikorlikka safarbarlik (Birinchi jahon urushi)", orqa: "Tub aholi erkaklarini front ortidagi ishlarga jalb etgan, ommaviy norozilikka sabab bo‘lgan mustamlaka chorasi", b: 48, id: "490c8f" },
+    { tur: "atama", old: "Mudofaa inshootlari qurilishi (front ortidagi mehnat)", orqa: "Urush ketayotgan hududlardagi buzilishlarni bartaraf etish bilan birga front ortida bajarilishi kerak bo‘lgan tarixiy qurilish ishi", b: 48, id: "22c7b4" },
+    { tur: "atama", old: "Shum bola (darslikdagi film topshirig‘i)", orqa: "48-betda xalqning turmush tarzi va Birinchi jahon urushi davridagi ijtimoiy munosabatlarni muhokama qilish uchun tavsiya etilgan film", b: 48, id: "72785c" },
+  ],
+});

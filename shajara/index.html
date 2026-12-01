@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="uz">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sulolalar shajarasi</title>
+  <meta name="description" content="Abituriyentlar uchun O‘zbekiston tarixi darsliklari (6–11-sinf) asosidagi sulolalar va hukmdorlarning interaktiv shajaralari">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="tepa">
+    <div class="tepa-ichi">
+      <a class="logo" href="#/">
+        <svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="#1d4e89"/><g fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round"><path d="M16 9v6M9 21v-3h14v3M16 15v3"/></g><g fill="#fff"><circle cx="16" cy="8" r="3"/><circle cx="9" cy="23" r="3"/><circle cx="23" cy="23" r="3"/></g></svg>
+        Sulolalar shajarasi
+      </a>
+      <nav class="menyu" aria-label="Bo‘limlar">
+        <a href="#/" data-bolim="bosh">Sulolalar</a>
+        <a href="#/vaqt" data-bolim="vaqt">Vaqt chizig‘i</a>
+        <a href="../platforma/" data-sayt="platforma" title="Interaktiv mavzular">Mavzular ↗</a>
+        <a href="../testlar/" data-sayt="testlar" title="Mavzuli testlar">Testlar ↗</a>
+      </nav>
+      <div class="qidiruv" role="search">
+        <label class="yashirin" for="qidir">Hukmdorni qidirish</label>
+        <input id="qidir" type="search" placeholder="Hukmdor yoki laqab…" autocomplete="off" aria-controls="topilgan" aria-autocomplete="list">
+        <div id="topilgan" class="topilgan" hidden></div>
+      </div>
+    </div>
+  </header>
+  <main id="ilova"><p class="xabar">Yuklanmoqda…</p></main>
+  <aside id="kartochka" class="kartochka" hidden aria-live="polite"></aside>
+  <script src="malumot/royxat.js"></script>
+  <script src="app.js"></script>
+  <script src="daraxt.js"></script>
+  <script src="vaqt.js"></script>
+  <script src="mashq.js"></script>
+</body>
+</html>

@@ -1,0 +1,83 @@
+mavzu("j6-8", {
+  betlar: [35, 37],
+  savollar: [
+    {
+      t: "Mil. avv. II ming yillikdan fir’avnlarning bosh homiysi deb qaysi xudo hisoblangan?",
+      s: ["Amon-Ra", "Osiris", "Anubis", "Ptax"],
+      i: "Fiva homiysi Amon va quyosh xudosi Ra haqidagi ikki e’tiqod birlashtirilgan.",
+      b: 35,
+      id: "0e402f",
+    },
+    {
+      t: "Memfis kohini qora, oq qashqali ho‘kizni shahar bosh xudosining yerdagi qiyofasi deb ko‘rsatdi. Ho‘kizning nomi nima?",
+      s: ["Apis", "Xapi", "Maat", "Set"],
+      i: "Memfisning bosh xudosi Ptax edi. Misrliklar uning asl qiyofasini ko‘rib bo‘lmaydi deb ishonganlar.",
+      b: 35,
+      id: "a20d87",
+    },
+    {
+      t: "Misr xudolarini e’tiqoddagi vazifasi bilan moslashtiring.",
+      moslik: [
+        ["Ptax", "Memfisning bosh xudosi"],
+        ["Xapi", "Nilning homiysi"],
+        ["Tot", "Oy, donishmandlik va tabobat xudosi"],
+        ["Osiris", "Yerosti saltanati xudosi"],
+      ],
+      i: "Fir’avnning Quyosh xudosi o‘g‘li deb qaralishi uning hokimiyatini ilohiy e’tiqod bilan bog‘lagan.",
+      b: 35,
+      id: "0d5e6b",
+    },
+    {
+      t: "Misr mifologiyasidagi siymolarni tegishli tushuncha bilan moslashtiring.",
+      moslik: [
+        ["Maat", "Haqiqat va adolat"],
+        ["Xatxor", "Musiqa, go‘zallik va sevgi"],
+        ["Anubis", "Marhumlar va mumiyolanganlar"],
+        ["Isida", "Osirisning xotini"],
+      ],
+      i: "Hayvon timsollari va inson qiyofalari misrliklarning diniy qarashlarida yonma-yon uchragan.",
+      b: 36,
+      id: "e5ae05",
+    },
+    {
+      t: "Rivoyatga ko‘ra, misrliklarga dehqonchilikni kim o‘rgatgan?",
+      s: ["Osiris", "Set", "Anubis", "Ptax"],
+      i: "U dastlabki podsholardan biri sifatida tasvirlangan va marhumlar dunyosi bilan ham bog‘langan.",
+      b: 35,
+      id: "a8dad0",
+    },
+    {
+      t: "Osiris haqidagi rivoyat voqealarini tartiblang.",
+      tartib: ["Osirisning xalqni dehqonchilikka o‘rgatishi", "Setning Osirisni o‘ldirishi", "Isidaning Osirisni mumiyolashi", "Isidaning Osirisni tiriltirishi"],
+      i: "Bu rivoyat qadimgi misrliklarning jasadni keyingi hayot uchun saqlash odatini izohlagan.",
+      b: 36,
+      id: "34e8fc",
+    },
+    {
+      t: "Nil toshishi va urug‘ sepish mavsumi haqidagi bilim qaysi guruh mavqeini mustahkamlagan?",
+      s: ["Kohinlar", "Kemasozlar", "Misgarlar", "Elchilar"],
+      i: "Bu guruh marosimlarni ham o‘tkazgan. Fir’avnlar esa ibodatxonalarga yer va boylik bergan.",
+      b: 36,
+      id: "ed64f6",
+    },
+    {
+      t: "Misrliklarning diniy e’tiqodi haqidagi to‘g‘ri hukmlarni aniqlang.",
+      hukm: [
+        ["Xudo hayvon timsolida odamlar orasida yashashi mumkin deb o‘ylangan", true],
+        ["Kohinlar qurbonlik marosimlarini o‘tkazgan", true],
+        ["Misrliklar xudoning joni haykalda yashashi mumkinligini inkor etgan", false, "Ular xudoning jonlaridan biri haykalda yashashiga ishongan."],
+        ["Ibodatxona faqat Memfisda bo‘lgan", false, "Ibodatxonalar barcha nomlarda bo‘lgan."],
+      ],
+      i: "Ibodatxona xodimlari xudolar va odamlar o‘rtasida vositachi deb qaralgan.",
+      b: 36,
+      id: "77035d",
+    },
+    {
+      t: "Misr kohinlari ibodatxona marosimlaridagi vazifasidan tashqari qishloq xo‘jaligiga qanday yordam bergan?",
+      s: ["Toshqin va ekin ishlarining muddatini bilishgan", "Dehqonlar uchun yangi omochlar yasab berishgan", "Turli qishloqlar hosilini bir omborga tashishgan", "Dalalar orasida chorva sotiladigan bozor qurishgan"],
+      i: "Amaliy taqvimni bilish va fir’avnlardan yer hamda boylik olish kohinlarning mavqeini kuchaytirgan.",
+      b: 36,
+      id: "7f4952",
+    },
+  ],
+});

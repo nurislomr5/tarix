@@ -1,0 +1,82 @@
+mavzu("j6-29", {
+  betlar: [111, 114],
+  savollar: [
+    {
+      t: "Olamdagi hamma narsa o‘zgarishda deb hisoblagan yunon faylasufi kim?",
+      s: ["Geraklit", "Demokrit", "Diogen", "Aflotun"],
+      i: "U olamning asosi olov deb qaragan. Doim o‘zgaradigan daryoga ikki bor aynan bir xil holda tushib bo‘lmasligi uning fikrini ifodalaydi.",
+      b: 112,
+      id: "0411ec",
+    },
+    {
+      t: "Atrofdagi jismlar ko‘zga ko‘rinmaydigan zarrachalardan iborat degan qadimgi fikr kimga tegishli?",
+      s: ["Demokrit", "Gerodot", "Aristotel", "Sokrat"],
+      i: "Frakiyalik faylasuf bu faraz bilan Geraklitning olov haqidagi qarashidan boshqa yo‘l tutdi.",
+      b: 112,
+      id: "868834",
+    },
+    {
+      t: "Qadimgi yunon olimlarini tarixdagi hissasi bilan moslashtiring.",
+      moslik: [
+        ["Gerodot", "«Tarix» asarini yozgan"],
+        ["Aristotel", "Bilimlarni mustaqil fanlarga ajratgan"],
+        ["Arximed", "Richag qonunini ishlab chiqqan"],
+      ],
+      i: "Mil. avv. V asrda yashagan Gerodot «tarixning otasi» deb atalgan. Arastu — Aristotel nomining Sharqda tarqalgan shakli.",
+      b: 112,
+      id: "0580e2",
+    },
+    {
+      t: "Bir faylasuf qulayliklardan voz kechib sodda yashadi va rivoyatda Aleksandrdan quyosh nurini to‘smaslikni so‘radi. Bu kim?",
+      s: ["Diogen", "Suqrot", "Aflotun", "Perikl"],
+      i: "U moddiy ehtiyojlarni kamaytirishni ta’limotining asosiga qo‘ygan.",
+      b: 112,
+      id: "aa27a5",
+    },
+    {
+      t: "Yunon olimi tayanch nuqtasi yordamida katta yukni kichik kuch bilan siljitishni tushuntirdi. Bu qaysi kashfiyotga tegishli?",
+      s: ["Richag qonuniga", "Suv soati qoidasiga", "Atomlar nazariyasiga", "Quyosh taqvimi hisobiga"],
+      i: "Arximedning tayanch topilsa Yerni ag‘darish mumkinligi haqidagi iborasi mexanik ustunlikni ifodalaydi.",
+      b: 113,
+      id: "e145a0",
+    },
+    {
+      t: "Suqrot fikrlarini asosan og‘zaki bayon qilgan. Ularning bizgacha yetib kelishida qaysi faylasuf muhim rol o‘ynagan?",
+      s: ["Platon", "Demokrit", "Gerodot", "Arximed"],
+      i: "Sharqda bu faylasuf Aflotun nomi bilan tanilgan.",
+      b: 113,
+      id: "178caa",
+    },
+    {
+      t: "Darslikdagi Suqrot hayotiga oid voqealarni ketma-ket joylashtiring.",
+      tartib: ["Suqrotning Afinada donishmand sifatida tanilishi", "Afinadagi ayrim tartiblarni ochiq tanqid qilishi", "O‘limga mahkum etilishi", "Boshqa davlatga qochishni rad etishi"],
+      i: "Delfidagi «O‘z-o‘zingni angla!» hikmati uning axloqiy tarbiyaga bergan ahamiyatiga mos edi.",
+      b: 114,
+      id: "bd97a9",
+    },
+    {
+      t: "Yunon tafakkuri va ilmiy izlanishlariga oid to‘g‘ri hukmlarni aniqlang.",
+      hukm: [
+        ["«Evrika!» iborasi Arximedning masala yechimini topishi bilan bog‘langan", true],
+        ["Suqrot ochko‘zlik va molparastlikni tanqid qilgan", true],
+        ["Sirakuza bilan bog‘liq chizmalar haqidagi rivoyat Gerodotga tegishli", false, "Rivoyat Arximedga tegishli."],
+        ["Arastu va Aristotel ikkita boshqa olim", false, "Bu bitta faylasuf nomining ikki shakli."],
+      ],
+      i: "Qadimgi faylasuflar tabiat tuzilishi bilan birga insonning hayot tarzini ham tushuntirishga uringan.",
+      b: 114,
+      id: "1951ac",
+    },
+    {
+      t: "Suqrot Delfi ibodatxonasidagi qaysi hikmatni axloqiy tarbiya bilan bog‘lagan?",
+      s: [
+        "«O‘z-o‘zingni angla!»",
+        "«Hamma narsa oqadi!»",
+        "«Mening chizmalarimga tegma!»",
+        "«Menga tayanch nuqtasini topib bering!»",
+      ],
+      i: "U fuqarolarning o‘z xulqi va istaklarini tekshirishiga, ochko‘zlik va molparastlikdan tiyilishiga urg‘u bergan.",
+      b: 113,
+      id: "9e6d66",
+    },
+  ],
+});

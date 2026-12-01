@@ -1,0 +1,23 @@
+kartochkalar("10-30", {
+  betlar: [185, 187],
+  kartalar: [
+    { tur: "atama", old: "Mustaqillik sari ijtimoiy-siyosiy faollik", orqa: "O‘zbek tili davlat tili maqomini olishi, respublika rahbariyatidagi o‘zgarishlar va mustaqillikka doir hujjatlar bilan ifodalangan jarayon", b: 185, id: "a9660b" },
+    { tur: "atama", old: "Davlat tili (mustaqillik sari)", orqa: "Darslik mustaqillikka intilishning qaysi tilga doir yutug‘ini alohida mavzu sifatida ajratgan?", b: 185, id: "a5c5b4" },
+    { tur: "atama", old: "Farg‘ona, Qo‘qon va Quvasoy", orqa: "Darslikda Guliston, Parkent va Bo‘ka bilan birga millatlararo mojarolar tilga olingan vodiy shaharlari", b: 185, id: "4e3f5c" },
+    { tur: "atama", old: "Guliston, Parkent va Bo‘ka", orqa: "Farg‘ona vodiysidan tashqarida, darslikda millatlararo mojarolar bilan bog‘liq holda sanab o‘tilgan joylar", b: 185, id: "d17246" },
+    { tur: "atama", old: "SSSR rahbariyati va maxsus xizmatlar", orqa: "Darslikka ko‘ra, ittifoqdosh respublikalarni markaz nazoratida saqlashga uringan kuchlar", b: 185, id: "6a2414" },
+    { tur: "atama", old: "Milliy ozodlik harakati (SSSR oxirida)", orqa: "Respublikalarning o‘z siyosiy taqdirini belgilashga intilishi. Darslik markazning mojarolar orqali bu harakatni susaytirishga uringanini qayd etadi", b: 185, id: "885ad7" },
+    { tur: "sana", old: "1989-yil 23-iyun", orqa: "Islom Karimov O‘zbekiston SSR rahbarligiga kelgan va mustaqillik sari intilgan rahbarlarni birlashtirish imkoniyati kengaygan sana", b: 186, id: "80b35d" },
+    { tur: "sana", old: "1989-yil 21-oktyabr (davlat tili)", orqa: "O‘zbekiston SSR Oliy Sovetining XI sessiyasi «O‘zbekiston SSR davlat tili haqida»gi qonunni qabul qilgan va o‘zbek tiliga davlat tili maqomi berilgan sana", b: 186, id: "431112" },
+    { tur: "sana", old: "1990-yil 24-mart", orqa: "O‘zbekiston SSR Oliy Soveti Islom Karimovni respublika prezidenti etib saylagan sana", b: 186, id: "d6c385" },
+    { tur: "sana", old: "1990-yil 20-iyun (Mustaqillik Deklaratsiyasi)", orqa: "O‘zbekistonning davlat mustaqilligini tiklash sari muhim qadam bo‘lgan Mustaqillik Deklaratsiyasi qabul qilingan kun", b: 186, id: "caab51" },
+    { tur: "sana", old: "1991-yil 19-avgust (Moskvadagi to‘ntarishga urinish)", orqa: "SSSRni saqlab qolish tarafdorlari Moskvada davlat to‘ntarishiga uringan kun. Urinish uch kunga bormay muvaffaqiyatsiz tugagan", b: 186, id: "8a5e14" },
+    { tur: "sana", old: "1991-yil 25-avgust (ichki ishlar va xavfsizlik)", orqa: "Farmon bilan IIV va Davlat xavfsizligi qo‘mitasi respublika tasarrufiga, SSSR IIV ichki qo‘shinlari esa respublika prezidentiga bo‘ysundirilgan kun", b: 186, id: "b244fd" },
+    { tur: "sana", old: "1991-yil 31-avgust (O‘zbekiston davlat mustaqilligi)", orqa: "Oliy Kengash bayonoti va davlat mustaqilligi asoslari to‘g‘risidagi qonun qabul qilinib, mustaqillik e’lon qilingan sana", b: 187, id: "15206f" },
+    { tur: "atama", old: "O‘n ikkinchi chaqiriqning navbatdan tashqari VI sessiyasi", orqa: "O‘zbekiston SSR Oliy Sovetining davlat mustaqilligi e’lon qilingan yig‘ilishi", b: 187, id: "f969dd" },
+    { tur: "atama", old: "Oliy Kengash bayonoti (davlat mustaqilligi)", orqa: "1991-yil 31-avgustda respublikaning davlat mustaqilligi rasman e’lon qilingan hujjat", b: 187, id: "09d79a" },
+    { tur: "atama", old: "Davlat mustaqilligi asoslari to‘g‘risidagi qonun", orqa: "1991-yil 31-avgustda bayonot bilan birga qabul qilingan va mustaqil davlatning huquqiy asoslarini belgilagan hujjat", b: 187, id: "0e19b9" },
+    { tur: "atama", old: "Bir asrdan ortiq qaramlik", orqa: "Darslik O‘zbekiston 1991-yilda milliy davlatchiligini tiklashidan oldingi davrni qancha davom etgan deb ko‘rsatadi?", b: 187, id: "1e7130" },
+    { tur: "atama", old: "Kamida 3 500 yil (davlatchilik tarixi)", orqa: "Darslik o‘zbek xalqi va uning davlatchilik an’analari tarixini qanchalik uzoq o‘tmishga bog‘laydi?", b: 187, id: "01e71d" },
+  ],
+});

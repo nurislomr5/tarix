@@ -1,0 +1,92 @@
+mavzu("j6-28", {
+  betlar: [107, 111],
+  savollar: [
+    {
+      t: "Kichik Osiyodagi Troya urushining o‘ninchi yili Gomerning qaysi dostoniga mavzu bo‘lgan?",
+      s: ["«Iliada»", "«Odisseya»", "«Eneida»", "«Antigona»"],
+      i: "Rivoyatda Sparta podshosining rafiqasi Yelenani Paris Troyaga olib ketgani urushga sabab sifatida ko‘rsatilgan.",
+      b: 107,
+      id: "e0e67b",
+    },
+    {
+      t: "Darslikdagi Troya rivoyatini voqealar ketma-ketligida joylashtiring.",
+      tartib: ["Parisning Yelenani Troyaga olib ketishi", "Yunonlar Troyani uzoq vaqt qamal qilishi", "Troyaliklar yog‘och otni shahar ichiga olib kirishi", "Troyaning yunonlar tomonidan egallanishi"],
+      i: "Gomer urushning so‘nggi yilini hikoya qiladi. Odissey bilan bog‘langan yog‘och ot keyinchalik xosiyatsiz sovg‘aning ramziga aylangan.",
+      b: 108,
+      id: "c32003",
+    },
+    {
+      t: "Bir reja ko‘p jihatdan mustahkam, ammo bitta nuqsoni uni butunlay izdan chiqarishi mumkin. Qaysi ibora bu holatni ifodalaydi?",
+      s: ["«Axilles tovoni»", "«Troya oti»", "«Ariadna ipi»", "«Gordiy tuguni»"],
+      i: "Rivoyatda Stiks suviga botirilgan Axillesning faqat tovoni suvga tegmay qolgan.",
+      b: 108,
+      id: "d383a8",
+    },
+    {
+      t: "Gomer rivoyatini o‘rgangan Genrix Shlimann XIX asr oxirida Troya xarobalarini qayerdan topgan?",
+      s: [
+        "Turkiyadagi Hisorlik tepaligidan",
+        "Yunonistondagi Olimp tog‘idan",
+        "Kritdagi Knoss xarobalaridan",
+        "Italiyadagi Palatin tepaligidan",
+      ],
+      i: "Arxeologik topilmalar dostonlarni tarixiy manbalar bilan solishtirish imkonini bergan.",
+      b: 108,
+      id: "200868",
+    },
+    {
+      t: "Yunon adabiyoti namoyandalarini asari yoki janri bilan moslashtiring.",
+      moslik: [
+        ["Gomer", "«Iliada» va «Odisseya» dostonlari"],
+        ["Sofokl", "«Shoh Edip» va «Antigona» tragediyalari"],
+        ["Aristofan", "Inson nuqsonlarini kulgi bilan tasvirlovchi komediyalar"],
+      ],
+      i: "Teatr yunonchada «tomoshalar joyi» degan ma’noni bildiradi. Sahnadagi barcha rollarni erkaklar ijro etgan.",
+      b: 109,
+      id: "36fb26",
+    },
+    {
+      t: "Nega kam ta’minlangan Afina fuqarolariga teatr tomoshasi uchun pul berilgan?",
+      s: [
+        "Ularning ham kirish haqini to‘lab, tomosha ko‘rishi uchun",
+        "Ularning teatrga kelgan erkaklar uchun niqob yasashi uchun",
+        "Ularning faqat xususiy saroylarda pyesa o‘ynashi uchun",
+        "Ularning teatrga keladigan boylar uchun joy saqlashi uchun",
+      ],
+      i: "Bayramlarda o‘tkazilgan tomoshalar ko‘p soat davom etib, tomoshabinlarga bir necha pyesa ko‘rsatilgan.",
+      b: 109,
+      id: "58a107",
+    },
+    {
+      t: "Parfenon qurilishi va Akropolni qayta qurishga kim boshchilik qilgan?",
+      s: ["Fidiy", "Dedal", "Miron", "Sofokl"],
+      i: "Uning Olimpiyadagi Zevs haykali yetti mo‘jizadan biri hisoblangan.",
+      b: 110,
+      id: "3dcf36",
+    },
+    {
+      t: "Qadimgi Yunoniston san’ati va me’morchiligiga oid to‘g‘ri hukmlarni belgilang.",
+      hukm: [
+        ["Parfenon sifatli marmardan qurilgan", true],
+        ["Rivoyatda Dedal podsho Minos uchun Labirint saroyini qurgan", true],
+        ["Yunonlarda jamoat binolari faqat xom g‘ishtdan qurilgan", false, "Ibodatxonalar va boshqa jamoat binolari toshdan qurilgan."],
+        ["Teatr tragediyalari faqat hajviy kulgi uchun yozilgan", false, "Odatda fojiali yakunlangan asarlar tragediya, kulgili asarlar komediya bo‘lgan."],
+      ],
+      i: "Haykallar ibodatxona, stadion va shahar maydonlariga o‘rnatilib, jamoat hayotining bir qismiga aylangan.",
+      b: 110,
+      id: "255806",
+    },
+    {
+      t: "Gomerning «Odisseya» dostonida qaysi mavzu bosh o‘rinda turadi?",
+      s: [
+        "Odisseyning sarguzashtlari",
+        "Sofoklning Afina teatridagi faoliyati",
+        "Dedalning Minos saroyini qurishi",
+        "Fidiyning Zevs haykalini ishlashi",
+      ],
+      i: "«Iliada» Troya urushi bilan, ikkinchi doston esa urushdan keyingi safar bilan bog‘liq.",
+      b: 111,
+      id: "a8a72c",
+    },
+  ],
+});

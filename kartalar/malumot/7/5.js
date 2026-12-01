@@ -1,0 +1,23 @@
+kartochkalar("7-5", {
+  betlar: [17, 19],
+  kartalar: [
+    { tur: "atama", old: "G‘arbiy turk xoqonligi", orqa: "Sharqdagi chorvador qo‘shnisidan farqli ravishda aholisi orasida o‘troq dehqonchilik, hunarmandchilik va savdo katta o‘rin tutgan davlat", b: 17, id: "b2d4dc" },
+    { tur: "sana", old: "VII asrning birinchi choragi", orqa: "G‘arbiy turk xoqonligi kuchayib, chegaralari sharqda Oltoyga, janubda Sind daryosiga yetgan davr", b: 17, id: "69fb2f" },
+    { tur: "shaxs", old: "To‘ng yabg‘u", orqa: "Mahalliy hukmdorlarni noibga aylantirib boshqaruvni isloh qilgan G‘arbiy turk hukmdori", b: 17, id: "58e691" },
+    { tur: "sana", old: "618–630-yillar", orqa: "To‘ng yabg‘u G‘arbiy turk xoqonligini idora qilgan yillar", b: 17, id: "2d7824" },
+    { tur: "atama", old: "Yabg‘u (To‘ng davridagi islohot)", orqa: "O‘lkani boshqarishda oliy hukmdorning vakiliga aylangan mahalliy hukmdorlarga berilgan unvon", b: 17, id: "f8516a" },
+    { tur: "atama", old: "Tudun", orqa: "Yarim mustaqil hokimliklar ustidan siyosiy nazoratni kuchaytirish uchun ularning huzuriga yuborilgan xoqon vakili", b: 17, id: "ad2bee" },
+    { tur: "atama", old: "Sind (Hind) daryosi", orqa: "VII asr boshida G‘arbiy xoqonlikning janubiy chegarasi yetgan daryo", b: 17, id: "488cf8" },
+    { tur: "atama", old: "Ko‘chmanchi chorvachilik", orqa: "G‘arbiy xoqonlik aholisining ko‘chib yuruvchi qismi asosiy tirikchilik manbai bo‘lgan xo‘jalik tarmog‘i", b: 17, id: "6541ae" },
+    { tur: "atama", old: "Zeb-ziynat va qurol-yarog‘ (G‘arbiy xoqonlik)", orqa: "Xoqonlik ustalari tayyorlagan, xilma-xilligi va puxtaligi bilan tanilgan ikki turdagi mahsulot", b: 17, id: "b7bca8" },
+    { tur: "sana", old: "VII asrning birinchi yarmi", orqa: "G‘arbiy turk xoqonligi Xitoy bilan savdoni jonlantirib, u yerga to‘qqiz marta savdo elchisi yuborgan davr", b: 18, id: "a0276a" },
+    { tur: "atama", old: "Sug‘d savdogarlari (G‘arbiy xoqonlik)", orqa: "Xoqonlikning ichki va tashqi shahar savdosida mavqeyi ayniqsa baland bo‘lgan voha savdo ahli", b: 18, id: "b0ce7b" },
+    { tur: "sana", old: "585–586-yillar", orqa: "Buxoroda qashshoqlik va mulkdorlar zulmiga qarshi Abruy boshliq qo‘zg‘olon bo‘lgan yillar", b: 18, id: "390a6f" },
+    { tur: "shaxs", old: "Abruy", orqa: "Buxoroda yersiz qolgan ziroatchilar va qaram aholi noroziligiga boshchilik qilgan xoqon xonadoni vakili", b: 18, id: "f2a119" },
+    { tur: "shaxs", old: "Qoracho‘rin", orqa: "Buxorodan ketgan mulkdorlarning iltimosi bilan o‘g‘li qo‘mondonligida qo‘shin yuborgan turk xoqoni", b: 18, id: "dc4f1b" },
+    { tur: "shaxs", old: "Sheri Kishvar (El Arslon)", orqa: "Qoracho‘rin o‘g‘li, Buxorodagi Abruy qo‘zg‘olonini bostirgan qo‘shin sardori", b: 18, id: "531cf3" },
+    { tur: "atama", old: "Kadivarlar (Abruy qo‘zg‘olonidan keyin)", orqa: "Buxoro qo‘zg‘oloni bostirilgach, xizmatkorlar bilan birga sobiq xo‘jayinlariga qaytarilgan qaram aholi", b: 18, id: "596da3" },
+    { tur: "atama", old: "Turkiston va Taroz", orqa: "Abruy qo‘zg‘olonidan qo‘rqib Buxoroni tark etgan boy savdogar va yer egalari borib o‘rnashgan ikki hudud", b: 18, id: "730117" },
+    { tur: "atama", old: "Yeridan ayrilgan kashovarzlar (Buxoro)", orqa: "Yer egaligi kuchayishi oqibatida erkin ziroatchilikdan qaram kadivarlikka tushib qolgan tabaqa", b: 18, id: "5401c1" },
+  ],
+});

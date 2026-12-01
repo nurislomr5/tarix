@@ -1,0 +1,23 @@
+kartochkalar("9-30", {
+  betlar: [162, 164],
+  kartalar: [
+    { tur: "atama", old: "Bozorlar, savdo majmualari va karvonsaroylar", orqa: "Qo‘qon hukmdorlari ichki savdoni qo‘llab-quvvatlash uchun yangidan qurdirgan yoki eskilarini ta’mirlatgan uch turdagi inshoot", b: 162, id: "c007a7" },
+    { tur: "atama", old: "Ulgurji savdo (Qo‘qonda ichki bozor)", orqa: "Chekka qishloqlarda mahalliy molni ko‘p miqdorda olib, yirik shahar bozorlarida sotishga asoslangan savdo turi", b: 162, id: "3c01f8" },
+    { tur: "atama", old: "Paxta, xom ipak va quruq mevalar (Qo‘qondan Toshkentga)", orqa: "Qo‘qondan Toshkentga gazlamalar, Koshg‘ar va Xitoy mollari bilan birga olib borilgan uch mahalliy mahsulot", b: 162, id: "d40c1c" },
+    { tur: "atama", old: "10 mingdan ortiq tuya (Toshkentdan Farg‘onaga)", orqa: "Toshkentdan vodiyga har yili g‘alla, temir, po‘lat, cho‘yan va mis tashilgan yuk ko‘lami darslikda qancha tuyada ifodalangan?", b: 162, id: "aa8f0a" },
+    { tur: "sana", old: "XVIII asr o‘rtalari (Qo‘qonning Xitoy savdosi)", orqa: "Erdonaxon hukmronligidan boshlab vodiy savdogarlari Xitoy mollarini Turonga tarqatishda asosiy vositachiga aylangan davr", b: 163, id: "e2964b" },
+    { tur: "atama", old: "Choy, xom ipak, chinni va kumush yombi", orqa: "Xitoydan Turonga Qo‘qon savdogarlari vositachiligida olib kelingan to‘rt turdagi mol", b: 163, id: "3e226f" },
+    { tur: "atama", old: "Xitoy choyi (Muhammad Alixon nazoratida)", orqa: "Muhammad Alixon savdosini nazorat qilgan va saroy omborlarida katta miqdorda saqlagan xorijiy mahsulot", b: 163, id: "c1b0d7" },
+    { tur: "atama", old: "12 ming pud ipak (Qo‘qon–Buxoro savdosi)", orqa: "Farg‘onalik savdogarlar Buxoroga yiliga ming tuyada yuborgan ipakning og‘irligi", b: 163, id: "ff8b8b" },
+    { tur: "sana", old: "1860-yil (Qo‘qon ipak bahosi)", orqa: "Darslikda bir pud ipakning bahosi 22 oltin tanga yoki 197 rublga teng bo‘lgani qayd etilgan yil", b: 163, id: "57a2f0" },
+    { tur: "atama", old: "Ishtarxoniy va Abrisham", orqa: "Mos ravishda Qo‘qonda ishlab chiqarilib Buxoroga sotilgan va Xitoydan Qo‘qon orqali olib kelingan ikki qog‘oz navi", b: 163, id: "43c66c" },
+    { tur: "atama", old: "Chilla (Qo‘qon ipagi)", orqa: "Qo‘qon xonligida tayyorlangan, Hindistonda juda mashhur bo‘lgan ipak navi", b: 163, id: "78600e" },
+    { tur: "atama", old: "Banoras kimxobi va Kashmir ro‘moli", orqa: "Qo‘qonliklar Hindistondan ziravor, dorivor giyoh, choy va qimmatbaho tosh bilan birga olgan ipak mato va to‘qimachilik buyumi", b: 163, id: "9af9f3" },
+    { tur: "atama", old: "Sarkor, amlokdor va mirzolar", orqa: "Qo‘qon soliq tizimida ishlagan, ariq oqsoqoli, mirob, amin va oqsoqollar yordam bergan mansabdorlar", b: 164, id: "86ee6e" },
+    { tur: "atama", old: "Kirim-chiqim daftarlari (Qo‘qon soliqlari)", orqa: "Soliq turi, undirilgan hudud va xazinaga berilgan mablag‘ alohida qayd etilgan hisob hujjatlari", b: 164, id: "22ed4c" },
+    { tur: "atama", old: "Xiroj (Qo‘qon soliq tizimi)", orqa: "Don va paxta hosili yig‘ilgach, davlat foydasiga hosilning uchdan biri yoki beshdan biri miqdorida tovar bilan undirilgan yer solig‘i", b: 164, id: "21fe8d" },
+    { tur: "atama", old: "Ushr (Qo‘qon soliq tizimi)", orqa: "Hosilning o‘ndan biri miqdorida undirilgan soliq", b: 164, id: "b2daa9" },
+    { tur: "atama", old: "Tanobona (Qo‘qon soliq tizimi)", orqa: "Mevali bog‘ va poliz ekinlari uchun pulda undirilgan yer solig‘i", b: 164, id: "cc9b68" },
+    { tur: "atama", old: "Zakot (Qo‘qon soliq tizimi)", orqa: "Mol-mulkning qirqdan biri, ya’ni 2,5 foizi miqdorida olingan to‘lov", b: 164, id: "4efe01" },
+  ],
+});

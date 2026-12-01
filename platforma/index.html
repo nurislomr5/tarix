@@ -10,7 +10,19 @@
     <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%231d4f91'/><path d='M16 4l3.5 8.5L28 16l-8.5 3.5L16 28l-3.5-8.5L4 16l8.5-3.5z' fill='%23e3b456'/></svg>" />
     <script type="module" crossorigin src="./assets/index-BCfurln5.js"></script>
     <link rel="stylesheet" crossorigin href="./assets/index-C9pIYWBF.css">
-  </head>
+  <script>
+  (function () {
+    var yol = function () { var h = location.hash.split("?")[0]; return location.pathname + (h.length > 2 ? h : ""); };
+    window.goatcounter = { path: yol };
+    var oldingi = yol();
+    addEventListener("hashchange", function () {
+      var y = yol();
+      if (y !== oldingi && window.goatcounter.count) { oldingi = y; window.goatcounter.count({ path: y }); }
+    });
+  })();
+</script>
+<script data-goatcounter="https://tarixpro.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</head>
   <body>
     <div id="root"></div>
   </body>

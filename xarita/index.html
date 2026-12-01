@@ -31,7 +31,19 @@
     </style>
     <script type="module" crossorigin src="./assets/index-CFGgsohN.js"></script>
     <link rel="stylesheet" crossorigin href="./assets/index-DVhDBJqU.css">
-  </head>
+  <script>
+  (function () {
+    var yol = function () { var h = location.hash.split("?")[0]; return location.pathname + (h.length > 2 ? h : ""); };
+    window.goatcounter = { path: yol };
+    var oldingi = yol();
+    addEventListener("hashchange", function () {
+      var y = yol();
+      if (y !== oldingi && window.goatcounter.count) { oldingi = y; window.goatcounter.count({ path: y }); }
+    });
+  })();
+</script>
+<script data-goatcounter="https://tarixpro.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</head>
   <body>
     <div id="root">
       <div class="yuklash"><b>Tarix xaritasi</b><i></i><span>Xarita yuklanmoqda…</span></div>

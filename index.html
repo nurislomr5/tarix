@@ -53,6 +53,18 @@
   footer { margin-top: 44px; padding-top: 18px; border-top: 1px solid var(--chiziq); color: var(--xira); font-size: 14.5px; }
   @media (max-width: 520px) { main { padding-top: 36px; } }
 </style>
+<script>
+  (function () {
+    var yol = function () { var h = location.hash.split("?")[0]; return location.pathname + (h.length > 2 ? h : ""); };
+    window.goatcounter = { path: yol };
+    var oldingi = yol();
+    addEventListener("hashchange", function () {
+      var y = yol();
+      if (y !== oldingi && window.goatcounter.count) { oldingi = y; window.goatcounter.count({ path: y }); }
+    });
+  })();
+</script>
+<script data-goatcounter="https://tarixpro.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </head>
 <body>
 <main>

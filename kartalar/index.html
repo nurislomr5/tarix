@@ -11,6 +11,18 @@
   <script defer src="malumot/royxat.js?v=c6cd3774"></script>
   <script defer src="mashq.js?v=c6cd3774"></script>
   <script defer src="app.js?v=c6cd3774"></script>
+<script>
+  (function () {
+    var yol = function () { var h = location.hash.split("?")[0]; return location.pathname + (h.length > 2 ? h : ""); };
+    window.goatcounter = { path: yol };
+    var oldingi = yol();
+    addEventListener("hashchange", function () {
+      var y = yol();
+      if (y !== oldingi && window.goatcounter.count) { oldingi = y; window.goatcounter.count({ path: y }); }
+    });
+  })();
+</script>
+<script data-goatcounter="https://tarixpro.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </head>
 <body class="kartalar-sayti">
   <a class="otish" href="#ilova">Asosiy mazmunga o‘tish</a>
